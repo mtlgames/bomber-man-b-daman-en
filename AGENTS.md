@@ -15,7 +15,8 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - QA:       `python -X utf8 tools/qa.py tour [--only NAME,..]|review|check` (every scene plus the playthroughs of `tools/debug/flows.tsv` on both ROMs, only what a change made stale; sheets in `work/qa/tour`; `review` asks the review agent, brief `docs/visual-qa-brief.md`; `check` gates the verdicts and `tools/textseen.py`, which finds every English line in the shots). After a fix: rebuild, `tour`, `review` (`--issues`: failed sheets again too), `check`. Pixels that differ from the original in a playthrough: `tools/debug/differs.py FLOW`
 - Moved parts: `python -X utf8 tools/debug/shuffled.py` (~90 s; after any change to `tools/image.py`, the module that takes the ROM apart, moves parts and rewrites pointers)
 - Doctor:   `python -X utf8 tools/doctor_check.py` (phase-0 check: repo wiring, guard, build + smoke)
-- Release:  `python -X utf8 tools/release.py --version X.Y` (added in phase 9: patch + verify; never publish without the user)
+- Release:  `python -X utf8 tools/release.py --version X.Y [--force]` -> `release/` (every gate, patch, re-apply, zip with `docs/patch/README.md`; run it in the background, 2-4 min; never publish without the user). Part of it: `tools/debug/jpleft.py` (Japanese letters left on any scene of the build, by pixels)
+- Playtest: brief `docs/playtester-brief.md`, reports settled in `docs/bugs.md`; play a copy of the build (`work/playtest/rc.sfc`), so that a rebuild doesn't disturb it
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths

@@ -16,9 +16,24 @@ helps most.
 | Dialogue and tutorials | Translated, reviewed and checked in the emulator |
 | Menus and system messages | Translated, reviewed and checked in the emulator |
 | Graphics with text | Translated, reviewed and checked in the emulator |
+| Name entry | English letters, names of up to 8 letters (the original has 4) |
 | Credits | Translated, reviewed and checked in the emulator |
 
-In development: no release yet. Known issues: see [Issues](../../issues).
+Nothing is left in Japanese. The title logo has always been in English.
+
+Notes for players:
+
+- Start the patched game from power-on, not from a savestate of the Japanese game.
+- Saves of the Japanese game load, but the names in their ranking show wrong letters.
+- Tested in Mesen, not on a real console. The duel needs two controllers, as in the original.
+
+Known issues: see [Issues](../../issues).
+
+The patch is for this dump (No-Intro name `Bomber Man B-Daman (Japan)`, no copier header, 1,048,576 bytes):
+
+| CRC32 | MD5 | SHA-1 |
+|---|---|---|
+| `9FEA854D` | `d66e6ecc1e56820f7bcb2ac68bb26c21` | `1f1698bfde71cabbcb7ea57bf0ba69141362e562` |
 
 ## What's here
 
