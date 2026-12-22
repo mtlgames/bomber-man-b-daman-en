@@ -18,6 +18,23 @@ def scenes():
     return out
 
 
+def test_the_playthroughs_can_be_run():
+    """tools/debug/flows.tsv: seven columns each, a known save, and a route that ends before the run does"""
+    seen = set()
+    for line in (DEBUG / "flows.tsv").read_text(encoding="utf-8").splitlines():
+        if line.startswith("#"):
+            continue
+        name, frames, every, start, save, mash, route = line.split("\t")
+        assert name not in seen, f"{name} listed twice"
+        assert not any(re.fullmatch(name + r"_\d\d", s) for s in scenes()), f"a scene has the name of a sheet of {name}"
+        seen.add(name)
+        assert re.fullmatch(r"-|[0-9A-F]{2}", start) and save in ("-", "max", "low") and re.fullmatch(r"-|\d+", mash), line
+        route = re.sub(r"(\d+)x\((.*?)\)", lambda m: ";".join([m[2]] * int(m[1])), route)
+        steps = [re.fullmatch(r"(\d+) (-|[a-z]+)", s) for s in route.split(";")]
+        assert all(steps), line
+        assert sum(int(s[1]) for s in steps) + (124 if start != "-" else 0) <= int(frames) and int(every), name
+
+
 def survey():
     return (ROOT / "docs" / "re" / "graphics.md").read_text(encoding="utf-8")
 

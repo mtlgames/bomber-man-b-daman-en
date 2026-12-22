@@ -24,7 +24,7 @@
   "src": "set:20.0",
   "scene": "duel_win",
   "jp": "マスター　攻略王\n対　で\n１Ｐの勝ちっ！\nがんばったね！",
-  "en": "Strategy\nMaster\nto\n\n1\nP wins!\nWell played!",
+  "en": "Strategy\nMaster\n-\n\n1\nP wins!\nWell played!",
   "lines": [
    {
     "x": 7,
@@ -85,7 +85,7 @@
   "src": "map:41",
   "scene": "duel_draw",
   "jp": "ひきわけだ",
-  "en": "It's a draw!",
+  "en": "It's a tie!",
   "lines": [
    {
     "x": 0,

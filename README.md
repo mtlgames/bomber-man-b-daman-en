@@ -13,10 +13,10 @@ helps most.
 
 | Part | Status |
 |---|---|
-| Dialogue and tutorials | Translated and reviewed; testing next |
-| Menus and system messages | Translated and reviewed; testing next |
-| Graphics with text | Translated and reviewed; testing next |
-| Credits | Translated and reviewed; testing next |
+| Dialogue and tutorials | Translated, reviewed and checked in the emulator |
+| Menus and system messages | Translated, reviewed and checked in the emulator |
+| Graphics with text | Translated, reviewed and checked in the emulator |
+| Credits | Translated, reviewed and checked in the emulator |
 
 In development: no release yet. Known issues: see [Issues](../../issues).
 

@@ -7,7 +7,7 @@
 
 A tile is free when only the text of labels shows it, or when it is blank and nothing shows it. It is not free when, in any
 dumped scene, a background cell or a sprite shows it outside a label's text, when a tilemap record without text holds it,
-when the scene's VRAM differs from the ROM there (the game draws into it), or when it draws a digit or is in a table that
+when another frame of an object that carries a label does (shown in a dump or not), when the scene's VRAM differs from the ROM there (the game draws into it), or when it draws a digit or is in a table that
 the score routines draw with (DIGITS). Tiles nobody shows that aren't blank are left alone ("unseen").
 """
 import re
@@ -20,7 +20,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 sys.path.append(str(ROOT / "tools" / "debug"))
+import layout  # noqa: E402
 import script  # noqa: E402
+import sprites  # noqa: E402
 import tilemaps  # noqa: E402
 
 TEXT, ART = "text", "art"
@@ -85,6 +87,21 @@ def of_scene(scene):
     return out, drawn
 
 
+def other_frames(known):
+    """(source, scene) of the frames without Japanese of every object that has a label. They share its tiles even when no
+    dump shows them: the "!" of HURRY UP! is that of そこまで！"""
+    same = {(int(id_[4:6], 16), n) for id_, spots in layout.SAME.items() for n, _, _ in spots}  # label text at other sizes
+    seen = set()
+    for e in script.elements():
+        if m := re.fullmatch(r"spr:(\w\w)/\w\w(\+\w+)?", e["src"]):
+            kind, first = int(m[1], 16), m[2] or ""
+            for n in range(len(sprites.frame_offsets(script.load().data, kind))):
+                src = f"spr:{m[1]}/{n:02X}{first}"
+                if src not in known and (kind, n) not in same and (src, e["scene"]) not in seen:
+                    seen.add((src, e["scene"]))
+                    yield src, e["scene"]
+
+
 @lru_cache(maxsize=1)
 def uses():
     """({tile: {"text": {who}, "art": {who}}}, {record: scenes that show it})"""
@@ -100,6 +117,8 @@ def uses():
         if not e["src"].startswith("names:"):
             lab = script.label(e["src"], e["scene"])
             add(found, lab, lab.decode()[1], e["id"])
+    for src, scene in other_frames(known):
+        add(found, script.label(src, scene), (), src)
     for n, scenes in drawn.items():
         if f"map:{n:02X}" not in known:
             add(found, script.label(f"map:{n:02X}", scenes[0]), (), f"map_{n:02X}")

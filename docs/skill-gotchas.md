@@ -65,3 +65,11 @@
   Re-run them after adding scenes.
 - translation.md §Review: `review_agent.py` with claude can't run `batches.py fit`, so reviewers guess widths. Measure each
   suggestion before taking it.
+- emulator-qa.md §Debug tool: warps alone miss leftovers. A message that wipes only its own (original) width, and a sprite tile
+  shared with another message, showed only in playthroughs. Play each menu action to its end, too: erase, save, decline.
+- platform-snes.md §Free tiles: a table of free tiles made from VRAM dumps misses animation frames that no dump caught. Count every
+  frame of an object as used, and read the code before calling a frame unused.
+- graphics.md §Edit and re-import: letters on shaded art have a shadow in the colours of the art. Where several copies of the art
+  carry different letters, take each pixel from the copy whose letter does not cover it.
+- emulator-qa.md §Contact sheets: put "original art, same in the Japanese build" items into the visual-QA brief after the first
+  round. A reviewer without the paired original (saves only the patched build can load) reports them again.

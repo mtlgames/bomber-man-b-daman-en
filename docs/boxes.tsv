@@ -1,7 +1,7 @@
 # Text boxes (tools/layout.py), measured in the marker build by tools/boxcheck.py --write. The pixel check of
 # tools/english.py owns the widths; line_max is in pixels.
 # group	wrap	line_max	shot	note
-battle draw	px	80	work/marker/battle_draw.png	spr_0E_04#1 at 88,92
+battle draw	px	64	work/marker/battle_draw.png	spr_0E_04#1 at 96,92
 battle over	px	64	work/marker/battle_won.png	spr_0E_03#1 at 96,92
 battle roulette	px	128	work/marker/battle_parts.png	spr_0E_05#1 at 64,92
 best score	px	80	work/marker/stage_best.png	map_B8#1 at 48,137

@@ -65,7 +65,7 @@ class Box:
     y: int
     w: int
     style: str
-    align: str = "c"    # l, c, r, with a margin in pixels: "r2"
+    align: str = "c"    # l, c, r, with a margin in pixels: "r2"; "c3" stands 3 pixels to the right of the middle
     attr: int = -1      # palette and priority bits; -1: those of the original line at this place, or the first line
     h: int = 2
     over: bool = False  # may cover tiles that are neither text nor paper
@@ -127,7 +127,7 @@ for i in maps((0x72, 0x7B)):
 label("set_1D", Box("ranking title", 5, 2, 11, "rank name", "r2", BDER),
       Box("ranking title", 16, 2, 11, "rank champion", "l2", 0x0800))
 label("map_7D", Box("ladder title", 0, 0, 22, "white"))
-label("set_23_0", Box("rank whole", 10, 6, 16, "rank name", "l", MASTER), Box("rank whole", 10, 10, 16, "rank name", "l", DOCTOR),
+label("set_23_0", Box("rank whole", 10, 6, 16, "rank name", "r8", MASTER), Box("rank whole", 10, 10, 16, "rank name", "r8", DOCTOR),
       *(b for k, y in ((7, 14), (6, 18), (5, 22), (4, 26), (3, 30)) for b in (
           Box("rank first word", 10, y, 10, f"rank {RANKS[k][0]}", "r2", RANKS[k][1]),
           Box("rank last word", 20, y, 6, "rank name", "l2", BDER))))
@@ -139,8 +139,8 @@ label("set_23_1", *(b for k, y in ((2, 2), (1, 6), (0, 10)) for b in (
 for i in maps((0x22, 0x2B)):
     label(i, *(Box("score table points", 7, 2 * k, 2, "unit", "c") for k in range(10)))
 for i in ("map_6D", "map_6E"):
-    label(i, Box("score heading", 1, 0, 7, "score"), Box("score table points", 6, 2, 2, "unit"),
-          Box("score heading", 1, 6, 7, "score"), Box("score table points", 6, 8, 2, "unit"))
+    label(i, Box("score heading", 1, 0, 7, "score", "c-3"), Box("score table points", 6, 2, 2, "unit"),
+          Box("score heading", 1, 6, 7, "score", "c-3"), Box("score table points", 6, 8, 2, "unit"))
 label("map_43", Box("level question", 1, 2, 12, "box"), Box("level question", 1, 5, 12, "box"))
 label("map_45", Box("level question unused", 1, 2, 24, "box"), Box("level question unused", 1, 5, 24, "box", over=True))
 label("map_B2", Box("save question", 1, 1, 10, "box"), Box("save answer", 3, 4, 8, "box", "l"),
@@ -184,7 +184,8 @@ label("set_28_1", Box("message line", 3, 2, 26, "ink", "l"), Box("message points
 DEMOS = {0x92: (0x52, 0x56), 0x94: (0x57, 0x59), 0x95: (0x5A, 0x5B), 0x96: (0x5C, 0x5D), 0x97: (0x5E, 0x5F), 0x98: (0x60, 0x62)}
 for screen, span in DEMOS.items():
     for i in maps(span):
-        label(i, Box("tutorial bubble", 1, 1, 18, "ink", "l"), Box("tutorial bubble", 1, 3, 18, "ink", "l"), screens=(screen,))
+        side = "l14" if i in ("map_58", "map_61") else "l"  # short lines, further in as in the original
+        label(i, Box("tutorial bubble", 1, 1, 18, "ink", side), Box("tutorial bubble", 1, 3, 18, "ink", side), screens=(screen,))
 
 # --- options ----------------------------------------------------------------------------------------------------------
 label("set_1F", *(Box("option name", 6, y, 14, "option", "l") for y in (3, 7, 11)))
@@ -196,11 +197,11 @@ for i in maps((0xA1, 0xA3)):
     label(i, Box("clear answer", 4, 0, 6, "box", "l"), Box("clear answer", 12, 0, 6, "box", "l"))
 
 # --- edit mode --------------------------------------------------------------------------------------------------------
-label("set_05", *(Box("edit help", x, y, 10, "help", "l") for y in (2, 4) for x in (1, 21)))
+label("set_05", *(Box("edit help", x, y, 10, "help", side) for y in (2, 4) for x, side in ((1, "l"), (21, "l5"))))  # 21: beside a frame
 label("map_B0", Box("edit help", 0, 0, 10, "help", "l"), Box("edit help", 0, 2, 10, "help", "l"), size=(1, 10, 4))  # asm/main.asm has its address too
-label("map_82", *(Box("edit speed", x, 3, 6, "help", "l") for x in (2, 10, 18)))
+label("map_82", *(Box("edit speed", x, 3, 6, "help") for x in (2, 10, 18)))
 for i in maps((0x89, 0x8D), (0x91, 0x99)):
-    label(i, *(Box("edit speed", x, 2, 6, "help", "l") for x in (2, 10, 18)), size=(0, 32, 4))
+    label(i, *(Box("edit speed", x, 2, 6, "help") for x in (2, 10, 18)), size=(0, 32, 4))
 label("map_83", Box("edit save", 4, 1, 8, "button"), Box("edit don't save", 20, 1, 9, "button"))
 for i in maps((0x8E, 0x90)):
     label(i, Box("edit save", 4, 0, 8, "button"), Box("edit don't save", 20, 0, 9, "button"))
@@ -209,14 +210,14 @@ for i in maps((0x8E, 0x90)):
 for i in maps((0xAB, 0xAE)):
     label(i, Box("pause answer", 2, 0, 9, "stage", "l"), Box("pause answer", 14, 0, 8, "stage", "l"))
 label("map_B8", Box("best score", 0, 0, 10, "stage", "r"), size=(2, 10, 2))
-label("words_ten_stage", Box("stage points", 0, 0, 6, "stage", "l2"))
+label("words_ten_stage", Box("stage points", 0, 0, 6, "stage", "l4"))
 
 # --- file select, battle menus ----------------------------------------------------------------------------------------
 label("set_08", *(Box("menu bubble", 10, y, 11, "bubble") for y in (2, 4, 6)))
 for i in ("map_BA", "map_BB"):
     label(i, *(Box("menu bubble", 1, y, 11, "bubble") for y in (1, 3, 5)))
-label("map_BE", Box("file empty", 0, 0, 14, "nodata", "l"))
-label("words_ten_file", Box("file points", 0, 0, 6, "points", "l2"))
+label("map_BE", Box("file empty", 0, 0, 14, "nodata", "l"), size=(0, 16, 2))  # also wipes an erased file's score and "points"
+label("words_ten_file", Box("file points", 0, 0, 6, "points", "l4"))
 label("map_BF", Box("restart question", 1, 2, 26, "box"), Box("clear answer", 8, 5, 6, "box", "l"),
       Box("clear answer", 16, 5, 6, "box", "l"))
 for i in maps((0xC0, 0xC2)):
@@ -241,12 +242,12 @@ for n in range(0x08, 0x11):  # the sprite sheet has room for about 70 blocks of 
 
 # --- battle, scenery, ending ------------------------------------------------------------------------------------------
 label("spr_0E_05", Box("battle roulette", -64, -16, 128, "roulette"))  # first: it is redrawn in its own tiles
-label("spr_0E_03", Box("battle over", -32, -16, 64, "battle"))  # nine free sprites of 16 pixels for these two
-label("spr_0E_04", Box("battle draw", -40, -16, 80, "battle"))
+label("spr_0E_03", Box("battle over", -32, -16, 64, "battle"))  # eight free sprites of 16 pixels for these two
+label("spr_0E_04", Box("battle draw", -32, -16, 64, "battle"))
 label("set_13", Box("stadium banner", 24, 6, 8, "banner", "l6", h=8, trim=11))  # its cloth: 5 to 53
 SAME = {}  # label -> (frame, x, y of its lettered sprite): the bombs pulse between three sizes, each with its own letters
 for n in range(4):
-    label(f"spr_2F_{8 + n:02X}", Box("ending bomb", -11, -4, 16, "bomb"))
+    label(f"spr_2F_{8 + n:02X}", Box("ending bomb", -11, -4, 16, "bomb", "c3"))
     SAME[f"spr_2F_{8 + n:02X}"] = ((0x04 + n, -10, -5), (0x0C + n, -12, -4))
 LETTER_SCRAPS = {0x003F}  # a sprite of one bomb that holds only the rest of its kana
 

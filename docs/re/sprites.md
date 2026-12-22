@@ -34,7 +34,7 @@ sprite per letter. Phase 1 missed them because a frame's tile numbers are relati
 | Frames | Words | Tile offset |
 |---|---|---|
 | type 0E, 00-05 | BATTLE, START!, HURRY UP!, そこまで！, ひきわけー, パーツルーレット | +0x80 in battle, +0x40 on stage screens |
-| type 0E, 06 | five letters and "!", probably STOP! (**guess**) | |
+| type 0E, 06 | STOP! after the parts roulette (state 0A of the object, `81:DA31`, sets animation 6; read from the code) | +0x80 |
 | type 0D | nP WIN! | |
 | type 1B, 04-05 | ステレオ, モノラル | +0x40 |
 | type 2F, 08-0B | お し ま い on the ending's bombs; 04-07 and 0C-0F are the same letters in two other sizes | +0x100 |

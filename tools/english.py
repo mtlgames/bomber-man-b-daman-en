@@ -94,7 +94,9 @@ def drawn(text, style):
 def place(box, wide, room):
     """x of a line of this width in a box, by its alignment"""
     how, margin = box.align[0], int(box.align[1:] or 0)
-    return {"l": margin, "r": room - margin - wide, "c": (room - wide) // 2}[how], margin
+    if how == "c":  # off the middle by the margin, which takes as much room on the other side
+        return (room - wide) // 2 + margin, 2 * abs(margin)
+    return {"l": margin, "r": room - margin - wide}[how], margin
 
 
 # --- the marker build -------------------------------------------------------------------------------------------------
@@ -496,12 +498,13 @@ class Insert:
                 spots += [(0, 0, w + lab.add) for sy, sx, w in sprites.frame(self.tiles.rom.data, off)[0] if (sx, sy) == (x, y)]
                 part = self.img.at(off)
                 part.data[:] = [e for e in part.data if e[2] not in layout.LETTER_SCRAPS]
+            twins = {w + lab.add & lab.TILE: group for group in zip(*map(self.lettered, layout.SAME)) for w in group
+                     } if id_ in layout.SAME else {}
             for x0, y0, tile in spots:
-                art = [[style.paper] * 16 for _ in range(16)]
+                art =[[style.paper] * 16 for _ in range(16)]
                 if style.keep:
-                    art = healed([[v for i in (0, 1) for v in self.tiles.pixels(
-                        next(iter(self.tiles.refs(fam, "obj", (tile & lab.TILE) + i + 16 * (y // 8)))))[y % 8]]
-                        for y in range(16)], style.keep)
+                    art = healed(bare([self.sprite(fam, t + lab.add & lab.TILE) for t in twins.get(tile & lab.TILE, ())]
+                                      or [self.sprite(fam, tile & lab.TILE)], style.keep), style.keep)
                 for y in range(16):
                     for x in range(16):
                         art[y][x] = dots.get((x0 + x, y0 + y), art[y][x])
@@ -528,6 +531,18 @@ class Insert:
             raise ValueError(f"{id_}: no frame starts at {off:06X}")
         part.data[:] = entries + rest
 
+
+    def lettered(self, id_):
+        """The sprites (as in the frame table) that hold the letter of one of layout.SAME, one for each size"""
+        rom, box = self.tiles.rom.data, layout.BOXES[id_][0]
+        frames = sprites.frame_offsets(rom, int(id_[4:6], 16))
+        return [next(w for sy, sx, w in sprites.frame(rom, frames[n])[0] if (sx, sy) == (x, y))
+                for n, x, y in ((int(id_[7:], 16), box.x, box.y), *layout.SAME[id_])]
+
+    def sprite(self, fam, t):
+        """The original 16x16 picture at sprite tile t"""
+        px = [self.tiles.rom.pixels(next(iter(self.tiles.refs(fam, "obj", t + d)))) for d in (0, 1, 16, 17)]
+        return [list(px[j][y]) + list(px[j + 1][y]) for j in (0, 2) for y in range(8)]
 
     def quad(self, fam, t, art):
         """Put 16x16 pixels into sprite tiles t, t + 1, t + 16, t + 17"""
@@ -584,6 +599,12 @@ def off_cloth(art, style):
     cloth = spread(art, [p for p, v in art.items() if v == letter], (style.paper, *style.keep, *style.soft))
     return {(x, y) for (x, y), v in art.items() if (x, y) not in cloth or v in style.soft and not any(
         art.get((x + i, y + j)) in style.keep for i in (-1, 0, 1) for j in (-1, 0, 1))}
+
+
+def bare(arts, ink):
+    """One drawing out of several that differ only in their letters: where one has ink or its shadow, another shows the art.
+    The palette goes from dark to light, so the lightest is the art"""
+    return [[max((v for v in seen if v not in ink), default=seen[0]) for seen in zip(*rows)] for rows in zip(*arts)]
 
 
 def healed(art, colours):

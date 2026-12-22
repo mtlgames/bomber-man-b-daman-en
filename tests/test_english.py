@@ -96,6 +96,22 @@ def test_the_stamp_lost_the_ink_of_the_signature(rom):
             assert b not in ink and (a in ink or a == b), ref
 
 
+def test_words_that_share_sprites_with_a_label_stay_whole(rom):
+    """そこまで！ has its "!" from HURRY UP!, which no dump showed: "Time's up!" was once drawn into it"""
+    tiles = english.insert(image.unpack(rom), english.texts()).tiles
+    for frame in ("00", "01", "02", "06"):  # BATTLE, START!, HURRY UP!, STOP!
+        lab = script.label(f"spr:0E/{frame}+80", "battle_won")
+        refs = {lab.layout.ref("obj", v + lab.add + d) for v in ((w & lab.TILE) for w in lab.cells.values()) for d in (0, 1, 16, 17)}
+        assert refs and None not in refs
+        assert not {r.rstrip("hv") for r in refs} & (set(tiles.new) | tiles.free), frame
+
+
+def test_an_empty_slot_wipes_the_score_of_the_erased_file():
+    """The score is ten tiles wide, then comes "points"; NO DATA once left its "ts" on the screen"""
+    left, wide, high = layout.SIZE["map_BE"]
+    assert (left, high) == (0, 2) and wide >= 10 + layout.BOXES["words_ten_file"][0].w
+
+
 def test_the_staff_roll_is_english_as_a_whole(rom):
     job = english.insert(image.unpack(rom), False, {"staff_01": "Staff"})
     assert any(p.id.startswith("staff") for p in job.problems)

@@ -33,6 +33,9 @@ VIEWS = ROOT / "work" / "marker_viewer"
 NAMES = "player name"
 COVERED = {("set_1C", 5): "records 72-7B, one for each rank, are drawn over it",  # (label, line from 0)
            ("set_0F", 4): "the rank's own record is drawn over it"}
+# Scenes that show a label but have no dump of the original in tbl/vram.tsv
+EXTRA = {"map_B0": ["edit_back"], "set_23_0": ["ranking_top"],
+         **{f"map_{0x21 + n:02X}": [f"level_{n}"] for n in range(2, 11, 2)}}
 ENOUGH = 0.985  # share of a box's letter pixels that must be right
 
 
@@ -96,9 +99,7 @@ def scenes_of(ins, id_):
         return sorted(s for s in shots if s.startswith("staff_"))
     fam = [s for s in ins.families[id_] if s in shots]
     home = ins.elements[id_]["scene"]
-    # scenes without a dump of the original in tbl/vram.tsv
-    first = {"map_B0": ["edit_back"], "set_23_0": ["ranking_top"],
-             **{f"map_{0x21 + n:02X}": [f"level_{n}"] for n in range(2, 11, 2)}}.get(id_, [])
+    first = EXTRA.get(id_, [])
     last = [p.relative_to(VIEWS).with_suffix("").as_posix() for p in sorted(VIEWS.glob(f"*/view_{id_[4:]}.png"))]
     return [s for s in first if s in shots] + sorted(fam, key=lambda s: s != home) + (last if id_.startswith("map_") else [])
 

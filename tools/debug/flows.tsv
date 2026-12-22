@@ -1,0 +1,19 @@
+# Playthroughs for the QA tour (tools/qa.py): what the warps of scenes.tsv skip, the screens as the game itself chains them.
+# In a route, 3x(6 a;44 -) stands for three times what is in the brackets.
+# name	frames	shot every	start (- = cold boot, else the screen id to warp to)	save (- = none, else work/saves/stress_<it>.srm)	press A every n frames after the route (- = no)	route
+ending	18000	60	9A	-	50	300 -
+normal	16000	40	-	-	50	600 -;4 start;200 -;4 start;200 -;4 start;200 -;6 a;300 -;6 a;190 -
+last_level	18000	40	-	max	50	600 -;4 start;200 -;4 start;200 -;4 start;260 -;6 a;60 -;5 right;40 -;6 a;300 -
+battle	4400	40	-	-	50	600 -;4 start;200 -;4 start;200 -;5 down;30 -;5 down;30 -;4 start;200 -
+my_bdaman	3000	40	-	-	50	600 -;4 start;200 -;4 start;200 -;5 down;30 -;5 down;30 -;5 down;30 -;4 start;200 -
+edit	3200	20	-	-	-	600 -;4 start;200 -;4 start;200 -;5 down;30 -;5 down;30 -;5 down;30 -;5 down;30 -;4 start;420 -;5 right;60 -;5 left;60 -;6 a;120 -;20 -;6 select;20 -;6 select;20 -;6 select;20 -;6 select;20 -;6 select;20 -;6 select;20 -;6 select;20 -;6 select;20 -;6 select;40 -;6 a;60 -;5 right;40 -;5 left;40 -;5 right;40 -;5 left;40 -;6 a;400 -;6 b;200 -
+options	2600	20	-	max	-	600 -;4 start;200 -;4 start;200 -;5 down;30 -;5 down;30 -;5 down;30 -;5 down;30 -;5 down;30 -;4 start;300 -;5 right;40 -;5 down;30 -;5 right;40 -;5 down;30 -;5 right;40 -;5 up;30 -;5 up;30 -;5 up;30 -;6 a;60 -;5 left;40 -;5 right;40 -;5 left;40 -;5 right;40 -;6 a;60 -;6 a;60 -;5 left;40 -;6 a;200 -
+attract	7000	40	-	-	-	6990 -
+files	2600	20	-	max	-	600 -;4 start;200 -;4 start;200 -;4 start;260 -;5 right;40 -;5 right;40 -;5 left;40 -;6 a;60 -;5 right;40 -;5 left;40 -;5 right;40 -;6 a;60 -;6 a;60 -;5 left;40 -;6 a;400 -;6 a;300 -
+files_clear	2200	20	-	max	-	600 -;4 start;200 -;4 start;200 -;4 start;260 -;6 up;60 -;6 a;60 -;6 a;60 -;5 right;40 -;5 left;40 -;5 right;40 -;6 a;300 -
+files_low	1500	40	-	low	-	600 -;4 start;200 -;4 start;200 -;4 start;260 -;6 a;200 -
+ranking_max	900	100	08	max	-	760 -
+ladder_max	900	100	99	max	-	760 -
+level_max	1300	40	07	max	-	300 -;6 right;80 -;6 right;80 -;6 a;400 -
+pause	1700	20	20	-	-	352 -;6 start;60 -;5 right;40 -;5 left;40 -;5 right;40 -;6 a;400 -
+pause_late	6400	20	-	-	-	600 -;4 start;200 -;4 start;200 -;4 start;200 -;6 a;300 -;6 a;190 -;82x(6 a;44 -);6 start;60 -;5 right;40 -;5 left;40 -;5 right;40 -;6 a;200 -

@@ -34,7 +34,9 @@ font, cuts it into tiles and writes the label's map or sprite frame. No text eng
 ## Sprites
 
 - **Roulette and PERFECT!** share frame 0E/05. Its sprite at x = 0 uses a tile that is a letter in battle and a copy of the E on
-  the stage screens. Nine 16-pixel sprites are free, which gives "battle over" 64 pixels and "battle draw" 80.
+  the stage screens. Eight 16-pixel sprites are free, which gives "battle over" and "battle draw" 64 pixels each.
+- **Shared letters:** the "!" of そこまで！ is also that of HURRY UP!. `tools/usage.py` counts every frame of an object that has a
+  label, not only those a dump shows.
 - **Ending bombs:** the letters pulse between three sizes, each a set of frames: 04-07, 08-0B and 0C-0F of type 2F.
 
 ## Staff roll

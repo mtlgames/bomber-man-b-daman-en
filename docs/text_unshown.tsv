@@ -1,0 +1,3 @@
+# Lines tools/textseen.py can't find on any screen of the game, and why that is right: <label>#<line>	reason
+map_45#1	no code in the ROM draws this record (docs/re/screens.md, "Records with no caller"); the debug viewer shows it in scene view_45_07
+set_0F#5	the default line of the "level certified" bubble: one of the records 3C-3F, by rank, is always drawn over it (COVERED in tools/boxcheck.py)
