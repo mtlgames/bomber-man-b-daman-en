@@ -53,7 +53,11 @@ Not bugs, `ok`:
 - "100 points" after a stage a little right of the middle: the number stands where the original has it, also right of the middle;
 - the stray piece of text over "Left/Right:" on `view_B0_0B`, and the garbled third line of `view_0A_19`: the record viewer draws
   one record over another there; the game doesn't;
-- "pts" that is too small to read in a sheet of nine frames: the `level_*` scenes show it larger.
+- "pts" that is too small to read in a sheet of nine frames: the `level_*` scenes show it larger;
+- the small lettering on the four walls of the battle arena: "BOMBERMAN B-DAMAN" in the original's own art (checked at full
+  size);
+- text too small to judge in a sheet of nine frames of a playthrough: compare it with the scene of the same screen
+  (`com_level`, `battle_*`, `rules`, ..), and call it an issue only if you see a fault, not because of the scale.
 
 ## Verdicts
 One line per id in the chunk: `id<TAB>ok|issue<TAB>what and where` (for an issue: which frame, which text, what is wrong).

@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release (not started; 8 passed 2026-12-22). `build/bdaman_en.sfc` has every label in English.
+- **Phase:** 9. Release (passed 2026-12-23). Version 1.0 is built and verified, not published.
 - **Done:**
   - Phase 0, setup (2026-12-22): repo wired, MesenCE qa-3, asar 1.91 and Flips 198 in `tools/`, guard and input proven.
   - Phase 1, recon (2026-12-22): notes in `docs/re/` (index: `docs/re/README.md`), checked by `tests/test_recon.py`.
@@ -31,16 +31,22 @@ Updated at the end of every session. Keep it to what the next session needs; his
     label is, and what every pointer leads to is otherwise the same as in the original. It found nothing to fix, so the ROM is
     the one of phase 6. Not covered: the maps of records that became wider, and how anything looks. New places the build pokes
     go into `tbl/writes.tsv`.
-  - Phase 8, QA in the emulator (2026-12-22): `tools/qa.py check` passes. It covers every scene and 16 playthroughs
+  - Phase 8, QA in the emulator (2026-12-22): `tools/qa.py check` passes. It covers every scene and 17 playthroughs
     (`tools/debug/flows.tsv`: tutorial, levels, last level to the ranking, ending, battle, editor, options, files, stress saves),
-    each as a sheet with a verdict by `claude:claude-opus-5-6:high`, and `tools/textseen.py`, which finds 457 of the 459 English
+    each as a sheet with a verdict by `claude:claude-opus-5-6:high`, and `tools/textseen.py`, which finds 462 of the 464 English
     lines in the shots pixel by pixel. The other two never show (`docs/text_unshown.tsv`).
     - Found and fixed: "Time's up!" had overwritten the "!" of HURRY UP!; NO DATA left "ts" beside an erased file; shadows of the
       kana on the ending's bombs; about ten places where text stood off its middle or against a frame. The first two showed only
       in playthroughs, not in warps. Waived findings, with reasons: `docs/polish.md`. New rulings: D17, D18.
     - Not covered: a duel started from the title (the game asks for a second pad, which the routes don't press; its screens were
       reached by warps), and real hardware.
-- **Next:** phase 9: `tools/release.py`, agent playtests on the release candidate, README.
+  - Phase 9, release (2026-12-23): `tools/release.py --version 1.0 --force` passes every gate (3-4 min) and writes
+    `release/Bomberman_B-Daman_EN_v1.0.zip` (patch and README; `release/` is not in git).
+    - Six agent playtests on two release candidates; every line is settled in `docs/bugs.md`. They found five drawings that the
+      survey had missed (rows 81-83: the parts messages, the roulette's blank, the sign in a dud egg), all English now. No scene
+      had loaded them; `tools/debug/unseen.py` draws what no scene shows, and all of it was looked at.
+    - New rulings: D19 (DUD), D20 (Retry stays), D21 (rank).
+- **Next:** nothing in the plan. Publishing (`gh release create`, repo visibility) is the user's step.
   - The verdicts of the story pass and of the visual QA are in `work/` (not in git). A clone without them needs new passes
     (`tools/translated.py --review`; `tools/qa.py tour`, then `review`) before the checks can succeed.
 - **Rules for the English that the build enforces** (`docs/re/english.md`):

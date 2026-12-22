@@ -30,3 +30,12 @@ None.
   セーブ　する　しない, and the cursor starts on No.
 - [x] 0027: the certified "level" is what the next screen calls a rank, and LEVEL 1 is a set of stages. Fixed: "Your rank
   this time is" (set_0F).
+
+## Release candidate 2 (2026-12-22, SHA-1 44558a4e)
+
+### parts (custom parts, its ten stages, the master's score, the next change of parts)
+- [x] 0022: Start freezes a stage of this mode without a menu or a word. Ruled: replayed on both ROMs, the original does the same.
+
+### duelend (duel result; level 10, rank, name entry, ranking, certificate, ending, staff roll; options)
+None. An 8-letter name came back as typed on the ranking and the certificate, also after a power cycle. Not played: a duel from
+the title, which needs a second pad (its screens are covered by warps in the QA tour).
