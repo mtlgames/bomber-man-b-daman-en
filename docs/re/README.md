@@ -14,8 +14,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 |---|---|---|
 | `graphics.md` | **the survey: every Japanese element on screen, with its source** | complete; checked by `tests/test_recon.py` |
 | `text.md` | encoding (player names), debug strings, pointer formats | verified |
-| `memory.md` | ROM layout, free space, text ranges, save RAM | verified, save RAM partly |
-| `screens.md` | screen ids, warp, headers, background sets | verified |
+| `memory.md` | ROM layout, free space, text ranges, save RAM | verified; edited stages not mapped |
+| `screens.md` | screen ids, debug tool, what picks each variant, headers, background sets | verified |
 | `tilemaps.md` | the 218 label and window records | verified |
 | `graphics-format.md` | packed tiles, raw fonts | verified |
 | `sprites.md` | object types, frames, staff roll | verified; battle label placement not traced |

@@ -11,5 +11,13 @@
 - graphics.md §Survey: take several dumps per screen. Tiles often arrive after the map, and an early dump shows blanks.
 - graphics.md §Survey: render table records that no code seems to use as well, with several screens' tiles: two looked
   like garbage and were text.
+- emulator-qa.md §Hooks: `emu.getState()` in a hook that runs per object per frame made a 123-scene run take 3m20s
+  instead of 1m05s. Stop calling it once the hook has nothing left to prove.
+- emulator-qa.md §Debug tool: a game without strings still gets a viewer: point a per-frame `JSL` at a stub in blank ROM
+  (`emu.write` to `snesPrgRom`) that calls the game's own label routine with an id from a mailbox byte. Reload a
+  savestate between ids, compare VRAM with the ROM record, and still look at the sheets (hidden layer, wrong tiles).
+- emulator-qa.md §Debug tool: `scene_states.py --sav-flag` runs the warp script with no SCENE, so its SCENE_OK check must
+  not require that a warp happened (the template sets `warped` for this; a rewritten script can lose it).
+- emulator-qa.md §State library: `scene_states.py` starts scenes in file order; list the longest runs first.
 - SKILL.md ground rules: context-mode also trims Bash output above ~4 KB, not only whole-file Reads. Write to a file and
   Read parts of it.

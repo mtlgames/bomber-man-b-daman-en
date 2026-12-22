@@ -35,7 +35,7 @@
 | 20-83 | normal stages 1-100 (00 is also a stage) |
 | 84-87 | stages of the attract demo |
 | 89-8F | plain stages |
-| 90 | results (duel), drawn as the certificate |
+| 90 | empty lead-in after a duel; goes on to 09 by itself |
 | 91 | duel result message |
 | 92 94-98 | tutorial demos |
 | 93 | intro with spotlights, then the title |
@@ -47,6 +47,27 @@
 | 9F | encouragement message, then title |
 | A1 A3 | level score; A3 also asks to save |
 | A2 | master's score message, then save |
+
+## Debug tool and what picks each variant (verified: every one has a proof shot)
+
+`python -X utf8 tools/debug/regen.py` opens every scene of `tools/debug/scenes.tsv` from a cold boot (state and shot in
+`work/states/`), loads the stress saves, and draws every text record with the viewer. `scenes.lua` says how a scene is
+reached; `warp.lua`'s header has the single-scene and viewer commands.
+
+| Value | Picks |
+|---|---|
+| `0DB1` rank 0-9 | certificate name and comment (read at `82:ACCC`), level-certified pieces (table `81:B1CF`) |
+| `7E:207A`, `7E:207C` | duel scores: 1P wins, 2P wins (record 40), draw (41, 42); compared at `81:B282` |
+| `0E0B` battle clock, seconds | `0F` HURRY UP!, `2D` skull roulette if `0E17`, `00` そこまで！ then win or ひきわけ |
+| `0E49`+n, `0E22`+n | points in the round, rounds won |
+| `0E12` `0E13` `0E14` `0E17` | battle rules: rounds, time, custom parts, skull roulette |
+| `0E14` on, match not over | パーツルーレット after a won round (`81:D782`) |
+| `0D76` bit 40 | endless mode: 最高記録 at the stage start (`82:E4E7`) |
+| `0D7D` | stage preview on (`FF`) or off |
+| `30:6098-9A` | used file slots: score shown, restart and clear prompts |
+
+The viewer repoints the per-frame call at `80:8237` to a stub in blank ROM (`80:EF00`), which calls `80:CF66` with any
+record id. Records with no caller in the game (09, 0A, 45) can be seen only this way.
 
 ## Screen header and backgrounds (verified: 24 screens' uploads compared by `tools/screens.py check`)
 

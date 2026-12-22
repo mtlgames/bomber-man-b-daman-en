@@ -43,7 +43,7 @@ object type / frame (`sprites.md`), `tiles` = first packed blocks holding the gl
 | 25 | 19, rank pieces | ひよっこ, ビーダー, みならい, ひとなみ, チャレ/ンジャー, チャ/ンピオン, スーパー, ハイパー, グレート, ドクタ/ー多摩野, マスタ/ー攻略王 | map 2D-3B; tiles 0811D5 |
 | 26 | 19, last line | もっとがんばれ; やったね; すごいぞっ; やるじゃーん | map 3C-3F; tiles 07645F |
 | 27 | 19 (no caller found) | スーパービーダー and やったね as one piece each | map 09, 0A |
-| 28 | 19 | な (piece placed before だ) | map 40 |
+| 28 | 91 duel, 2P wins | 2 (one digit drawn over the 1 of １Ｐの勝ちっ！) | map 40 |
 | 29 | 91 duel result | 対　で/１Ｐの勝ちっ！/がんばったね！; banner | set 20; tiles 0760D9 |
 | 30 | 91 draw, near miss | ひきわけだ; おしいっ！ | map 41, 42; tiles 07645F |
 | 31 | 9D master's score message | 今回の君のスコアは、/００００点だ！/さぁ、パーツチェンジだ！; banner | set 26 |
@@ -78,8 +78,8 @@ object type / frame (`sprites.md`), `tiles` = first packed blocks holding the gl
 | 60 | 0B save question | セーブする, セーブしない (one map per state) | map 83, 8E-90; tiles 0D47A9 |
 | 61 | 20-83 pause | つづける / リトライ (two layouts, two cursor states) | map AB-AE; font C2:107D |
 | 62 | 05 07 A3 save question | セーブ/する しない | map B2; font C1:538E |
-| 63 | 05 07 | 最高記録 | map B8; font C2:107D |
-| 64 | 20-83 stage score, under GO! and PERFECT! | (n)てん; あと(n)てん on MISS | code-built BG3 words; font C2:107D |
+| 63 | 20-83 stage start in endless mode | 最高記録 | map B8; font C2:107D |
+| 64 | 20-83 stage score, under STAGE nn, PERFECT! and MISS! | (n)てん | code-built BG3 words (`81:B60E`, てん from `81:B688`); font C2:107D |
 | 65 | 12 file select, bubble | どの/ファイルに/するの？ | set 08, map BA; tiles 0D8F95 |
 | 66 | 12 DATA CLEAR chosen | どの/ファイルを/消すの？ | map BB; tiles 0D8F95 |
 | 67 | 12 empty slot | DATAなし | map BE; tiles 0D88A3 |

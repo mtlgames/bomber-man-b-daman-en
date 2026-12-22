@@ -46,15 +46,28 @@ live data: don't use them.
 | 03B19B on | debug strings (not translated) |
 | the nine packed runs | all other glyphs (`graphics-format.md`) |
 
-## Save RAM (partly verified)
+## Save RAM
+
+From the copy tables at `80:8BFD` (load), `80:8CA2` (options and ranking) and `80:8E13` (per slot): length, WRAM pointer,
+SRAM pointer. `tools/debug/save.py` holds the field map and edits a save. **Verified** by cold-booting edited saves:
+slot scores, totals, start level and used flags show as written. The rest is read from the code.
 
 | Offset | Contents |
 |---|---|
 | 0000 | `00-0F`, then `B_DAMAN Ver 0.1 ` (signature) |
+| 0030-0034 | options: preview (`FF` on), sound (1 mono), tries, two more |
+| 0039 | 15 bytes: the edited B-Damans' looks |
+| 0048 | five ranking scores, 16-bit |
 | 0052 | five ranking names, 8 bytes each (`text.md`) |
-| 0098-009A | file slot used flags; setting them by hand opens the confirm box (**verified** in game) |
-| 028C | last slot chosen |
+| 007A | five ranks, then five more 5-byte lists with each entry's B-Daman |
+| 0098-009A | times played per file slot; 0 = empty |
+| 00A0-00A2 | level the cursor starts on |
+| 00A4 + 7A * slot | total (16-bit), ten level scores (16-bit), 100 stage scores (bytes, 0-100) |
+| 0212 | a fourth block like that, used by screen A3 (for duels: guess) |
+| 028C, 028D | last slot chosen, best rank |
+| 0346 | best record of the endless mode |
+| 0348-034A | rank per slot |
 | 1FF0 | `0F-00` (end signature) |
 
-Scores, options and edited stages are in between, not mapped. No checksum seen: the hand-set flags were accepted while
-the game ran (a cold boot with an edited save is not tested).
+No checksum: a routine at `80:8B3C` sums the save into 1FEE, but the callers enter at `80:8B3B`, an `RTS`. A wrong
+signature makes the game start a new save. Edited stages are not mapped.

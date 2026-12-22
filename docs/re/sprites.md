@@ -32,6 +32,10 @@ BATTLE, START!, パーツルーレット, HURRY UP!, そこまで, ひきわけ,
 search of all frames found none that spells one of these words (PERFECT! not searched), so the code places the letters (**not traced yet**; the letters and their order are verified from
 OAM for START!). Find that code before changing word lengths (phase 5).
 
+Where to start looking (**verified** as the calls that make the labels appear; the letter code itself is not read yet):
+spawn id `16` is そこまで！ (`80:B166`), `1C` HURRY UP!, `17` ひきわけ and `18-1B` nP WIN! (`81:D986`), `1E`
+パーツルーレット (`81:D782`).
+
 ## Staff roll (verified: the whole roll was recorded, and the script parses to its end byte)
 
 Script at `82:C66D`, 4-byte records, read by the type `32` spawner around `82:C585`:

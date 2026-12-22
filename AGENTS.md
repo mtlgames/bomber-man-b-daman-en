@@ -7,6 +7,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Build:    `python -X utf8 build.py`        -> build/bdaman_en.sfc (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/bdaman_en.sfc --out work/qa/smoke --route tools/routes/boot.txt --smoke`
+- Scenes:   `python -X utf8 tools/debug/regen.py [--only PREFIX]` (every scene of `tools/debug/scenes.tsv` from a cold boot, stress saves, record viewer; ~70 s). One scene: `emu.py ... --script tools/debug/warp.lua --var "SCENE='options'"`. Any label record: `tools/debug/viewer.py OUT 52`. Edited saves: `tools/debug/save.py`. Never ask the user to play to a scene: add it to `scenes.lua` + `scenes.tsv`
 - Doctor:   `python -X utf8 tools/doctor_check.py` (phase-0 check: repo wiring, guard, build + smoke)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (added in phase 9: patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
