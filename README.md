@@ -1,7 +1,7 @@
-# <Game title> English translation
+# Bomberman B-Daman English translation
 
-Unofficial English fan translation of **<Game title>** (<platform>, <publisher>, <year>): the source text and tools
-that build the patch.
+Unofficial English fan translation of **Bomberman B-Daman** (Super Famicom, Hudson Soft, 1996): the source text and
+tools that build the patch.
 
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
 no game data you can play; you need your own dump of the Japanese game.
@@ -13,13 +13,12 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Dialogue and tutorials | Not started |
+| Menus and system messages | Not started |
+| Graphics with text | Not started |
+| Credits | Not started |
 
-Known issues: <none known / see [Issues](../../issues)>.
+In development: no release yet. Known issues: see [Issues](../../issues).
 
 ## What's here
 
@@ -40,11 +39,12 @@ Known issues: <none known / see [Issues](../../issues)>.
 Needs Python 3.12+ and your own dump of the Japanese game.
 
 ```sh
-git clone https://github.com/minhnhattonthat/<repo>
-cd <repo>
-# copy your dump to: rom/<file>
-#   (<size> bytes, SHA-1 <sha1>; the build refuses any other dump, see rom.sha1)
-python -X utf8 tools/build.py                          # -> build/<game>_en.<ext>
+git clone https://github.com/mtlgames/bomber-man-b-daman-en
+cd bomber-man-b-daman-en
+# copy your dump to: rom/Bomber Man B-Daman (Japan).sfc
+#   (1048576 bytes, no copier header, SHA-1 1f1698bfde71cabbcb7ea57bf0ba69141362e562;
+#    the build refuses any other dump, see rom.sha1)
+python -X utf8 build.py                                # -> build/bdaman_en.sfc
 python -X utf8 tools/check.py                          # tests + text lint
 ```
 
@@ -56,8 +56,9 @@ If you enjoy this translation, you can support my work on Ko-fi:
 
 ## Licence
 
-Tools and English translation: MIT. The original Japanese text in `script/` is <publisher>'s and is included only so
-the translation can be checked against it. <Game title> is (c) <publisher>; this project is not affiliated with them.
+Tools and English translation: MIT. The original Japanese text in `script/` is Hudson Soft's and is included only so
+the translation can be checked against it. Bomberman B-Daman is (c) 1996 Hudson Soft; this project is not affiliated
+with them or the current rights holder.
 Do not share patched ROMs.
 
 The translation was made with extensive AI assistance (Claude by Anthropic). Corrections are very welcome.

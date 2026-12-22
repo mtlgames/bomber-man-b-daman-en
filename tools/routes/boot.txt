@@ -1,0 +1,10 @@
+# Cold boot: Hudson and JBA logos, title menu, NEW GAME, file select (slot 1), character select.
+600 -
+4 start
+200 -
+4 start
+200 -
+4 start
+200 -
+4 start
+200 -
