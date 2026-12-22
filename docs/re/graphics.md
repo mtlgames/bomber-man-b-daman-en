@@ -25,6 +25,7 @@ object type / frame (`sprites.md`), `tiles` = first packed blocks holding the gl
 | 7 | 01 18 (duel, battle) | まだ続けるの？ | map 0B; tiles 0864AA |
 | 8 | 02 09 90 certificate, rank line | ひよっこビーダー, みならいビーダー, ひとなみビーダー, チャレンジャービーダー, チャンピオンビーダー, スーパービーダー, ハイパービーダー, グレートビーダー, ドクター多摩野, マスター攻略王 | map 0C-15; tiles 0695E1 |
 | 9 | 02 09 90 certificate, fixed text | 認定証; なまえ; ランク; とくてん; てん; マスター攻略王 (signature); the comment of row 10. The name, rank and score are drawn at run time | set 1C; tiles 0684D6 |
+| 9a | 02 09 certificate, JBA stamp | the right half of 王: the stamp lies over the end of row 9's signature, and its tiles hold that ink too | map 20; tiles 068F80:E, 069160:2, redrawn by `ART` in `tools/layout.py` |
 | 10 | certificate comment by rank (17 letters; the ！ after them is part of row 9's background) | ビーダーでんせつをつくるのはキミだ！ | map 72; tiles 0684D6 |
 | 11 | " | キミがめざすのは、こうりゃくおうだ！ | map 73 |
 | 12 | " | まだまだ！しゅぎょうはこれからだぞ！ | map 74 |
@@ -122,8 +123,8 @@ In order. Role lines are katakana, names hiragana.
 
 ## Checked, no Japanese
 
-Tilemap records: map 05-07, 16-1F, 20, 21, 2C, 47-4A, 4F, 51, 63-6C, 6F, 7C, 7E-81, 84-88, 9A, 9B-9D, 9F, A5-A9, AA, B3-B6, BC, BD, C9-D7, D8, D9.
-These are colour and face pickers, digits, the JBA stamp, arrows, scenery, and labels already in English (PUSH START
+Tilemap records: map 05-07, 16-1F, 21, 2C, 47-4A, 4F, 51, 63-6C, 6F, 7C, 7E-81, 84-88, 9A, 9B-9D, 9F, A5-A9, AA, B3-B6, BC, BD, C9-D7, D8, D9.
+These are colour and face pickers, digits, arrows, scenery, and labels already in English (PUSH START
 BUTTON, the title menu, LEVEL n, PREVIEW!, ORIGINAL STAGE, EDIT, EDIT STAGE, GO!, DATA CLEAR).
 
 Unknown: map 4B-4E (4x4 tiles on BG3; no caller found and no toured screen has tiles that make a picture there).
@@ -142,11 +143,15 @@ options font (`01598E`), PREVIEW and digits in the pause font (`02107D`).
 `tbl/elements.tsv` lists the 224 labels behind these rows and `tools/script.py` decodes them; `tests/test_script.py` compares
 the text with this table. Three more checks, **verified** 2026-12-22:
 
-- `tools/debug/onscreen.py`: all 681 pieces of Japanese in the 123 dumped scenes (backgrounds and sprites) are in the list. It
+- `tools/debug/onscreen.py`: all 865 pieces of Japanese in the 132 dumped scenes (backgrounds and sprites) are in the list. It
   only knows drawings in `tbl/jp.tsv`, and one scene (battle, mode 4) is checked for sprites only.
 - `tools/script.py render --rest`: what the decoder leaves of each label was looked at, and holds no Japanese.
 - The tiles no label uses in the packed blocks and fonts that hold letters were looked at: digits, Latin letters, art and the
   spare lettering above. Map 4B-4E stay unknown.
+
+None of these can see half a letter inside a drawing, which is how the stamp (row 9a) was missed. `tools/debug/beside.py` shows
+all art that touches a letter or a changed cell, original beside English. **Verified** 2026-12-22 on its sheets: the stamp was
+the only such place on the backgrounds; all others hold frames, digits, cursors and scenery. It does not look at sprites.
 
 Some records are drawn at a second place: 0C-13 also in the ranking (screens 03, 08) at column 16, where 16 tiles reach the
 screen edge; BE once for each empty slot.

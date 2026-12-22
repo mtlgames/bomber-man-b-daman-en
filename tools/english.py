@@ -341,7 +341,18 @@ class Insert:
         self.pictures[id_, n] = {at for at, c in dots.items() if style.outline < 0 or c == style.outline}
         return dots
 
+    def art(self):
+        """The drawings an old letter ran into (layout.ART), once its label is English"""
+        for id_, tiles in layout.ART.items():
+            if not self.marked and not self.texts.get(id_):
+                continue
+            for ref, rows in tiles.items():
+                if ref in self.tiles.free:
+                    raise ValueError(f"tile {ref} is art, but tbl/free.tsv gives it to the letters")
+                self.tiles.new[ref] = [[int(c, 16) for c in row.replace(".", "0")] for row in rows]
+
     def run(self):
+        self.art()
         for id_ in layout.BOXES:
             if id_.startswith("staff") or not self.marked and not self.texts.get(layout.EMPTY.get(id_, id_)):
                 continue

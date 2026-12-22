@@ -15,4 +15,7 @@ Minor findings of the reviews, ticked when fixed or waived. `[x]` with no reason
   lines should match
 - [x] map_B8 (story pass) - "Best Record" - waived: 81 pixels, the box has 80
 - [x] set_1D (batch review) - "Top 5 B-Ders!" - waived: each half has its own color, and it matches "B-Der Ranks!"
+- [x] set_13 (phase review) - "GO! GO!" covered the banner's outline: now a pixel clear of it on all sides
+- [x] set_20 (phase review) - "0 to      0" is spaced unevenly - waived: duel scores add up the points of all stages, and a second
+  score of four digits fills the gap ("9600 to 8400", scene `duel_points`); "to" further right would cover its first digit
 - [x] staff_30 (batch review) - spelling of ウーゴン パリラー unconfirmed - waived: D15

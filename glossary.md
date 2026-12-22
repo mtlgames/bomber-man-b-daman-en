@@ -20,8 +20,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Characters
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| しろボン | Shirobon | 8 | default ranking name; the build has these five in `tools/names.py` | White Bomber |
-| くろボン | Kurobon | 8 | default ranking name | Black Bomber |
+| しろボン | Shirobon | 8 | default ranking name; the build has these five in `tools/names.py`. Romanized, against D2: a name field holds 8 letters (D11), "White Bomber" has 12 | White Bomber |
+| くろボン | Kurobon | 8 | default ranking name; romanized for the same reason | Black Bomber |
 | JBA | JBA | 8 | All Japan B-Daman Association, on its logo in English | |
 | ハニー | Honey | 8 | default ranking name | |
 | コテツ | Kotetsu | 8 | default ranking name | |

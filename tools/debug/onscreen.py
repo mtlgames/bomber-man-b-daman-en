@@ -14,6 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.append(str(ROOT / "tools"))
+import english  # noqa: E402
 import script  # noqa: E402
 import screens  # noqa: E402
 import tilemaps  # noqa: E402
@@ -24,6 +25,12 @@ from vram import OUT as DUMPS, scenes  # noqa: E402
 JAPANESE = re.compile(r"[\u3041-\u30fa\u4e00-\u9fff]")
 PAGE = 0x400  # words of a 32x32 tilemap
 MISSING = "NOT IN THE SCRIPT"
+ENGLISH_ONLY = {"name_typed", "name_fixed"}  # keys for the English letter grid: on the original they end on another screen
+
+
+def originals():
+    """The scenes that show the same screen on the original ROM"""
+    return sorted(set(scenes()) - ENGLISH_ONLY)
 
 
 def letters(jp):
@@ -58,6 +65,12 @@ def drawn_at(data):
     return out, records, free
 
 
+def layout(name):
+    """The scene's tiles; one without rows in tbl/vram.tsv has those of another scene of its screen"""
+    known, screen = script.pieces(), english.scene_screens()
+    return script.layout(name if name in known else next(s for s in known if screen[s] == screen[name]))
+
+
 def backgrounds(name, vram, ppu):
     """[(tilemap page, Grid)]"""
     get = dict(re.findall(r"^ppu\.(\S+?)=(\S+)$", ppu, re.M))
@@ -67,7 +80,7 @@ def backgrounds(name, vram, ppu):
         size = 1 + (get[f"layers[{n}].doubleWidth"] == "true") + 2 * (get[f"layers[{n}].doubleHeight"] == "true")
         for k in range(size):
             pages[(at + k * PAGE) % 0x8000] = "bg3" if n == 2 else "bg"
-    return [(p, script.Grid(vram, 2 * p, 32, 32, plane, script.layout(name))) for p, plane in sorted(pages.items())]
+    return [(p, script.Grid(vram, 2 * p, 32, 32, plane, layout(name))) for p, plane in sorted(pages.items())]
 
 
 def sprites_on(name, oam):
@@ -79,7 +92,7 @@ def sprites_on(name, oam):
         if y < 0xE0 and not high & 1 and (x, y, big) not in seen:
             seen.add((x, y, big))
             entries.append((y, x, (tile | attr << 8) & ~script.Frame.BIG | big * script.Frame.BIG))
-    return script.Frame(entries, script.layout(name))
+    return script.Frame(entries, layout(name))
 
 
 def main():
@@ -88,7 +101,7 @@ def main():
     said = [letters("".join(ln["jp"] for ln in script.label(e["src"], e["scene"]).decode()[0]))
             for e in script.elements() if e["src"].startswith(("spr:", "staff:"))]
     bad = pieces = skipped = 0
-    for name in sorted(scenes()):
+    for name in originals():
         d = DUMPS / name
         ppu = (d / "end.ppu.txt").read_text(encoding="utf-8")
         found = []
@@ -116,7 +129,7 @@ def main():
             bad += note == MISSING
             if note or "--all" in sys.argv[1:]:
                 print(name, where, jp, note)
-    print(f"{len(scenes())} scenes, {pieces} pieces of Japanese, {bad} not in the script"
+    print(f"{len(originals())} scenes, {pieces} pieces of Japanese, {bad} not in the script"
           f" ({skipped} scenes not in mode 1: sprites only)")
     sys.exit(bool(bad))
 

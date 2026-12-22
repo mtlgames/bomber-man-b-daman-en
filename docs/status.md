@@ -8,7 +8,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 1, recon (2026-12-22): notes in `docs/re/` (index: `docs/re/README.md`), checked by `tests/test_recon.py`.
     - **The game has no text strings** except player names. All text is tiles: 218 label records, 35 background sets
       and sprites. `docs/re/graphics.md` is the full script (80 rows plus the staff roll).
-  - Phase 2, debug tool (2026-12-22): `tools/debug/regen.py` passes: 133 scenes from a cold boot, two stress saves (with 8-letter
+  - Phase 2, debug tool (2026-12-22): `tools/debug/regen.py` passes: 134 scenes from a cold boot, two stress saves (with 8-letter
     names), and all 125 records in the record viewer. How each variant is picked: `docs/re/screens.md`.
   - Phase 3, identity build (2026-12-22): `tools/image.py` splits the ROM into parts and pointers and packs it back byte for byte.
     Parts can grow, move and be added; `tools/debug/shuffled.py` proves the pointers in the emulator.
@@ -22,7 +22,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Written by one agent, then reviewed by `claude:claude-opus-5-6:high`: two batch reviews and a story pass of the four
       chapters in `docs/synopsis.md`, repeated after each change until all were `ok`. Minor findings: `docs/polish.md`.
     - Voices: `docs/style-reference.md`. Terms: `glossary.md`. New rulings: D14-D16.
-    - The survey's rows (`docs/re/graphics.md`) and the script are the same text, so no redraw is left over.
+    - The survey's rows (`docs/re/graphics.md`) and the script are the same text. One more redraw: the JBA stamp of the
+      certificate, which held half of the old 王 (row 9a, `ART` in `tools/layout.py`; found by the phase review, fixed).
+      `tools/debug/beside.py` finds such places; its sheets show no other on the backgrounds. Sprites are not covered by it.
     - The host's ribbon and the stadium banner lost the specks the old letters left; the art around them stays whole (`front` and
       `soft` in `tools/layout.py`).
 - **Next:** phase 7. The text is in the build already. Missing: `romdiff.py` from the skill with the allowed ranges (nothing written
@@ -43,7 +45,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   stadium banner 48 px; score tables 16 px ("pts" in the tiny font); certificate comment 168 px.
 - **For later phases:**
   - README must say that ranking names in a save of the Japanese game show wrong (D11).
-  - The scenes `victory_3p` and `victory_4p` have broken sprites on the original ROM too: the warp skips the player setup.
+  - The scenes `victory_2p`, `victory_3p` and `victory_4p` have broken sprites on the original ROM too: the warp skips the player setup.
   - Demo bubbles are timed by the demo, so a scene's frame budget holds after the redraw. If a scene misses after a code
     change, check its shots first, then its budget in `scenes.tsv`.
 - **Research:** no earlier English patch turned up, but romhacking.net could not be read (403), so that is unconfirmed.

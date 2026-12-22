@@ -62,6 +62,7 @@ view_45_07	7E117B=07	560	# rows 23
 duel_win	7E117B=91	460	# rows 29
 duel_lose	7E117B=91	460	# rows 28 29
 duel_draw	7E117B=91	460	# rows 30
+duel_points	7E117B=91	460	# rows 29
 master_parts	7E117B=9D	460	# rows 31
 master_cheer	7E117B=9F	460	# rows 32
 master_save	7E117B=A2	460	# rows 33

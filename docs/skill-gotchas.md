@@ -54,5 +54,9 @@
   English is drawn in another font.
 - graphics.md §Edit and re-import: turning a letter's colours into paper leaves its soft edges as specks and eats art in the same
   colours. Zoom to 4 or more on the first redraw of each style; at full size it looks clean.
+- graphics.md §Survey: a drawing laid over the end of a line holds a piece of the last letter in its own tiles (the 王 under the
+  JBA stamp). No list of labels shows it: look at every unchanged tile next to a changed one, original beside English, zoomed.
+- emulator-qa.md §Debug tool: a scene added for the English build only can break the tools that read dumps of the original ROM.
+  Re-run them after adding scenes.
 - translation.md §Review: `review_agent.py` with claude can't run `batches.py fit`, so reviewers guess widths. Measure each
   suggestion before taking it.

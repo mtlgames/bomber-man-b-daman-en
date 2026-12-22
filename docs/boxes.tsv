@@ -55,7 +55,7 @@ score heading	px	56	work/marker/level_normal.png	map_6E#1 at 160,186
 score table points	px	16	work/marker/level_normal.png	map_22#1 at 104,62
 select question	px	192	work/marker/char_battle.png	map_00#1 at 32,25
 select yes no	px	56	work/marker/char_again.png	map_08#1 at 64,185
-stadium banner	px	53	work/marker/victory_2p.png	set_13#1 at 197,65
+stadium banner	px	53	work/marker/victory_2p.png	set_13#1 at 198,68
 staff heading	px	208	work/marker/staff_0.png	staff_00#1 at 32,80
 staff name	px	160	work/marker/staff_0.png	staff_01#1 at 80,112
 stage points	px	48	work/marker/stage_perfect.png	words_ten_stage#1 at 144,137

@@ -74,6 +74,19 @@ def test_labels_that_share_a_map_must_agree(rom):
     assert not same.problems and [p.id for p in other.problems] == ["map_AC"]
 
 
+def test_the_stamp_lost_the_ink_of_the_signature(rom):
+    """The 王 of the old signature ran into the JBA stamp of the certificate"""
+    old, new = script.load(), english.insert(image.unpack(rom)).tiles
+    ink = {1, 3, 4}  # black and the two greys of its edge
+    lab = script.label("map:20", "cert_0")
+    refs = {lab.ref(c) for c in lab.cells}
+    assert len(refs) == 9 and set(layout.ART["set_1C"]) < refs
+    for ref in refs:
+        was, now = old.pixels(ref), new.pixels(ref)
+        for a, b in zip(sum(was, []), sum(now, [])):
+            assert b not in ink and (a in ink or a == b), ref
+
+
 def test_the_staff_roll_is_english_as_a_whole(rom):
     job = english.insert(image.unpack(rom), False, {"staff_01": "Staff"})
     assert any(p.id.startswith("staff") for p in job.problems)

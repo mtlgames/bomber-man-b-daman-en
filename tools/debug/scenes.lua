@@ -49,6 +49,9 @@ S.level_save = { id = 0xA3, maps = { 0xB2 } }
 S.duel_win = { id = 0x91, at = { { 0x81B282, 0x7E207A, 9 } }, code = { 0x81B2A6 } }
 S.duel_lose = { id = 0x91, at = { { 0x81B282, 0x7E207C, 9 } }, last = 0x40 }
 S.duel_draw = { id = 0x91, last = 0x42 }
+-- Scores as a real duel has them, 9600 to 8400: the second one's thousands stand right after the word between them
+S.duel_points = { id = 0x91, code = { 0x81B2A6 }, at = { { 0x81B1FF, 0x7E207A, 0x80 }, { 0x81B1FF, 0x7E207B, 0x25 },
+  { 0x81B1FF, 0x7E207C, 0xD0 }, { 0x81B1FF, 0x7E207D, 0x20 } } }
 
 -- Master's messages
 S.master_parts = { id = 0x9D }

@@ -40,7 +40,7 @@ STYLES = {
     "option": Style(0, "4", 1), "help": Style(0, "f", 2), "stage": WHITE, "title": Style(0, "4"), "grid": Style(0, "2"),
     "bubble": Style(4, "2", 1), "nodata": Style(0, "ffeeedddddaaeeff", 1), "points": Style(0, "998877aaaa777889", 1),
     "ribbon": Style(6, "a", keep=(10, 2, 4, 8, 9), front=(1, 3, 5), top=-1, tight="St"),"button": Style(13, "f", inset=1, top=-1),
-    "banner": Style(2, "a", keep=(9, 10), soft=(3,), slope=0.72),
+    "banner": Style(2, "a", keep=(9, 10), soft=(3,), slope=0.54, top=-6),  # a pixel clear of its outline on all sides
     "value pink": Style(0, "6655544222444556", 1), "value blue": Style(0, "9988777222777889", 1),
     "part": Style(0, "7766555222555667", 1), "battle": Style(0, "5544333222333445", 1),
     "staff": Style(0, "7"), "roulette": Style(0, "9988776666677889", 1), "bomb": Style(5, "f", keep=(14, 15), top=-1),
@@ -82,6 +82,12 @@ BOXES, SIZE, SCREENS, STRETCH = {}, {}, {}, set()
 ERASE = {0x71: (0, 16), 0xB1: (1, 10), 0xB9: (2, 20), 0xC8: (1, 24)}
 # Pieces of a line that stay empty in English, and the label that spells the whole of it
 EMPTY = {"map_31": "map_32", "map_33": "map_34"}
+
+# Art that holds the end of an old letter: label with that letter -> {ROM tile: its new pixels, "." for colour 0}
+ART = {"set_1C": {  # the JBA stamp (record 20) lies over the 王 of the signature; its frame and J go on where the ink was
+    "068F80:E": ("5..252.5", "5..25225", "5..25.25", "5..52.55", "5.252.55", "5.55.252", "5.55.252", "5.55.55."),
+    "069160:2": ("5.55255.", "5.55252.", "5.5555..", "5.5552..", "5.252...", "5.......", "2552....", ".2555555"),
+}}
 
 
 def label(id_, *boxes, size=None, screens=(), stretch=False):
@@ -237,7 +243,7 @@ for n in range(0x08, 0x11):  # the sprite sheet has room for about 70 blocks of 
 label("spr_0E_05", Box("battle roulette", -64, -16, 128, "roulette"))  # first: it is redrawn in its own tiles
 label("spr_0E_03", Box("battle over", -32, -16, 64, "battle"))  # nine free sprites of 16 pixels for these two
 label("spr_0E_04", Box("battle draw", -40, -16, 80, "battle"))
-label("set_13", Box("stadium banner", 24, 6, 8, "banner", "l5", h=8, trim=11))  # its cloth: 5 to 53
+label("set_13", Box("stadium banner", 24, 6, 8, "banner", "l6", h=8, trim=11))  # its cloth: 5 to 53
 SAME = {}  # label -> (frame, x, y of its lettered sprite): the bombs pulse between three sizes, each with its own letters
 for n in range(4):
     label(f"spr_2F_{8 + n:02X}", Box("ending bomb", -11, -4, 16, "bomb"))
