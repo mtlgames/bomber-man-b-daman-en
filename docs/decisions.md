@@ -32,3 +32,6 @@ D10 onwards: made by the agent under D6 (pre-approved); the owner can overrule t
 | D16 | 2026-12-22 | Review agent, again | - | `claude:claude-opus-5-6:high`. Set by the harness prompt; replaces D8. |
 | D17 | 2026-12-22 | Draw in Battle Mode | "It's a draw!" (73 px), "It's a tie!" (56 px) | "It's a tie!", and the same on the duel screen. The "!" of そこまで！ belongs to HURRY UP! too, so the two battle messages have 128 pixels, not 144; "Time's up!" takes 64. |
 | D18 | 2026-12-22 | Word between two duel scores | "to", "-" | "-": four-digit scores leave 16 pixels, and "9600to8400" ran together. |
+| D19 | 2026-12-22 | スカ, the blank of the parts roulette and of an egg | Dud, Miss, Blank | "DUD": three capitals fit both boards (20 pixels), and "Miss" would read as the stages' MISS!. |
+| D20 | 2026-12-22 | リトライ in the stage pause menu, which leaves for the level select | Retry, Quit | "Retry". Three playtesters noticed that it doesn't restart the stage; the Japanese label says "retry" too, so it is the game's own naming. |
+| D21 | 2026-12-22 | 今回の君のレベルは on the certified screen | level, rank | "Your rank this time is": the next screen is "B-Der Ranks!", and LEVEL 1-10 are sets of ten stages. |

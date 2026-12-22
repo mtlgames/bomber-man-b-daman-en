@@ -41,7 +41,7 @@ def survey():
 
 def test_every_survey_row_has_a_scene():
     rows = {int(n) for n in re.findall(r"^\| (\d+) \|", survey(), re.M)}
-    assert len(rows) == 80
+    assert len(rows) == 83
     assert rows == set().union(*scenes().values())
 
 

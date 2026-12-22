@@ -97,6 +97,12 @@ object type / frame (`sprites.md`), `tiles` = first packed blocks holding the gl
 | 78 | 0A 0D 0E 1C victory | がんばれ！ (stadium banner, right side) | set 13 |
 | 79 | 9A playable ending | お し ま い, one letter on each bomb | spr 2F/08-0B, tile offset +0x100; tiles 0C7A55, 0C7B5D |
 | 80 | 9B staff roll | the credits below | spr 32, one frame a line; `sprites.md` |
+| 81 | 13 after the parts roulette | ビーダーブレード　ＯＮ！; パワーウィング　ＯＮ！; ジャイアントボム　ＯＮ！ | spr 25/00, 26/00, 27/00, tile offset +0x100; tiles 095AFD, 095E1B, 0961D2 |
+| 82 | 13 parts roulette, the blank | スカ | spr 10/05, tile offset +0x40; tiles 094661 |
+| 83 | stages 24 and 40 (screens 37, 47), a sign in an egg | スカ | spr 36/23-29; tiles 043F11 |
+
+Rows 81-83 were missed until a playtest on the release candidate: their sprites load only when a part is won or an egg breaks,
+so no dump held them. `tools/debug/unseen.py` now draws every tile no dump shows; all of its sheets were read (2026-12-22).
 
 ## Staff roll
 
@@ -140,8 +146,12 @@ options font (`01598E`), PREVIEW and digits in the pause font (`02107D`).
 
 ## How complete it is (phase 4)
 
-`tbl/elements.tsv` lists the 224 labels behind these rows and `tools/script.py` decodes them; `tests/test_script.py` compares
-the text with this table. Three more checks, **verified** 2026-12-22:
+`tbl/elements.tsv` lists the 229 labels behind these rows and `tools/script.py` decodes them; `tests/test_script.py` compares
+the text with this table. Four more checks, **verified** 2026-12-22:
+
+- `tools/debug/unseen.py`: draws every tile that is loaded or packed but that no dump shows. This is the only one that finds
+  what loads on demand (rows 81-83). After reading all its sheets: ランキング (`06ABA1`, `06AD0B`), 攻略王 (`076E89`), サ
+  (`0C9E92`) and the debug menu's kana font are spare. No tilemap record or background set uses them.
 
 - `tools/debug/onscreen.py`: all 865 pieces of Japanese in the 132 dumped scenes (backgrounds and sprites) are in the list. It
   only knows drawings in `tbl/jp.tsv`, and one scene (battle, mode 4) is checked for sprites only.

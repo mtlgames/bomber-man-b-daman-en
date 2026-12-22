@@ -35,4 +35,6 @@ Minor findings of the reviews, ticked when fixed or waived. `[x]` with no reason
 - [x] map_76, map_79 (visual QA) - the "!" stands next to the JBA stamp - waived: the frame leaves no room to the left, and the
   stamp covers the signature in the original
 - [x] map_83 (visual QA) - "Don't Save" fills its button - waived: so does セーブしない
+- [x] map_02 (story pass, phase 9) - "What about hands and feet?" for "And the hands and feet?" - waived: the short question
+  runs on from "What color for the body?" as the Japanese does
 - [x] map_7B (story pass) - "You're the No. 1 B-Der!" - waived: it would lose せかいいち, "in the world"

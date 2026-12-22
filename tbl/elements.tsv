@@ -161,6 +161,11 @@ spr_18_10	parts	76	spr:18/10	part_4_2	-
 spr_0E_03	battle	77	spr:0E/03+80	battle_won	-
 spr_0E_04	battle	77	spr:0E/04+80	battle_draw	-
 spr_0E_05	battle	77	spr:0E/05+80	battle_parts	stage screens draw PERFECT! with this frame too
+spr_25_00	battle	81	spr:25/00+100	battle_on_blade	the part the winner of a round gets for the next one
+spr_26_00	battle	81	spr:26/00+100	battle_on_wing	as spr_25_00
+spr_27_00	battle	81	spr:27/00+100	battle_on_bomb	as spr_25_00
+spr_10_05	battle	82	spr:10/05+40	battle_blank	the blank of the parts roulette, a tile of 24 pixels: no part this time
+spr_36_29	stage	83	spr:36/29+120	stage_egg	a sign that comes out of an egg without a dinosaur in it
 set_13	scenery	78	set:13.0	victory_2p	stadium banner
 spr_2F_08	scenery	79	spr:2F/08+100	ending	one letter on a bomb
 spr_2F_09	scenery	79	spr:2F/09+100	ending	one letter on a bomb

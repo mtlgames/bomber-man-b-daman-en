@@ -78,6 +78,10 @@ class Allowed:
         self.cells |= {lab.place(c) for c in cells}
 
     def frame(self, id_, lab):
+        if id_ in layout.SIGNS:  # only the tiles change, and only those of the sprites with letters
+            self.tiles |= {lab.layout.ref("obj", (lab.cells[c] + lab.add + i + 16 * j) & lab.TILE)
+                           for c in lab.decode()[1] for j in range(c[2] // 8) for i in range(c[2] // 8)}
+            return
         self.frames.add(min(lab.at.values()) - 3)
         if id_.startswith("staff") or not layout.STYLES[layout.BOXES[id_][0].style].keep and id_ != "spr_0E_05":
             return  # new tiles; the others are redrawn in their own

@@ -71,5 +71,13 @@
   frame of an object as used, and read the code before calling a frame unused.
 - graphics.md §Edit and re-import: letters on shaded art have a shadow in the colours of the art. Where several copies of the art
   carry different letters, take each pixel from the copy whose letter does not cover it.
+- graphics.md §Survey: draw every packed tile that NO scene dump shows, and look at all of it. Sprites that load only after a
+  random or rare event (a roulette result, a dud egg) are in no dump, so the survey, the on-screen scan, the leftover scan and
+  textcover all pass with Japanese left. Here: 5 drawings, found by the first playtester who played on to a second round.
+- platform-snes.md: a table "object type -> sprite sheet" gives a static list of every sheet to look at, whatever the scenes
+  reach.
+- emulator-qa.md §Tour: check once that each playthrough shows the screen it is named after. The "options" route opened
+  RANKING, because a used save adds CONTINUE to the title menu, and every verdict on its sheets was still "ok".
+- pipeline.md §Checks: a leftover-Japanese scan by pixels has to skip layer pages that are scrolled off the screen.
 - emulator-qa.md §Contact sheets: put "original art, same in the Japanese build" items into the visual-QA brief after the first
   round. A reviewer without the paired original (saves only the patched build can load) reports them again.

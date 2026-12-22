@@ -34,9 +34,9 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("out", nargs="?", default=str(OUT))
     ap.add_argument("--rom", default=str(ROOT / "rom" / "Bomber Man B-Daman (Japan).sfc"))
-    ap.add_argument("--only", default="")
+    ap.add_argument("--only", default="", help="just the scenes whose name starts with this (several: a,b)")
     a = ap.parse_args()
-    out, todo = Path(a.out), {n: f for n, f in scenes().items() if n.startswith(a.only)}
+    out, todo = Path(a.out), {n: f for n, f in scenes().items() if n.startswith(tuple(a.only.split(",")))}
     if not todo:
         sys.exit(f"no scene starts with {a.only!r}")
     base = Path(a.rom).read_bytes() + (DEBUG / "warp.lua").read_bytes() + (DEBUG / "scenes.lua").read_bytes()

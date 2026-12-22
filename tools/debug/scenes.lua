@@ -91,6 +91,8 @@ S.stage_pause = { id = 0x20, keys = "476 -;6 start;60 -", maps = { 0xAB } }
 S.stage_best = { id = 0x20, at = { { 0x82E4E7, 0x7E0D76, 0x40 } }, maps = { 0xB8 } }
 S.stage_perfect = { id = 0x20, keys = "976 -;4 a;200 -" }
 S.stage_miss = { id = 0x20, keys = "950 -;70 left;4 a;200 -" }
+-- Stage 40: the striped egg holds a sign instead of a dinosaur (object type 36 with 2 in $46)
+S.stage_egg = { id = 0x47, keys = "886 -;70 left;12 -;6 a;200 -", objs = { 0x36 } }
 
 -- File select: $30:6098-9A used flags
 local USED = { [0x306098] = 1, [0x306099] = 1, [0x30609A] = 1 }
@@ -133,6 +135,12 @@ S.battle_roulette = { id = 0x13, poke = { [0x7E0E0B] = 0x2E, [0x7E0E17] = 1 }, c
 -- Parts roulette: after a won round with custom parts on ($0E14) and fewer wins than the match needs ($0E12)
 S.battle_parts = { id = 0x13, poke = { [0x7E0E0B] = 2, [0x7E0E14] = 1, [0x7E0E12] = 3 },
   at = { { 0x80B166, 0x7E0E49, 1 } }, code = { 0x80B166, 0x81D782 } }
+-- What the parts roulette stops at ($0E16, compared at 81:F162): a part, whose message "... ON!" is an object of its own
+-- (types 25-28, all run by 81:D73D), 4 the question mark ("????? ON!", no Japanese), 5 the blank, which ends the roulette
+for name, v in pairs({ battle_on_blade = 0, battle_on_bomb = 1, battle_on_wing = 2, battle_blank = 5 }) do
+  S[name] = { id = 0x13, poke = S.battle_parts.poke, at = { { 0x80B166, 0x7E0E49, 1 }, { 0x81F162, 0x7E0E16, v } },
+    code = v == 5 and { 0x81F170 } or { 0x81D782, 0x81D749 } }
+end
 S.battle_draw = { id = 0x13, poke = { [0x7E0E0B] = 2 }, code = { 0x80B166 } }
 S.battle_won = { id = 0x13, poke = { [0x7E0E0B] = 2 }, at = { { 0x80B166, 0x7E0E49, 1 } }, code = { 0x80B166 } }
 S.battle_2 = { id = 0x17 }

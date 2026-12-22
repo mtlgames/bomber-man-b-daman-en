@@ -37,6 +37,9 @@ sprite per letter. Phase 1 missed them because a frame's tile numbers are relati
 | type 0E, 06 | STOP! after the parts roulette (state 0A of the object, `81:DA31`, sets animation 6; read from the code) | +0x80 |
 | type 0D | nP WIN! | |
 | type 1B, 04-05 | ステレオ, モノラル | +0x40 |
+| type 10, 05 | スカ, the blank of the parts roulette; 00-04 are its other pictures | +0x40 |
+| types 25, 26, 27 | the part that was won: ビーダーブレード, パワーウィング, ジャイアントボム, each with ＯＮ！; type 28 is "????? ON!" | +0x100 |
+| type 36, 23-29 | スカ on the sign in a dud egg (`$46` = 2), the same three sprites in all seven frames | +0x120 |
 | type 2F, 08-0B | お し ま い on the ending's bombs; 04-07 and 0C-0F are the same letters in two other sizes | +0x100 |
 
 - Changing a word's length means editing its frame, which `image.py` can grow and move. No code patch is needed.
@@ -45,6 +48,10 @@ sprite per letter. Phase 1 missed them because a frame's tile numbers are relati
 
 Spawn table at `81:8D23`, 8 bytes per spawn id: type first, frame variant last. `16` = 0E/1, `17` = 0E/2, `18-1B` = 0D/0-3,
 `1C` = 0E/3, `1E` = 0E/4. (The variant is an animation number, not the frame number.) Callers: `80:B166`, `81:D986`, `81:D782`.
+
+Which sheet an object type loads: word table at `81:96AC` (type to entry; FFFF = none, 8001 = the scene's own sheet), entries at
+`CB:0207` (4 bytes: block count, 24-bit pointer). The parts roulette stops at `7E:0E16` (0 blade, 1 bomb, 2 wing, 4 "?????", 5
+blank; compared at `81:F162`); `81:D73D` runs the messages for 180 frames. Eggs: stages 24 and 40 (screens 37, 47).
 
 ## Staff roll (verified: the whole roll was recorded, and the script parses to its end byte)
 

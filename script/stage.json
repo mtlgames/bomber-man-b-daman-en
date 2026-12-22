@@ -141,5 +141,28 @@
   "status": "done",
   "notes": "",
   "context": "follows the score"
+ },
+ {
+  "id": "spr_36_29",
+  "row": 83,
+  "src": "spr:36/29+120",
+  "scene": "stage_egg",
+  "jp": "スカ",
+  "en": "DUD",
+  "lines": [
+   {
+    "x": [
+     -11
+    ],
+    "y": [
+     -22
+    ],
+    "attr": "0000",
+    "jp": "{スカ}"
+   }
+  ],
+  "status": "done",
+  "notes": "",
+  "context": "a sign that comes out of an egg without a dinosaur in it"
  }
 ]

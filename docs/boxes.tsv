@@ -3,6 +3,7 @@
 # group	wrap	line_max	shot	note
 battle draw	px	64	work/marker/battle_draw.png	spr_0E_04#1 at 96,92
 battle over	px	64	work/marker/battle_won.png	spr_0E_03#1 at 96,92
+battle part on	px	128	work/marker/battle_on_blade.png	spr_25_00#1 at 64,92
 battle roulette	px	128	work/marker/battle_parts.png	spr_0E_05#1 at 64,92
 best score	px	80	work/marker/stage_best.png	map_B8#1 at 48,137
 certificate comment	px	168	work/marker/cert_0.png	map_72#1 at 32,170
@@ -22,6 +23,7 @@ edit don't save	px	72	work/marker/edit_save.png	map_8F#2 at 160,193
 edit help	px	80	work/marker/edit_back.png	map_B0#1 at 8,57
 edit save	px	64	work/marker/edit_save.png	map_8F#1 at 32,193
 edit speed	px	48	work/marker/edit_speed.png	map_97#1 at 16,209
+egg sign	px	20	work/marker/stage_egg.png	spr_36_29#1 at 38,134
 ending bomb	px	16	work/marker/ending.png	spr_2F_08#1 at 52,104
 file empty	px	112	work/marker/file_empty.png	map_BE#1 at 96,97
 file points	px	48	work/marker/file_used.png	words_ten_file#1 at 176,97
@@ -48,6 +50,7 @@ ranking title	px	88	work/marker/ranking.png	set_1D#1 at 40,25
 restart question	px	208	work/marker/file_restart.png	map_BF#1 at 24,130
 ribbon left	px	56	work/marker/level_cert_0.png	set_0F#1 at 56,33
 ribbon right	px	48	work/marker/level_cert_0.png	set_0F#2 at 152,33
+roulette blank	px	21	work/marker/battle_blank.png	spr_10_05#1 at 117,115
 rule name	px	104	work/marker/rules.png	set_0A#4 at 64,193; 120 px: set_0A#3 in rules
 save answer	px	64	work/marker/level_save.png	map_B2#2 at 144,58
 save question	px	80	work/marker/level_save.png	map_B2#1 at 144,58

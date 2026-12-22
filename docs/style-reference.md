@@ -1,6 +1,6 @@
 # Style reference
 
-The game has 224 short labels and four voices. Everything is spoken to a child who plays with the toy: short words,
+The game has 229 short labels and four voices. Everything is spoken to a child who plays with the toy: short words,
 active voice, one thought per box.
 
 | Speaker | Where | JP markers | English |
@@ -14,7 +14,7 @@ active voice, one thought per box.
 
 | JP | EN | why |
 |---|---|---|
-| 今回の君のレベルは / ひよっこビーダーだ！ / もっとがんばれ！ | Your level this time is / Rookie B-Der! / Keep trying! | the rank is drawn between the two lines, so the first runs on into it |
+| 今回の君のレベルは / ひよっこビーダーだ！ / もっとがんばれ！ | Your rank this time is / Rookie B-Der! / Keep trying! | the rank is drawn between the two lines, so the first runs on into it |
 | やるじゃーん！ | Look at you go! | said only for good ranks: "Not bad" would undersell it |
 | 十字キーでビーダマンを左右に動かし / ボタンを押してビー玉を発射するのだ | Use the D-pad to move left and right, / then press a button to fire a marble! | two bubbles, one sentence: the first ends on a comma |
 | がんばれ！ (stadium banner) | GO! GO! | capitals, like FIGHT! on the banner across |

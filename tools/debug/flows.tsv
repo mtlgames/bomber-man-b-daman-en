@@ -5,9 +5,10 @@ ending	18000	60	9A	-	50	300 -
 normal	16000	40	-	-	50	600 -;4 start;200 -;4 start;200 -;4 start;200 -;6 a;300 -;6 a;190 -
 last_level	18000	40	-	max	50	600 -;4 start;200 -;4 start;200 -;4 start;260 -;6 a;60 -;5 right;40 -;6 a;300 -
 battle	4400	40	-	-	50	600 -;4 start;200 -;4 start;200 -;5 down;30 -;5 down;30 -;4 start;200 -
+match	18000	40	-	-	-	900 -;6 start;360 -;6 down;60 -;6 down;60 -;6 a;180 -;6 right;60 -;6 a;150 -;4x(6 right;30 -);6 down;30 -;6 down;30 -;6 right;60 -;6x(6 a;330 -)
 my_bdaman	3000	40	-	-	50	600 -;4 start;200 -;4 start;200 -;5 down;30 -;5 down;30 -;5 down;30 -;4 start;200 -
 edit	3200	20	-	-	-	600 -;4 start;200 -;4 start;200 -;5 down;30 -;5 down;30 -;5 down;30 -;5 down;30 -;4 start;420 -;5 right;60 -;5 left;60 -;6 a;120 -;20 -;6 select;20 -;6 select;20 -;6 select;20 -;6 select;20 -;6 select;20 -;6 select;20 -;6 select;20 -;6 select;20 -;6 select;40 -;6 a;60 -;5 right;40 -;5 left;40 -;5 right;40 -;5 left;40 -;6 a;400 -;6 b;200 -
-options	2600	20	-	max	-	600 -;4 start;200 -;4 start;200 -;5 down;30 -;5 down;30 -;5 down;30 -;5 down;30 -;5 down;30 -;4 start;300 -;5 right;40 -;5 down;30 -;5 right;40 -;5 down;30 -;5 right;40 -;5 up;30 -;5 up;30 -;5 up;30 -;6 a;60 -;5 left;40 -;5 right;40 -;5 left;40 -;5 right;40 -;6 a;60 -;6 a;60 -;5 left;40 -;6 a;200 -
+options	2700	20	-	max	-	600 -;4 start;200 -;4 start;200 -;6x(5 down;40 -);4 start;300 -;5 right;40 -;5 down;30 -;5 right;40 -;5 down;30 -;5 right;40 -;5 up;30 -;5 up;30 -;5 up;30 -;6 a;60 -;5 left;40 -;5 right;40 -;5 left;40 -;5 right;40 -;6 a;60 -;6 a;60 -;5 left;40 -;6 a;200 -
 attract	7000	40	-	-	-	6990 -
 files	2600	20	-	max	-	600 -;4 start;200 -;4 start;200 -;4 start;260 -;5 right;40 -;5 right;40 -;5 left;40 -;6 a;60 -;5 right;40 -;5 left;40 -;5 right;40 -;6 a;60 -;6 a;60 -;5 left;40 -;6 a;400 -;6 a;300 -
 files_clear	2200	20	-	max	-	600 -;4 start;200 -;4 start;200 -;4 start;260 -;6 up;60 -;6 a;60 -;6 a;60 -;5 right;40 -;5 left;40 -;5 right;40 -;6 a;300 -

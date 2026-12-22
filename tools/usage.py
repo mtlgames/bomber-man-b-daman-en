@@ -88,18 +88,18 @@ def of_scene(scene):
 
 
 def other_frames(known):
-    """(source, scene) of the frames without Japanese of every object that has a label. They share its tiles even when no
-    dump shows them: the "!" of HURRY UP! is that of そこまで！"""
+    """(source, scene, ROM offset, first tile) of the frames without Japanese of every object that has a label. They share
+    its tiles even when no dump shows them: the "!" of HURRY UP! is that of そこまで！"""
     same = {(int(id_[4:6], 16), n) for id_, spots in layout.SAME.items() for n, _, _ in spots}  # label text at other sizes
     seen = set()
     for e in script.elements():
         if m := re.fullmatch(r"spr:(\w\w)/\w\w(\+\w+)?", e["src"]):
             kind, first = int(m[1], 16), m[2] or ""
-            for n in range(len(sprites.frame_offsets(script.load().data, kind))):
+            for n, off in enumerate(sprites.frame_offsets(script.load().data, kind)):
                 src = f"spr:{m[1]}/{n:02X}{first}"
                 if src not in known and (kind, n) not in same and (src, e["scene"]) not in seen:
                     seen.add((src, e["scene"]))
-                    yield src, e["scene"]
+                    yield src, e["scene"], off, int(first or "0", 16)
 
 
 @lru_cache(maxsize=1)
@@ -117,8 +117,9 @@ def uses():
         if not e["src"].startswith("names:"):
             lab = script.label(e["src"], e["scene"])
             add(found, lab, lab.decode()[1], e["id"])
-    for src, scene in other_frames(known):
-        add(found, script.label(src, scene), (), src)
+    for src, scene, off, first in other_frames(known):
+        for sprite in sprites.frame(script.load().data, off)[0]:  # one at a time: some lie exactly on each other
+            add(found, script.Frame([sprite], script.layout(scene), first), (), src)
     for n, scenes in drawn.items():
         if f"map:{n:02X}" not in known:
             add(found, script.label(f"map:{n:02X}", scenes[0]), (), f"map_{n:02X}")

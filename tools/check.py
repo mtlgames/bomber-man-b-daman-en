@@ -11,8 +11,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 PY = [sys.executable, "-X", "utf8"]
 # A slow file runs in parts: one for each -k expression, and one for every test that none of them names
-PARTS = {"test_english.py": ["marker or staff_lines", "share_a_map or too_wide", "drawn"],
-         "test_writes.py": ["only_where or wrong_part", "a_changed_tile or a_changed_map"]}
+PARTS = {"test_english.py": ["marker_line or staff_lines", "marker_build", "share_a_map or too_wide", "drawn", "stamp", "share_sprites"],
+         "test_writes.py": ["only_where", "a_changed_tile or wrong_part", "a_changed_map"]}
 
 
 def steps():

@@ -95,5 +95,155 @@
   "status": "done",
   "notes": "",
   "context": "stage screens draw PERFECT! with this frame too"
+ },
+ {
+  "id": "spr_25_00",
+  "row": 81,
+  "src": "spr:25/00+100",
+  "scene": "battle_on_blade",
+  "jp": "ビーダーブレード ＯＮ ！",
+  "en": "B-Der Blade ON!",
+  "lines": [
+   {
+    "x": [
+     -88,
+     -72,
+     -56,
+     -40,
+     -24,
+     -8,
+     8,
+     24,
+     48,
+     64,
+     86
+    ],
+    "y": [
+     -16,
+     -12,
+     -16,
+     -12,
+     -16,
+     -16,
+     -12,
+     -16,
+     -16,
+     -16,
+     -16
+    ],
+    "attr": "0000",
+    "jp": "ビ{ー#3}ダ{ー#3}ブ{レ#2}{ー#3}ド ＯＮ {！#2}"
+   }
+  ],
+  "status": "done",
+  "notes": "",
+  "context": "the part the winner of a round gets for the next one"
+ },
+ {
+  "id": "spr_26_00",
+  "row": 81,
+  "src": "spr:26/00+100",
+  "scene": "battle_on_wing",
+  "jp": "パワーウィング ＯＮ ！",
+  "en": "Power Wing ON!",
+  "lines": [
+   {
+    "x": [
+     -80,
+     -64,
+     -48,
+     -32,
+     -16,
+     0,
+     16,
+     40,
+     56,
+     78
+    ],
+    "y": [
+     -16,
+     -16,
+     -12,
+     -16,
+     -16,
+     -16,
+     -16,
+     -16,
+     -16,
+     -16
+    ],
+    "attr": "0000",
+    "jp": "{パ#2}ワ{ー#3}ウィング ＯＮ {！#2}"
+   }
+  ],
+  "status": "done",
+  "notes": "",
+  "context": "as spr_25_00"
+ },
+ {
+  "id": "spr_27_00",
+  "row": 81,
+  "src": "spr:27/00+100",
+  "scene": "battle_on_bomb",
+  "jp": "ジャイアントボム ＯＮ！",
+  "en": "Giant Bomb ON!",
+  "lines": [
+   {
+    "x": [
+     -88,
+     -72,
+     -56,
+     -40,
+     -24,
+     -8,
+     8,
+     24,
+     48,
+     64,
+     80
+    ],
+    "y": [
+     -16,
+     -16,
+     -16,
+     -16,
+     -16,
+     -16,
+     -16,
+     -16,
+     -16,
+     -16,
+     -16
+    ],
+    "attr": "0000",
+    "jp": "ジャイアン{ト#2}ボム ＯＮ{！#2}"
+   }
+  ],
+  "status": "done",
+  "notes": "",
+  "context": "as spr_25_00"
+ },
+ {
+  "id": "spr_10_05",
+  "row": 82,
+  "src": "spr:10/05+40",
+  "scene": "battle_blank",
+  "jp": "スカ",
+  "en": "DUD",
+  "lines": [
+   {
+    "x": [
+     -12
+    ],
+    "y": [
+     -24
+    ],
+    "attr": "0000",
+    "jp": "{スカ}"
+   }
+  ],
+  "status": "done",
+  "notes": "",
+  "context": "the blank of the parts roulette, a tile of 24 pixels: no part this time"
  }
 ]

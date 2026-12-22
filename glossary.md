@@ -63,6 +63,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ビーダーブレード | B-Der Blade | | goes on the feet | |
 | ノーマルビー玉 | Normal Marble | | | |
 | ジャイアントボム | Giant Bomb | | a marble | |
+| (part)　ＯＮ！ | (part) ON! | | the part won in the parts roulette goes on | |
+| スカ | DUD | | the blank of the parts roulette, and the sign in an egg without a dinosaur | Miss (that is MISS! of the stages) |
 
 ## Decisions from earlier batches
 - staff roll: ドッカーン みずの -> Kaboom Mizuno (a nickname after the sound of an explosion, next to Bomber Fujiwara).

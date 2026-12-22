@@ -10,6 +10,15 @@ FONTS = {  # name: file, size in pixels (its native one), pixels from the top of
     "main": ("fonts/Jersey10-Regular.ttf", 56 / 3, 3),
     "tiny": ("fonts/Micro5-Regular.ttf", 11, 1),
 }
+# Letters drawn by hand, for boards 20 pixels wide: "main" is too wide there, and "tiny" is hard to read. A text with any
+# other letter (the marker's numbers) is set in "tiny"
+GLYPHS = {"sign": {
+    "D": ("####.", "##.##", "##.##", "##.##", "##.##", "##.##", "##.##", "####."),
+    "U": ("##.##", "##.##", "##.##", "##.##", "##.##", "##.##", "##.##", ".###."),
+}, "blank": {
+    "D": ("####.",) + ("##.##",) * 10 + ("####.",),
+    "U": ("##.##",) * 11 + (".###.",),
+}}
 
 
 @dataclass(frozen=True)
@@ -44,6 +53,7 @@ STYLES = {
     "value pink": Style(0, "6655544222444556", 1), "value blue": Style(0, "9988777222777889", 1),
     "part": Style(0, "7766555222555667", 1), "battle": Style(0, "5544333222333445", 1),
     "staff": Style(0, "7"), "roulette": Style(0, "9988776666677889", 1), "bomb": Style(5, "f", keep=(14, 15), top=-1),
+    "blank": Style(10, "8", 1, font="blank", top=3),"sign": Style(11, "f", 7, font="sign"),
     # ranks: on the certificate and in the rankings (paper 0), and in the bubble (paper F)
     "rank beginner": Style(0, "e", 1), "rank apprentice": Style(0, "5", 1), "rank average": Style(0, BLUE, 1),
     "rank challenger": Style(0, GREEN, 1), "rank champion": Style(0, GREEN, 1), "rank super": Style(0, BLUE, 1),
@@ -241,9 +251,16 @@ for n in range(0x08, 0x11):  # the sprite sheet has room for about 70 blocks of 
           Box("part name", -56, 64, 112, "part"))
 
 # --- battle, scenery, ending ------------------------------------------------------------------------------------------
+# Boards drawn with sprites: label -> x, y, width, height of the face, which is wiped before the letters go on it. They come
+# before the other battle labels, which could take their tiles for free ones
+SIGNS = {"spr_10_05": (-11, -23, 21, 21), "spr_36_29": (-10, -17, 20, 10)}
+label("spr_10_05", Box("roulette blank", -11, -23, 21, "blank"))
+label("spr_36_29", Box("egg sign", -10, -17, 20, "sign"))
 label("spr_0E_05", Box("battle roulette", -64, -16, 128, "roulette"))  # first: it is redrawn in its own tiles
 label("spr_0E_03", Box("battle over", -32, -16, 64, "battle"))  # eight free sprites of 16 pixels for these two
 label("spr_0E_04", Box("battle draw", -32, -16, 64, "battle"))
+for i in ("spr_25_00", "spr_26_00", "spr_27_00"):  # after them: these find room in the sheet each message has of its own
+    label(i, Box("battle part on", -64, -16, 128, "roulette"))
 label("set_13", Box("stadium banner", 24, 6, 8, "banner", "l6", h=8, trim=11))  # its cloth: 5 to 53
 SAME = {}  # label -> (frame, x, y of its lettered sprite): the bombs pulse between three sizes, each with its own letters
 for n in range(4):

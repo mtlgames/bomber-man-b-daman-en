@@ -59,6 +59,13 @@ def font(name):
 def ink(text, name="main", tight=""):
     """Set of (x, y) pixels, y counted from the top of the line; and the width. tight: wherever the text has this, all
     after its first character stands one pixel closer"""
+    if name in layout.GLYPHS:
+        glyphs = layout.GLYPHS[name]
+        if set(text) <= set(glyphs):
+            step = len(next(iter(glyphs.values()))[0]) + 1
+            return ({(n * step + x, y + 1) for n, c in enumerate(text) for y, row in enumerate(glyphs[c])
+                     for x, v in enumerate(row) if v == "#"}, max(0, step * len(text) - 1))
+        name = "tiny"
     from PIL import Image, ImageDraw
     f, dy = font(name)
     wide = int(f.getlength(text)) + 8
@@ -488,6 +495,8 @@ class Insert:
         style = layout.STYLES[box.style]
         dots = self.line(id_, 0, box, lines and lines[0], box.w)
         entries = []
+        if id_ in layout.SIGNS:
+            return self.sign(id_, lab, used, fam, dots)
         if id_ == ROULETTE:
             self.roulette(lab, fam)
         if style.keep or id_ == ROULETTE:  # redraw the sprites that are there
@@ -531,6 +540,24 @@ class Insert:
             raise ValueError(f"{id_}: no frame starts at {off:06X}")
         part.data[:] = entries + rest
 
+    def sign(self, id_, lab, used, fam, dots):
+        """Wipe the face of a board (layout.SIGNS) and put the letters on it, in the tiles that are there: other frames of
+        the object show the same ones"""
+        box, (left, top, w, h) = layout.BOXES[id_][0], layout.SIGNS[id_]
+        paper = layout.STYLES[box.style].paper
+        for x, y, size in used:
+            v = lab.cells[x, y, size]
+            if v & lab.FLIP:
+                raise ValueError(f"{id_}: a flipped sprite holds letters")
+            for i, j in ((i, j) for j in range(size // 8) for i in range(size // 8)):
+                t = (v + lab.add + i + 16 * j) & lab.TILE
+                art = [list(r) for r in self.tiles.rom.pixels(next(iter(self.tiles.refs(fam, "obj", t))))]
+                for dy in range(8):
+                    for dx in range(8):
+                        px, py = x + 8 * i + dx, y + 8 * j + dy
+                        if left <= px < left + w and top <= py < top + h:
+                            art[dy][dx] = dots.get((px - box.x, py - box.y), paper)
+                self.tiles.take(fam, "obj", t, art)
 
     def lettered(self, id_):
         """The sprites (as in the frame table) that hold the letter of one of layout.SAME, one for each size"""

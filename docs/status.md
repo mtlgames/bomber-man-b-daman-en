@@ -7,12 +7,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 0, setup (2026-12-22): repo wired, MesenCE qa-3, asar 1.91 and Flips 198 in `tools/`, guard and input proven.
   - Phase 1, recon (2026-12-22): notes in `docs/re/` (index: `docs/re/README.md`), checked by `tests/test_recon.py`.
     - **The game has no text strings** except player names. All text is tiles: 218 label records, 35 background sets
-      and sprites. `docs/re/graphics.md` is the full script (80 rows plus the staff roll).
-  - Phase 2, debug tool (2026-12-22): `tools/debug/regen.py` passes: 134 scenes from a cold boot, two stress saves (with 8-letter
+      and sprites. `docs/re/graphics.md` is the full script (83 rows plus the staff roll).
+  - Phase 2, debug tool (2026-12-22): `tools/debug/regen.py` passes: 139 scenes from a cold boot, two stress saves (with 8-letter
     names), and all 125 records in the record viewer. How each variant is picked: `docs/re/screens.md`.
   - Phase 3, identity build (2026-12-22): `tools/image.py` splits the ROM into parts and pointers and packs it back byte for byte.
     Parts can grow, move and be added; `tools/debug/shuffled.py` proves the pointers in the emulator.
-  - Phase 4, extract (2026-12-22): `script/*.json` holds all 224 labels as text, made by `tools/script.py`.
+  - Phase 4, extract (2026-12-22): `script/*.json` holds all 229 labels as text, made by `tools/script.py`.
   - Phase 5, font, engine and marker build (2026-12-22): `tools/boxcheck.py` passes. How it works: `docs/re/english.md`.
     - Font: Jersey 10, proportional, drawn into tiles by the build (D10). Player names have 8 letters (D11, D12).
     - Every box was found whole in the marker build's shots (`docs/boxes.tsv`), but for two default lines that another record always
