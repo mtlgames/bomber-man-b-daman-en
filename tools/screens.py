@@ -21,10 +21,20 @@ import tilemaps  # noqa: E402
 from sprites import ptr  # noqa: E402
 
 COUNT = 0xA4
+HEADER_SIZE = 0x34  # they follow each other at this distance
+
+
+def header_cell(rom, s):
+    """Where the pointer to a screen's header is"""
+    return (ptr(rom, 0x0D0000) & 0x3FFFFF) + 3 * s
+
+
+def header_at(rom, s):
+    return ptr(rom, header_cell(rom, s)) & 0x3FFFFF
 
 
 def header(rom, s):
-    o = ptr(rom, (ptr(rom, 0x0D0000) & 0x3FFFFF) + 3 * s) & 0x3FFFFF
+    o = header_at(rom, s)
     return rom[o:o + 0x30]
 
 

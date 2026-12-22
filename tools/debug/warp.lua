@@ -69,19 +69,22 @@ for _, pc in ipairs(scene.code or {}) do
   end)
 end
 
--- staff = n: start the staff roll at script record n (82:C66D, 4 bytes each). Earlier glyph sheets (FE) still load, since
--- later lines use them; earlier lines and waits are passed over.
+-- staff = id: start the staff roll at the script record that shows line id (4 bytes each). Earlier glyph sheets (FE) still
+-- load, since later lines use them; earlier lines and waits are passed over. The English build has the script at another
+-- place: the operand at 82:C598 tells.
 if scene.staff then
+  local base, first = 0x820000 | emu.read(0x82C599, MEM) | emu.read(0x82C59A, MEM) << 8, 0
+  while emu.read(base + first * 4, MEM) ~= scene.staff do first = first + 1 end
   at(0x82C585, function()
     local d = emu.getState()["cpu.d"]
     local function index() return emu.read(d + 0x4A, MEM) | emu.read(d + 0x4B, MEM) << 8 end
     local i = index()
-    if i >= scene.staff then
+    if i >= first then
       once("STAFF " .. scene.staff)
       reached.staff = true
       return
     end
-    while i < scene.staff and emu.read(0x82C66D + i * 4, MEM) ~= 0xFE do i = i + 1 end
+    while i < first and emu.read(base + i * 4, MEM) ~= 0xFE do i = i + 1 end
     emu.write(d + 0x4A, i & 0xFF, MEM)
     emu.write(d + 0x4B, i >> 8, MEM)
     emu.write(d + 0x49, 0, MEM)

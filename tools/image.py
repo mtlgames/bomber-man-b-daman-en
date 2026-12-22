@@ -40,6 +40,7 @@ GUARD = 16  # bytes left alone at the start of a run: the data before it may end
 MOVABLE = ("tiles", "map", "frame")
 BANK = 0x10000
 CHECKSUM = 0xFFDC
+ADDED, ADDED_STEP = 0x1000000, 0x10000  # offsets that stand for parts the original ROM doesn't have
 
 
 @dataclass
@@ -242,6 +243,51 @@ class Image:
                 out.append((at, end))
         return out
 
+    def add(self, kind, data):
+        """A new part. Its offset is outside the ROM: only a stand-in for pointers (point()) until place() finds room."""
+        p = Part(kind, max(ADDED, self.parts[-1].off + ADDED_STEP), 0, data)
+        self.parts.append(p)
+        self.starts.append(p.off)
+        if kind == "tiles":
+            self.blocks[p.off] = {0: 0}
+        return p
+
+    def point(self, cell, target):
+        """Make the 24-bit pointer at an offset (of the original ROM, or inside an added part) lead to another offset"""
+        self.refs = [r for r in self.refs if r.cell != cell] + [Pointer(cell, target, 3, 0xC00000)]
+
+    def poke(self, off, data):
+        """Overwrite bytes of raw parts"""
+        for k, b in enumerate(data):
+            p = self.holder(off + k)
+            if p.kind != "raw":
+                raise ValueError(f"{off + k:06X} is in a {p.kind} part")
+            p.data[off + k - p.off] = b
+
+    def place(self, reserved=()):
+        """Move every part that no longer fits where it was, and every added one, into blank space or room that a moved
+        part leaves. reserved: [(start, end)] to keep clear. Returns [(offset, new offset, size)]."""
+        movers = [(sum(map(len, p.encode())), p) for p in self.parts if p.kind not in ("raw", "free")]
+        movers = [(n, p) for n, p in movers if p.new < 0 or n > p.size]
+        moved = {p.off for _, p in movers} | {p.off for p in self.parts if p.off >= ADDED}
+        movers += [(len(p.data), p) for p in self.parts if p.kind == "raw" and p.off >= ADDED]
+        gaps = merged_gaps([(p.off, p.off + p.size) for p in self.parts
+                            if p.size and (p.kind == "free" or p.off in moved)], reserved)
+        out = []
+        for n, p in sorted(movers, key=lambda m: (-m[0], m[1].off)):
+            fits = [(b - a, a, b) for a, b in gaps if b - a >= n]
+            if not fits:
+                raise ValueError(f"no room for part {p.off:06X} ({n} bytes); the largest gap has "
+                                 f"{max((b - a for a, b in gaps), default=0)}")
+            _, a, b = min(fits)
+            gaps.remove((a, b))
+            if b - a > n:
+                gaps.append((a + n, b))
+            p.new = a
+            out.append((p.off, a, n))
+        self.room = sum(b - a for a, b in gaps)
+        return out
+
     def pack(self):
         pieces = {p.off: p.encode() for p in self.parts}
         rom, used = bytearray(b"\xff" * self.size), []
@@ -250,7 +296,7 @@ class Image:
                 continue
             blob = b"".join(pieces[p.off])
             end = p.new + len(blob)
-            if p.kind == "raw" and (p.new != p.off or len(blob) != p.size):
+            if p.kind == "raw" and p.off < ADDED and (p.new != p.off or len(blob) != p.size):
                 raise ValueError(f"raw part {p.off:06X} moved or resized: code may point at it")
             if p.new < 0 or end > self.size:
                 raise ValueError(f"part {p.off:06X} at {p.new:06X}-{end:06X} is outside the ROM")
@@ -292,6 +338,32 @@ class Image:
             if p:
                 group.append(p)
         return moved
+
+
+def merged_gaps(spans, reserved):
+    """Spans joined where they touch, without the reserved ones, cut at bank borders"""
+    out = []
+    for a, b in sorted(spans):
+        if out and a == out[-1][1]:
+            out[-1][1] = b
+        else:
+            out.append([a, b])
+    for lo, hi in reserved:
+        kept = []
+        for a, b in out:
+            if hi <= a or b <= lo:
+                kept.append([a, b])
+            else:
+                kept += [[a, lo]] * (a < lo) + [[hi, b]] * (hi < b)
+        out = kept
+    cut = []
+    for a, b in out:
+        while a // BANK != (b - 1) // BANK:
+            end = (a // BANK + 1) * BANK
+            cut.append((a, end))
+            a = end
+        cut.append((a, b))
+    return cut
 
 
 def checksum(rom):

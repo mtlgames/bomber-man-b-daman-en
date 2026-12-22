@@ -73,7 +73,9 @@ S.options_clear = { id = 0x04, keys = "300 -;6 up;30 -;6 a;60 -", maps = { 0xA0 
 local TOOL = "20 -;6 select;"
 S.edit = { id = 0x0B }
 S.edit_speed = { id = 0x0B, keys = "300 -;6 a;200 -" }
-S.edit_save = { id = 0x0B, keys = "300 -;6 a;120 -;" .. TOOL:rep(9) .. "40 -;6 a;60 -", maps = { 0x83 } }
+local SAVE = "300 -;6 a;120 -;" .. TOOL:rep(9) .. "40 -;6 a;60 -"
+S.edit_save = { id = 0x0B, keys = SAVE, maps = { 0x83 } }
+S.edit_back = { id = 0x0B, keys = SAVE .. ";5 right;30 -;6 a;200 -", maps = { 0xB0 } }  -- the help text is drawn again
 
 -- Normal stage: pause, GO!, PERFECT!, MISS
 S.stage_go = { id = 0x20 }
@@ -100,6 +102,12 @@ local TABS = "330 -;" .. ("5 down;25 -;"):rep(9)
 S.name_hiragana = { id = 0x1A }
 S.name_katakana = { id = 0x1A, keys = TABS .. ("5 right;25 -;"):rep(2) .. "5 a;60 -" }
 S.name_latin = { id = 0x1A, keys = TABS .. ("5 right;25 -;"):rep(3) .. "5 a;60 -" }
+-- The English build's 8 letters: ABCDEabc; three erased and one typed; END, which leads on to the ranking
+local TYPED = "330 -;" .. ("6 a;20 -;5 right;25 -;"):rep(8)
+local FIXED = TYPED .. ("6 b;20 -;"):rep(3) .. "6 a;20 -;"
+S.name_typed = { id = 0x1A, keys = TYPED .. "60 -" }
+S.name_fixed = { id = 0x1A, keys = FIXED .. "60 -" }
+S.name_done = { id = 0x1A, keys = FIXED .. "5 up;25 -;5 right;25 -;6 a;400 -" }
 
 -- Custom parts: down picks head, body, feet, ball; right steps through that slot's parts
 for row, count in ipairs({ 2, 3, 2, 2 }) do
@@ -127,10 +135,12 @@ S.victory_3p = { id = 0x0D }
 S.victory_4p = { id = 0x0E }
 S.victory_1p = { id = 0x1C }
 S.ending = { id = 0x9A }
--- Staff roll from script record n on. A line rises 1 pixel every 4 frames; each window ends about 1080 frames after its
--- first line, with that line near the top, so every line of the roll is in some final shot.
-for _, n in ipairs({ 0, 4, 10, 15, 21, 32, 40, 51, 58, 68, 76, 86, 98, 102, 105 }) do
-  S["staff_" .. n] = { id = 0x9B, objs = { 0x32 }, staff = n }
+-- Staff roll from a line on; the name has its record number in the original's script. A line rises 1 pixel every 4 frames;
+-- each window ends about 1080 frames after its first line, with that line near the top, so every line of the roll is in
+-- some final shot.
+for n, line in pairs({ [0] = 0x0A, [4] = 0x02, [10] = 0x06, [15] = 0x0B, [21] = 0x0F, [32] = 0x13, [40] = 0x16, [51] = 0x1A,
+                       [58] = 0x1F, [68] = 0x25, [76] = 0x27, [86] = 0x2D, [98] = 0x34, [102] = 0x36, [105] = 0x37 }) do
+  S["staff_" .. n] = { id = 0x9B, objs = { 0x32 }, staff = line }
 end
 
 return S

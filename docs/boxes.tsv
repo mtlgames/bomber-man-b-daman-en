@@ -1,0 +1,63 @@
+# Text boxes (tools/layout.py), measured in the marker build by tools/boxcheck.py --write. The pixel check of
+# tools/english.py owns the widths; line_max is in pixels.
+# group	wrap	line_max	shot	note
+battle draw	px	80	work/marker/battle_draw.png	spr_0E_04#1 at 88,92
+battle over	px	64	work/marker/battle_won.png	spr_0E_03#1 at 96,92
+battle roulette	px	128	work/marker/battle_parts.png	spr_0E_05#1 at 64,92
+best score	px	80	work/marker/stage_best.png	map_B8#1 at 48,137
+certificate comment	px	168	work/marker/cert_0.png	map_72#1 at 32,170
+certificate field	px	48	work/marker/cert_0.png	set_1C#2 at 88,98
+certificate points	px	48	work/marker/cert_0.png	set_1C#5 at 184,146
+certificate signature	px	112	work/marker/cert_0.png	set_1C#7 at 80,186
+certificate title	px	112	work/marker/cert_0.png	set_1C#1 at 80,66
+clear answer	px	48	work/marker/options_clear.png	map_A0#2 at 48,114
+clear question	px	160	work/marker/options_clear.png	map_A0#1 at 48,114
+duel comment	px	112	work/marker/duel_draw.png	map_42#1 at 112,186
+duel draw	px	128	work/marker/duel_draw.png	map_41#1 at 80,169
+duel score word	px	24	work/marker/duel_win.png	set_20#4 at 192,154
+duel versus	px	16	work/marker/duel_win.png	set_20#3 at 56,33
+duel winner	px	112	work/marker/duel_win.png	set_20#6 at 96,169
+duel winner number	px	16	work/marker/duel_lose.png	map_40#1 at 80,169
+edit don't save	px	72	work/marker/edit_save.png	map_8F#2 at 160,193
+edit help	px	80	work/marker/edit_back.png	map_B0#1 at 8,57
+edit save	px	64	work/marker/edit_save.png	map_8F#1 at 32,193
+edit speed	px	48	work/marker/edit_speed.png	map_97#1 at 16,209
+ending bomb	px	16	work/marker/ending.png	spr_2F_08#1 at 52,104
+file empty	px	112	work/marker/file_empty.png	map_BE#1 at 96,97
+file points	px	48	work/marker/file_used.png	words_ten_file#1 at 176,97
+ladder title	px	176	work/marker/ranking_ladder.png	map_7D#1 at 48,25
+level question	px	96	work/marker/level_normal.png	map_43#1 at 80,106
+level question unused	px	192	work/marker/view_45_07.png	map_45#1 at 32,106
+level rank empty	px	16	work/marker/level_cert_3.png	map_31#1 at 24,169
+level rank first word	px	96	work/marker/level_cert_0.png	map_2D#1 at 40,169; 112 px: map_09#1 in view_09_19
+level rank last word	px	64	work/marker/view_09_19.png	map_09#2 at 24,169; 72 px: map_2E#1 in level_cert_0
+menu bubble	px	88	work/marker/file_clear.png	map_BB#1 at 80,25
+message line	px	112	work/marker/view_0A_19.png	map_0A#1 at 104,186; 208 px: map_3C#1 in level_cert_0
+message points	px	48	work/marker/master_parts.png	set_26#4 at 184,170
+name question	px	128	work/marker/name_hiragana.png	set_10_0#1 at 32,26
+option name	px	112	work/marker/options.png	set_1F#1 at 48,33
+option value	px	64	work/marker/options.png	spr_1B_04#1 at 160,97
+part name	px	112	work/marker/part_1_1.png	spr_18_08#1 at 72,201
+part name long	px	192	work/marker/part_2_3.png	spr_18_0C#1 at 32,201
+parts question	px	192	work/marker/part_1_1.png	set_1A#1 at 32,33
+pause answer	px	64	work/marker/stage_pause.png	map_AC#2 at 48,65; 72 px: map_AC#1 in stage_pause
+rank first word	px	80	work/marker/cert_0.png	map_0C#1 at 88,121
+rank last word	px	48	work/marker/cert_0.png	map_0C#2 at 88,121
+rank whole	px	128	work/marker/cert_8.png	map_14#1 at 88,121
+ranking title	px	88	work/marker/ranking.png	set_1D#1 at 40,25
+restart question	px	208	work/marker/file_restart.png	map_BF#1 at 24,130
+ribbon left	px	56	work/marker/level_cert_0.png	set_0F#1 at 56,33
+ribbon right	px	48	work/marker/level_cert_0.png	set_0F#2 at 152,33
+rule name	px	104	work/marker/rules.png	set_0A#4 at 64,193; 120 px: set_0A#3 in rules
+save answer	px	64	work/marker/level_save.png	map_B2#2 at 144,58
+save question	px	80	work/marker/level_save.png	map_B2#1 at 144,58
+score heading	px	56	work/marker/level_normal.png	map_6E#1 at 160,186
+score table points	px	16	work/marker/level_normal.png	map_22#1 at 104,62
+select question	px	192	work/marker/char_battle.png	map_00#1 at 32,25
+select yes no	px	56	work/marker/char_again.png	map_08#1 at 64,185
+stadium banner	px	53	work/marker/victory_2p.png	set_13#1 at 197,65
+staff heading	px	208	work/marker/staff_0.png	staff_00#1 at 32,80
+staff name	px	160	work/marker/staff_0.png	staff_01#1 at 80,112
+stage points	px	48	work/marker/stage_perfect.png	words_ten_stage#1 at 144,137
+tutorial bubble	px	144	work/marker/demo_54.png	map_54#1 at 24,26
+player name	none	8	work/marker/name_typed.png	8 letters of 8 px; ABCDEabc typed
