@@ -5,7 +5,7 @@
   "src": "set:0F.0",
   "scene": "level_cert_0",
   "jp": "マスター　攻略王\n今回の君のレベルは\nひよっこビーダーだ！\nもっとがんばれ！",
-  "en": "",
+  "en": "Strategy\nMaster\nYour level this time is\nRookie\nB-Der!\nKeep trying!",
   "lines": [
    {
     "x": 7,
@@ -57,7 +57,7 @@
     "w": 16
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,7 +66,7 @@
   "src": "map:2D",
   "scene": "level_cert_0",
   "jp": "ひよっこ",
-  "en": "",
+  "en": "Rookie",
   "lines": [
    {
     "x": 0,
@@ -76,7 +76,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,7 +85,7 @@
   "src": "map:2E",
   "scene": "level_cert_0",
   "jp": "ビーダー",
-  "en": "",
+  "en": "B-Der!",
   "lines": [
    {
     "x": 0,
@@ -99,7 +99,7 @@
     }
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,7 +108,7 @@
   "src": "map:2F",
   "scene": "level_cert_1",
   "jp": "みならい",
-  "en": "",
+  "en": "Apprentice",
   "lines": [
    {
     "x": 0,
@@ -118,7 +118,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,7 +127,7 @@
   "src": "map:30",
   "scene": "level_cert_2",
   "jp": "ひとなみ",
-  "en": "",
+  "en": "Average",
   "lines": [
    {
     "x": 0,
@@ -137,7 +137,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -165,7 +165,7 @@
   "src": "map:32",
   "scene": "level_cert_3",
   "jp": "ンジャー",
-  "en": "",
+  "en": "Challenger",
   "lines": [
    {
     "x": 0,
@@ -175,7 +175,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,7 +203,7 @@
   "src": "map:34",
   "scene": "level_cert_4",
   "jp": "ンピオン",
-  "en": "",
+  "en": "Champion",
   "lines": [
    {
     "x": 0,
@@ -213,7 +213,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,7 +222,7 @@
   "src": "map:35",
   "scene": "level_cert_5",
   "jp": "スーパー",
-  "en": "",
+  "en": "Super",
   "lines": [
    {
     "x": 0,
@@ -232,7 +232,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,7 +241,7 @@
   "src": "map:36",
   "scene": "level_cert_6",
   "jp": "ハイパー",
-  "en": "",
+  "en": "Hyper",
   "lines": [
    {
     "x": 0,
@@ -251,7 +251,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "src": "map:37",
   "scene": "level_cert_7",
   "jp": "グレート",
-  "en": "",
+  "en": "Great",
   "lines": [
    {
     "x": 0,
@@ -270,7 +270,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -279,7 +279,7 @@
   "src": "map:38",
   "scene": "level_cert_8",
   "jp": "ドクタ",
-  "en": "",
+  "en": "Dr.",
   "lines": [
    {
     "x": 2,
@@ -289,7 +289,7 @@
     "w": 6
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,7 +298,7 @@
   "src": "map:39",
   "scene": "level_cert_9",
   "jp": "マスタ",
-  "en": "",
+  "en": "Strategy",
   "lines": [
    {
     "x": 2,
@@ -308,7 +308,7 @@
     "w": 6
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,7 +317,7 @@
   "src": "map:3A",
   "scene": "level_cert_8",
   "jp": "ー多摩野",
-  "en": "",
+  "en": "Tamano!",
   "lines": [
    {
     "x": 0,
@@ -327,7 +327,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,7 +336,7 @@
   "src": "map:3B",
   "scene": "level_cert_9",
   "jp": "ー攻略王",
-  "en": "",
+  "en": "Master!",
   "lines": [
    {
     "x": 0,
@@ -346,7 +346,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -355,7 +355,7 @@
   "src": "map:3C",
   "scene": "level_cert_0",
   "jp": "もっとがんばれ",
-  "en": "",
+  "en": "Keep trying!",
   "lines": [
    {
     "x": 0,
@@ -365,7 +365,7 @@
     "w": 14
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -374,7 +374,7 @@
   "src": "map:3D",
   "scene": "level_cert_4",
   "jp": "やったね",
-  "en": "",
+  "en": "Way to go!",
   "lines": [
    {
     "x": 6,
@@ -384,7 +384,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -393,7 +393,7 @@
   "src": "map:3E",
   "scene": "level_cert_7",
   "jp": "すごいぞっ",
-  "en": "",
+  "en": "That's amazing!",
   "lines": [
    {
     "x": 4,
@@ -403,7 +403,7 @@
     "w": 10
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -412,7 +412,7 @@
   "src": "map:3F",
   "scene": "level_cert_9",
   "jp": "やるじゃーん",
-  "en": "",
+  "en": "Look at you go!",
   "lines": [
    {
     "x": 2,
@@ -422,7 +422,7 @@
     "w": 12
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -431,7 +431,7 @@
   "src": "map:09",
   "scene": "view_09_19",
   "jp": "スーパービーダー",
-  "en": "",
+  "en": "Super\nB-Der!",
   "lines": [
    {
     "x": 6,
@@ -448,7 +448,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "no caller found"
  },
@@ -458,7 +458,7 @@
   "src": "map:0A",
   "scene": "view_0A_19",
   "jp": "やったね",
-  "en": "",
+  "en": "Way to go!",
   "lines": [
    {
     "x": 6,
@@ -468,7 +468,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "no caller found"
  }

@@ -20,10 +20,13 @@ class Style:
     outline: int = -1  # none
     font: str = "main"
     keep: tuple = ()   # not (): draw on the original art, with these colours turned into paper
+    front: tuple = ()  # with keep: colours only art in front of the letters has; it stays, with what they enclose
+    soft: tuple = ()   # with keep: colours of the old letters' edges; and only the cloth they are on is touched
     inset: int = 0     # keep the outer pixels of the original (a button's frame)
     slope: float = 0   # pixels up per pixel to the right
     top: int = 0       # shift down
     rule: int = -1     # colour of a table line along the top pixel row
+    tight: str = ""    # these two letters, or a space and what follows it, stand one pixel closer than in the font
 
 
 INK = Style(2, "1")                               # speech bubbles
@@ -32,12 +35,12 @@ RED = "bbcdefffffeeddcb"                          # ビーダー, two-digit colo
 BLUE = "7789aafffaa99877"
 GREEN = "3345666ff6655433"
 STYLES = {
-    "ink": INK, "white": WHITE, "cert": Style(0, "1"), "score": Style(1, "2", rule=2),
+    "ink": INK, "white": WHITE, "cert": Style(0, "1", tight=" "), "score": Style(1, "2", rule=2),
     "unit": Style(1, "2", rule=2, font="tiny", top=6), "box": Style(1, "2"),
     "option": Style(0, "4", 1), "help": Style(0, "f", 2), "stage": WHITE, "title": Style(0, "4"), "grid": Style(0, "2"),
     "bubble": Style(4, "2", 1), "nodata": Style(0, "ffeeedddddaaeeff", 1), "points": Style(0, "998877aaaa777889", 1),
-    "ribbon": Style(6, "a", keep=(10, 2), top=-1), "button": Style(13, "f", inset=1, top=-1),
-    "banner": Style(2, "a", keep=(9, 10), slope=0.72),
+    "ribbon": Style(6, "a", keep=(10, 2, 4, 8, 9), front=(1, 3, 5), top=-1, tight="St"),"button": Style(13, "f", inset=1, top=-1),
+    "banner": Style(2, "a", keep=(9, 10), soft=(3,), slope=0.72),
     "value pink": Style(0, "6655544222444556", 1), "value blue": Style(0, "9988777222777889", 1),
     "part": Style(0, "7766555222555667", 1), "battle": Style(0, "5544333222333445", 1),
     "staff": Style(0, "7"), "roulette": Style(0, "9988776666677889", 1), "bomb": Style(5, "f", keep=(14, 15), top=-1),
@@ -46,6 +49,7 @@ STYLES = {
     "rank challenger": Style(0, GREEN, 1), "rank champion": Style(0, GREEN, 1), "rank super": Style(0, BLUE, 1),
     "rank hyper": Style(0, BLUE, 1), "rank great": Style(0, RED, 1), "rank name": Style(0, RED, 1),
 }
+STYLES["ribbon high"] = replace(STYLES["ribbon"], top=7)  # for a box that starts a row above: 攻略 reached into it
 STYLES |= {f"{k} bubble": replace(s, paper=15) for k, s in STYLES.items() if k.startswith("rank ")}
 
 RANKS = [("beginner", 0x0800), ("apprentice", 0x0C00), ("average", 0x0C00), ("challenger", 0x0C00),
@@ -137,7 +141,7 @@ label("map_B2", Box("save question", 1, 1, 10, "box"), Box("save answer", 3, 4, 
       Box("save answer", 3, 6, 8, "box", "l"))
 
 # --- level certified and the master's messages ------------------------------------------------------------------------
-RIBBON = (Box("ribbon left", 7, 3, 7, "ribbon"), Box("ribbon right", 19, 3, 6, "ribbon"))
+RIBBON = (Box("ribbon left", 7, 3, 7, "ribbon"), Box("ribbon right", 19, 2, 6, "ribbon high", h=3, over=True))
 label("set_0F", *RIBBON, Box("message line", 3, 18, 26, "ink", "l"), Box("level rank first word", 5, 20, 12, "ink", "r2", MESSAGE),
       Box("level rank last word", 17, 20, 9, "ink", "l2", MESSAGE), Box("message line", 3, 22, 26, "ink", "r"),
       screens=(0x19,))

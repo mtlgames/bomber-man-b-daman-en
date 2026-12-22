@@ -2,8 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate (not started). `build/bdaman_en.sfc` still shows Japanese labels: every `en` in `script/` is empty. The
-  name entry and the five default names are English already (2026-12-22).
+- **Phase:** 7. Insert, fit, check (not started; 6 passed 2026-12-22). `build/bdaman_en.sfc` has every label in English.
 - **Done:**
   - Phase 0, setup (2026-12-22): repo wired, MesenCE qa-3, asar 1.91 and Flips 198 in `tools/`, guard and input proven.
   - Phase 1, recon (2026-12-22): notes in `docs/re/` (index: `docs/re/README.md`), checked by `tests/test_recon.py`.
@@ -19,12 +18,23 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Every box was found whole in the marker build's shots (`docs/boxes.tsv`), but for two default lines that another record always
       covers (`COVERED` in `tools/boxcheck.py`).
     - The staff roll was played from start to end in English with every line at full width.
-    - A draft with plausible English for all labels fits. It is a scratch file (`work/draft.py`), not the translation.
-- **Next:** phase 6. Fill `en` in `script/*.json` for all labels, one line per box. The survey's rows (`docs/re/graphics.md`) and the
-  script are the same text, so there is no separate graphics work.
-  - Set up `tools/batches.py` from the skill for the JSON files, and briefs for translators with the box widths.
-  - Widths are in pixels: a letter is about 7 with its gap. `build.py` names every line that doesn't fit, with both widths.
-    `tools/boxcheck.py --keep` checks the English without a new tour.
+  - Phase 6, translation (2026-12-22): all labels in English, `tools/translated.py` passes (lint, tiles, story verdicts).
+    - Written by one agent, then reviewed by `claude:claude-opus-5-6:high`: two batch reviews and a story pass of the four
+      chapters in `docs/synopsis.md`, repeated after each change until all were `ok`. Minor findings: `docs/polish.md`.
+    - Voices: `docs/style-reference.md`. Terms: `glossary.md`. New rulings: D14-D16.
+    - The survey's rows (`docs/re/graphics.md`) and the script are the same text, so no redraw is left over.
+    - The host's ribbon and the stadium banner lost the specks the old letters left; the art around them stays whole (`front` and
+      `soft` in `tools/layout.py`).
+- **Next:** phase 7. The text is in the build already. Missing: `romdiff.py` from the skill with the allowed ranges (nothing written
+  outside the parts `tools/image.py` moves, blank ROM and the pokes of `asm/main.asm`), as a step of `tools/check.py`; then set
+  the phase's `check` to `python -X utf8 tools/check.py`.
+  - Then phase 8: the visual-QA verdicts on contact sheets of the English tour. Seen so far by the translating agent only, at
+    full size: most scenes of each kind, all tutorial bubbles, all certificates, the staff roll. No independent visual QA yet.
+  - Shots of the original to compare with: `python -X utf8 tools/debug/regen.py --rom "rom/Bomber Man B-Daman (Japan).sfc" --out
+    work/jp_shots`. The label record 0A looks garbled in the viewer scene `view_0A_19` ("Way to gohg!"): the viewer draws it over a
+    longer line, and the game never calls it.
+  - The verdicts of the story pass are in `work/` (not in git). A clone without them needs a new pass before
+    `tools/translated.py` can succeed.
 - **Rules for the English that the build enforces** (`docs/re/english.md`):
   - Same map, same English: 6D/6E, AB/AC, the ribbon of set 20/27_0/28_0, the answers in A0/A3.
   - `map_31` and `map_33` stay empty: the whole line belongs into `map_32` and `map_34`.

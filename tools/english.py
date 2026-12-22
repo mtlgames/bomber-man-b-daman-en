@@ -56,8 +56,9 @@ def font(name):
 
 
 @lru_cache(maxsize=None)
-def ink(text, name="main"):
-    """Set of (x, y) pixels, y counted from the top of the line; and the width"""
+def ink(text, name="main", tight=""):
+    """Set of (x, y) pixels, y counted from the top of the line; and the width. tight: wherever the text has this, all
+    after its first character stands one pixel closer"""
     from PIL import Image, ImageDraw
     f, dy = font(name)
     wide = int(f.getlength(text)) + 8
@@ -67,6 +68,8 @@ def ink(text, name="main"):
     pen.text((0, dy + 8), text, font=f, fill=1)
     px = im.load()
     dots = {(x, y - 8) for y in range(32) for x in range(wide) if px[x, y]}
+    cuts = [int(f.getlength(text[:m.start() + 1])) for m in re.finditer(re.escape(tight), text)] if tight else []
+    dots = {(x - sum(x >= c for c in cuts), y) for x, y in dots}
     left = min((x for x, _ in dots), default=0)
     dots = {(x - left, y) for x, y in dots}
     return dots, max((x + 1 for x, _ in dots), default=0)
@@ -74,7 +77,7 @@ def ink(text, name="main"):
 
 def drawn(text, style):
     """({(x, y): colour}, width) of a line in a style, outline included"""
-    dots, wide = ink(text, style.font)
+    dots, wide = ink(text, style.font, style.tight)
     edge = int(style.outline >= 0)
     out = {}
     if edge:
@@ -363,26 +366,31 @@ class Insert:
         """{(column, row): 8x8 pixels} of a box"""
         style, room = layout.STYLES[box.style], box.w * TILE
         dots = self.line(id_, n, box, text, box.room)
-        out = {}
+        out, hidden = {}, set()
+        if style.front or style.soft:
+            art = {(8 * i + x, 8 * j + y): v for j in range(box.h) for i in range(-1, box.w + 1)
+                   if (at := (box.x + i - shift, box.y + j)) in lab.cells
+                   for y, r in enumerate(self.tiles.rom.pixels(script_ref(lab, at))) for x, v in enumerate(r)}
+            hidden = in_front(art, style) if style.front else off_cloth(art, style)
         for j in range(box.h):
             for i in range(box.w):
                 c = (box.x + i, box.y + j)
                 was = (c[0] - shift, c[1])
                 px = [[style.rule if y + j == 0 and style.rule >= 0 else style.paper] * 8 for y in range(8)]
                 if style.keep or style.inset:
-                    if was not in used:
+                    if was not in used and not box.over:
                         continue
                     px = [list(r) for r in self.tiles.rom.pixels(script_ref(lab, was))]
                     for y in range(8):
                         for x in range(8):
                             gx, gy = 8 * i + x, 8 * j + y
                             inside = (style.inset <= gx < room - style.inset and style.inset <= gy < 8 * box.h - 1 - style.inset)
-                            if px[y][x] in style.keep or style.inset and inside:
+                            if px[y][x] in style.keep + style.soft and (gx, gy) not in hidden or style.inset and inside:
                                 px[y][x] = style.paper
                 out[c] = px
         for (x, y), colour in dots.items():
             c = (box.x + x // 8, box.y + y // 8)
-            if c in out:
+            if c in out:  # over art in front too: half a letter behind it reads as another one
                 out[c][y % 8][x % 8] = colour
         return out
 
@@ -532,6 +540,39 @@ class Insert:
                 raise ValueError("the stage sheet has no room for the second E of PERFECT!")
             self.tiles.take(stages, "obj", SPARE - lab.add + STAGE_ADD + d,
                             self.tiles.pixels(next(iter(self.tiles.refs(stages, "obj", e + d)))))
+
+
+def near(art, p):
+    return [q for q in ((p[0] + 1, p[1]), (p[0] - 1, p[1]), (p[0], p[1] + 1), (p[0], p[1] - 1)) if q in art]
+
+
+def spread(art, start, colours):
+    """The pixels of start, and all that connect to them through these colours"""
+    out, todo = set(start), list(start)
+    while todo:
+        for q in near(art, todo.pop()):
+            if q not in out and art[q] in colours:
+                out.add(q)
+                todo.append(q)
+    return out
+
+
+def in_front(art, style):
+    """Pixels of {(x, y): colour} that belong to art in front of the letters: the colours of style.front, and what
+    touches them. The darkest one, front[0], also touches letters that go behind it, so it only takes in the soft edge
+    (the last colour of keep)."""
+    dark = {p for p, v in art.items() if v == style.front[0]}
+    out = dark | spread(art, [p for p, v in art.items() if v in style.front[1:]], style.front[1:] + style.keep[1:-1])
+    edge = {q for p in out for q in near(art, p) if art[q] == style.keep[-1]}
+    return out | {q for q in edge if not any(art[r] in style.keep[:-1] and r not in out for r in near(art, q))}
+
+
+def off_cloth(art, style):
+    """Pixels that aren't the old letters: all beyond the cloth the letters are on, and soft colours away from a letter"""
+    letter = int(style.fill[0], 16)
+    cloth = spread(art, [p for p, v in art.items() if v == letter], (style.paper, *style.keep, *style.soft))
+    return {(x, y) for (x, y), v in art.items() if (x, y) not in cloth or v in style.soft and not any(
+        art.get((x + i, y + j)) in style.keep for i in (-1, 0, 1) for j in (-1, 0, 1))}
 
 
 def healed(art, colours):

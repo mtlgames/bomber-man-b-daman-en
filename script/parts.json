@@ -5,7 +5,7 @@
   "src": "set:1A.0",
   "scene": "part_1_1",
   "jp": "どんなパーツをつけるの？",
-  "en": "",
+  "en": "Which parts will you use?",
   "lines": [
    {
     "x": 0,
@@ -15,7 +15,7 @@
     "w": 24
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -24,7 +24,7 @@
   "src": "spr:18/08",
   "scene": "part_1_1",
   "jp": "ノーマルヘッド",
-  "en": "",
+  "en": "Normal Head",
   "lines": [
    {
     "x": [
@@ -49,7 +49,7 @@
     "jp": "ノーマルヘッド"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,7 +58,7 @@
   "src": "spr:18/09",
   "scene": "part_1_2",
   "jp": "スコープヘッド",
-  "en": "",
+  "en": "Scope Head",
   "lines": [
    {
     "x": [
@@ -83,7 +83,7 @@
     "jp": "スコープヘッド"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "src": "spr:18/0A",
   "scene": "part_2_1",
   "jp": "ノーマルボディ",
-  "en": "",
+  "en": "Normal Body",
   "lines": [
    {
     "x": [
@@ -117,7 +117,7 @@
     "jp": "ノーマルボディ"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,7 +126,7 @@
   "src": "spr:18/0B",
   "scene": "part_2_2",
   "jp": "パワーウィング",
-  "en": "",
+  "en": "Power Wing",
   "lines": [
    {
     "x": [
@@ -151,7 +151,7 @@
     "jp": "パワーウィング"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,7 +160,7 @@
   "src": "spr:18/0C",
   "scene": "part_2_3",
   "jp": "バーストショットマガジン",
-  "en": "",
+  "en": "Burst Shot Magazine",
   "lines": [
    {
     "x": [
@@ -195,7 +195,7 @@
     "jp": "バーストショットマガジン"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,7 +204,7 @@
   "src": "spr:18/0D",
   "scene": "part_3_1",
   "jp": "ノーマルフット",
-  "en": "",
+  "en": "Normal Feet",
   "lines": [
    {
     "x": [
@@ -229,7 +229,7 @@
     "jp": "ノーマルフット"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -238,7 +238,7 @@
   "src": "spr:18/0E",
   "scene": "part_3_2",
   "jp": "ビーダーブレード",
-  "en": "",
+  "en": "B-Der Blade",
   "lines": [
    {
     "x": [
@@ -265,7 +265,7 @@
     "jp": "ビーダーブレード"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -274,7 +274,7 @@
   "src": "spr:18/0F",
   "scene": "part_4_1",
   "jp": "ノーマルビー玉",
-  "en": "",
+  "en": "Normal Marble",
   "lines": [
    {
     "x": [
@@ -299,7 +299,7 @@
     "jp": "ノーマルビー玉"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "src": "spr:18/10",
   "scene": "part_4_2",
   "jp": "ジャイアントボム",
-  "en": "",
+  "en": "Giant Bomb",
   "lines": [
    {
     "x": [
@@ -335,7 +335,7 @@
     "jp": "ジャイアントボム"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

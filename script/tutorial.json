@@ -5,7 +5,7 @@
   "src": "map:52",
   "scene": "demo_52",
   "jp": "ＪＢＡ研究所の所長\nドクター多摩野だ",
-  "en": "",
+  "en": "I am Dr. Tamano,\nhead of the JBA lab.",
   "lines": [
    {
     "x": 1,
@@ -22,7 +22,7 @@
     "w": 16
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31,7 +31,7 @@
   "src": "map:53",
   "scene": "demo_53",
   "jp": "１個のビー玉で全て\nの爆弾をこわせ！",
-  "en": "",
+  "en": "Destroy every bomb\nwith just one marble!",
   "lines": [
    {
     "x": 1,
@@ -48,7 +48,7 @@
     "w": 16
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,7 +57,7 @@
   "src": "map:54",
   "scene": "demo_54",
   "jp": "十字キーでビーダマ\nンを左右に動かし",
-  "en": "",
+  "en": "Use the D-pad to\nmove left and right,",
   "lines": [
    {
     "x": 1,
@@ -74,7 +74,7 @@
     "w": 16
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,7 +83,7 @@
   "src": "map:55",
   "scene": "demo_55",
   "jp": "ボタンを押してビー\n玉を発射するのだ",
-  "en": "",
+  "en": "then press a button\nto fire a marble!",
   "lines": [
    {
     "x": 1,
@@ -100,7 +100,7 @@
     "w": 16
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,7 +109,7 @@
   "src": "map:56",
   "scene": "demo_56",
   "jp": "Ａ、Ｂ、Ｘ、Ｙどのボタン\nを押してもＯＫだ",
-  "en": "",
+  "en": "Any button works:\nA, B, X or Y.",
   "lines": [
    {
     "x": 1,
@@ -126,7 +126,7 @@
     "w": 16
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,7 +135,7 @@
   "src": "map:57",
   "scene": "demo_57",
   "jp": "ＬやＲボタンを使い\nしめ打ちができる",
-  "en": "",
+  "en": "With L or R, you can\nfire squeeze shots.",
   "lines": [
    {
     "x": 1,
@@ -152,7 +152,7 @@
     "w": 16
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,7 +161,7 @@
   "src": "map:58",
   "scene": "demo_58",
   "jp": "ＬとＲを一緒に\n押し続けながら",
-  "en": "",
+  "en": "Hold down L and R\ntogether,",
   "lines": [
    {
     "x": 3,
@@ -178,7 +178,7 @@
     "w": 14
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,7 +187,7 @@
   "src": "map:59",
   "scene": "demo_59",
   "jp": "ボタンを押すと\nスピードアップだ",
-  "en": "",
+  "en": "then press a button\nfor a faster marble!",
   "lines": [
    {
     "x": 1,
@@ -204,7 +204,7 @@
     "w": 16
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,7 +213,7 @@
   "src": "map:5A",
   "scene": "demo_5a",
   "jp": "Ｌだけを押し続けて\nボタンを押すと",
-  "en": "",
+  "en": "Hold down only L,\nthen press a button,",
   "lines": [
    {
     "x": 1,
@@ -230,7 +230,7 @@
     "w": 14
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -239,7 +239,7 @@
   "src": "map:5B",
   "scene": "demo_5b",
   "jp": "ビー玉は左にカーブ\nしていくんだ",
-  "en": "",
+  "en": "and the marble will\ncurve to the left!",
   "lines": [
    {
     "x": 1,
@@ -256,7 +256,7 @@
     "w": 12
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,7 +265,7 @@
   "src": "map:5C",
   "scene": "demo_5c",
   "jp": "Ｒだけを押し続けて\nボタンを押すと",
-  "en": "",
+  "en": "Hold down only R,\nthen press a button,",
   "lines": [
    {
     "x": 1,
@@ -282,7 +282,7 @@
     "w": 14
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,7 +291,7 @@
   "src": "map:5D",
   "scene": "demo_5d",
   "jp": "ビー玉は右にカーブ\nしていくんだ",
-  "en": "",
+  "en": "and the marble will\ncurve to the right!",
   "lines": [
    {
     "x": 1,
@@ -308,7 +308,7 @@
     "w": 12
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,7 +317,7 @@
   "src": "map:5E",
   "scene": "demo_5e",
   "jp": "ＬとＲを押し続けて\nいる時間により",
-  "en": "",
+  "en": "How long you hold\ndown L and R",
   "lines": [
    {
     "x": 1,
@@ -334,7 +334,7 @@
     "w": 14
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,7 +343,7 @@
   "src": "map:5F",
   "scene": "demo_5f",
   "jp": "カーブやスピードの\n調整ができるんだ",
-  "en": "",
+  "en": "controls the curve\nand the speed.",
   "lines": [
    {
     "x": 1,
@@ -360,7 +360,7 @@
     "w": 16
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,7 +369,7 @@
   "src": "map:60",
   "scene": "demo_60",
   "jp": "爆弾が爆発する時の\n爆風を利用して",
-  "en": "",
+  "en": "Use the blast from\nan exploding bomb",
   "lines": [
    {
     "x": 1,
@@ -386,7 +386,7 @@
     "w": 14
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -395,7 +395,7 @@
   "src": "map:61",
   "scene": "demo_61",
   "jp": "他の爆弾を誘爆\nさせるんだ！",
-  "en": "",
+  "en": "to set off\nthe other bombs!",
   "lines": [
    {
     "x": 3,
@@ -412,7 +412,7 @@
     "w": 12
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -421,7 +421,7 @@
   "src": "map:62",
   "scene": "demo_62",
   "jp": "ビー玉１発で全て\nこわせるかな？",
-  "en": "",
+  "en": "Can you destroy them\nall with one marble?",
   "lines": [
    {
     "x": 2,
@@ -438,7 +438,7 @@
     "w": 14
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

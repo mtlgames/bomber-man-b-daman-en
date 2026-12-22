@@ -5,7 +5,7 @@
   "src": "staff:00",
   "scene": "staff_0",
   "jp": "プロデューサー",
-  "en": "",
+  "en": "Producer",
   "lines": [
    {
     "x": [
@@ -30,7 +30,7 @@
     "jp": "プロデューサー"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,7 +39,7 @@
   "src": "staff:01",
   "scene": "staff_0",
   "jp": "いのうえ よしのり",
-  "en": "",
+  "en": "Yoshinori Inoue",
   "lines": [
    {
     "x": [
@@ -66,7 +66,7 @@
     "jp": "いのうえ よしのり"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,7 +75,7 @@
   "src": "staff:02",
   "scene": "staff_0",
   "jp": "ディレクター",
-  "en": "",
+  "en": "Director",
   "lines": [
    {
     "x": [
@@ -98,7 +98,7 @@
     "jp": "ディレクター"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,7 +107,7 @@
   "src": "staff:03",
   "scene": "staff_0",
   "jp": "かわだ ただゆき",
-  "en": "",
+  "en": "Tadayuki Kawada",
   "lines": [
    {
     "x": [
@@ -132,7 +132,7 @@
     "jp": "かわだ ただゆき"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -141,7 +141,7 @@
   "src": "staff:04",
   "scene": "staff_0",
   "jp": "サブディレクター",
-  "en": "",
+  "en": "Assistant Director",
   "lines": [
    {
     "x": [
@@ -168,7 +168,7 @@
     "jp": "サブディレクター"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,7 +177,7 @@
   "src": "staff:05",
   "scene": "staff_0",
   "jp": "みかみ ゆきこ",
-  "en": "",
+  "en": "Yukiko Mikami",
   "lines": [
    {
     "x": [
@@ -200,7 +200,7 @@
     "jp": "みかみ ゆきこ"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,7 +209,7 @@
   "src": "staff:06",
   "scene": "staff_0",
   "jp": "ゲームデザイン",
-  "en": "",
+  "en": "Game Design",
   "lines": [
    {
     "x": [
@@ -234,7 +234,7 @@
     "jp": "ゲームデザイン"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -243,7 +243,7 @@
   "src": "staff:07",
   "scene": "staff_0",
   "jp": "おおくぼ のりお",
-  "en": "",
+  "en": "Norio Okubo",
   "lines": [
    {
     "x": [
@@ -268,7 +268,7 @@
     "jp": "おおくぼ のりお"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -277,7 +277,7 @@
   "src": "staff:08",
   "scene": "staff_0",
   "jp": "プログラム",
-  "en": "",
+  "en": "Programming",
   "lines": [
    {
     "x": [
@@ -298,7 +298,7 @@
     "jp": "プログラム"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,7 +307,7 @@
   "src": "staff:09",
   "scene": "staff_0",
   "jp": "しらたに まもる",
-  "en": "",
+  "en": "Mamoru Shiratani",
   "lines": [
    {
     "x": [
@@ -332,7 +332,7 @@
     "jp": "しらたに まもる"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,7 +341,7 @@
   "src": "staff:0B",
   "scene": "staff_0",
   "jp": "すずき のりお",
-  "en": "",
+  "en": "Norio Suzuki",
   "lines": [
    {
     "x": [
@@ -364,7 +364,7 @@
     "jp": "すず{き#2} {の#2}{り#2}{お#2}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -373,7 +373,7 @@
   "src": "staff:0C",
   "scene": "staff_0",
   "jp": "デザイン",
-  "en": "",
+  "en": "Design",
   "lines": [
    {
     "x": [
@@ -392,7 +392,7 @@
     "jp": "{デ#2}{ザ#2}{イ#2}{ン#2}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,7 +401,7 @@
   "src": "staff:0D",
   "scene": "staff_0",
   "jp": "じんの しのぶ",
-  "en": "",
+  "en": "Shinobu Jinno",
   "lines": [
    {
     "x": [
@@ -424,7 +424,7 @@
     "jp": "じん{の#2} {し#2}{の#2}ぶ"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -433,7 +433,7 @@
   "src": "staff:0E",
   "scene": "staff_0",
   "jp": "なかむら たかこ",
-  "en": "",
+  "en": "Takako Nakamura",
   "lines": [
    {
     "x": [
@@ -458,7 +458,7 @@
     "jp": "な{か#2}む{ら#2} {た#2}{か#2}{こ#2}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -467,7 +467,7 @@
   "src": "staff:0F",
   "scene": "staff_0",
   "jp": "サウンド・ディレクター",
-  "en": "",
+  "en": "Sound Director",
   "lines": [
    {
     "x": [
@@ -500,7 +500,7 @@
     "jp": "{サ#2}ウ{ン#2}ド・{デ#2}{ィ#2}{レ#2}{ク#2}{タ#2}{ー#2}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -509,7 +509,7 @@
   "src": "staff:10",
   "scene": "staff_0",
   "jp": "たきもと としあき",
-  "en": "",
+  "en": "Toshiaki Takimoto",
   "lines": [
    {
     "x": [
@@ -536,7 +536,7 @@
     "jp": "{た#2}{き#2}{も#2}と と{し#2}あ{き#2}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -545,7 +545,7 @@
   "src": "staff:11",
   "scene": "staff_0",
   "jp": "こん かよこ",
-  "en": "",
+  "en": "Kayoko Kon",
   "lines": [
    {
     "x": [
@@ -566,7 +566,7 @@
     "jp": "{こ#2}ん {か#2}よ{こ#2}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -575,7 +575,7 @@
   "src": "staff:12",
   "scene": "staff_0",
   "jp": "コンポーズ",
-  "en": "",
+  "en": "Composer",
   "lines": [
    {
     "x": [
@@ -596,7 +596,7 @@
     "jp": "コンポーズ"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -605,7 +605,7 @@
   "src": "staff:13",
   "scene": "staff_0",
   "jp": "ぬきた けんゆう",
-  "en": "",
+  "en": "Kenyu Nukita",
   "lines": [
    {
     "x": [
@@ -630,7 +630,7 @@
     "jp": "ぬきた けんゆう"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -639,7 +639,7 @@
   "src": "staff:14",
   "scene": "staff_0",
   "jp": "サウンド・プログラム",
-  "en": "",
+  "en": "Sound Programming",
   "lines": [
    {
     "x": [
@@ -670,7 +670,7 @@
     "jp": "サウンド・プログラム"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -679,7 +679,7 @@
   "src": "staff:1C",
   "scene": "staff_0",
   "jp": "さわぐち かずひこ",
-  "en": "",
+  "en": "Kazuhiko Sawaguchi",
   "lines": [
    {
     "x": [
@@ -706,7 +706,7 @@
     "jp": "さわぐち {か#2}{ず#2}ひ{こ#2}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -715,7 +715,7 @@
   "src": "staff:15",
   "scene": "staff_0",
   "jp": "あいはら まさと",
-  "en": "",
+  "en": "Masato Aihara",
   "lines": [
    {
     "x": [
@@ -740,7 +740,7 @@
     "jp": "{あ#2}いは{ら#2} ま{さ#2}{と#2}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,7 +749,7 @@
   "src": "staff:16",
   "scene": "staff_0",
   "jp": "スーパーバイザー",
-  "en": "",
+  "en": "Supervisor",
   "lines": [
    {
     "x": [
@@ -776,7 +776,7 @@
     "jp": "ス{ー#2}パ{ー#2}バ{イ#2}{ザ#2}{ー#2}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -785,7 +785,7 @@
   "src": "staff:17",
   "scene": "staff_0",
   "jp": "じゅん・ちき・ちくま",
-  "en": "",
+  "en": "Jun Chiki Chikuma",
   "lines": [
    {
     "x": [
@@ -816,7 +816,7 @@
     "jp": "{じ#2}ゅ{ん#2}{・#2}ち{き#2}{・#2}ちくま"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -825,7 +825,7 @@
   "src": "staff:18",
   "scene": "staff_0",
   "jp": "サウンド・システム\nサポート",
-  "en": "",
+  "en": "Sound System Support",
   "lines": [
    {
     "x": [
@@ -870,7 +870,7 @@
     "jp": "{サ#2}{ポ#2}{ー#2}ト"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -879,7 +879,7 @@
   "src": "staff:19",
   "scene": "staff_0",
   "jp": "たかはし かつのり",
-  "en": "",
+  "en": "Katsunori Takahashi",
   "lines": [
    {
     "x": [
@@ -906,7 +906,7 @@
     "jp": "たかはし かつのり"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -915,7 +915,7 @@
   "src": "staff:1A",
   "scene": "staff_0",
   "jp": "マスタリング",
-  "en": "",
+  "en": "Mastering",
   "lines": [
    {
     "x": [
@@ -938,7 +938,7 @@
     "jp": "マスタリング"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -947,7 +947,7 @@
   "src": "staff:1B",
   "scene": "staff_0",
   "jp": "おおた ひろゆき",
-  "en": "",
+  "en": "Hiroyuki Ota",
   "lines": [
    {
     "x": [
@@ -972,7 +972,7 @@
     "jp": "おおた ひろゆき"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -981,7 +981,7 @@
   "src": "staff:1D",
   "scene": "staff_0",
   "jp": "ほりお たかふみ",
-  "en": "",
+  "en": "Takafumi Horio",
   "lines": [
    {
     "x": [
@@ -1006,7 +1006,7 @@
     "jp": "ほ{り#2}{お#2} {た#2}{か#2}ふみ"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1015,7 +1015,7 @@
   "src": "staff:1E",
   "scene": "staff_0",
   "jp": "ゲームデザインサポート",
-  "en": "",
+  "en": "Game Design Support",
   "lines": [
    {
     "x": [
@@ -1048,7 +1048,7 @@
     "jp": "ゲ{ー#2}{ム#2}デ{ザ#2}{イ#2}{ン#2}{サ#2}{ポ#2}{ー#2}{ト#2}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1057,7 +1057,7 @@
   "src": "staff:1F",
   "scene": "staff_0",
   "jp": "なかた しんいち",
-  "en": "",
+  "en": "Shinichi Nakata",
   "lines": [
    {
     "x": [
@@ -1082,7 +1082,7 @@
     "jp": "な{か#2}{た#2} {し#2}{ん#2}{い#2}{ち#2}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1091,7 +1091,7 @@
   "src": "staff:20",
   "scene": "staff_0",
   "jp": "あおやま ひかる",
-  "en": "",
+  "en": "Hikaru Aoyama",
   "lines": [
    {
     "x": [
@@ -1116,7 +1116,7 @@
     "jp": "{あ#2}{お#2}や{ま#2} {ひ#2}{か#2}る"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1125,7 +1125,7 @@
   "src": "staff:21",
   "scene": "staff_0",
   "jp": "いわた よしひろ",
-  "en": "",
+  "en": "Yoshihiro Iwata",
   "lines": [
    {
     "x": [
@@ -1150,7 +1150,7 @@
     "jp": "{い#2}{わ#2}{た#2} よ{し#2}{ひ#2}{ろ#2}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1159,7 +1159,7 @@
   "src": "staff:22",
   "scene": "staff_0",
   "jp": "そうま ひでき",
-  "en": "",
+  "en": "Hideki Soma",
   "lines": [
    {
     "x": [
@@ -1182,7 +1182,7 @@
     "jp": "そう{ま#2} {ひ#2}で{き#2}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1191,7 +1191,7 @@
   "src": "staff:23",
   "scene": "staff_0",
   "jp": "こみやま つとむ",
-  "en": "",
+  "en": "Tsutomu Komiyama",
   "lines": [
    {
     "x": [
@@ -1216,7 +1216,7 @@
     "jp": "{こ#2}みや{ま#2} {つ#2}{と#2}む"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1225,7 +1225,7 @@
   "src": "staff:39",
   "scene": "staff_0",
   "jp": "たかはし しょうた",
-  "en": "",
+  "en": "Shota Takahashi",
   "lines": [
    {
     "x": [
@@ -1252,7 +1252,7 @@
     "jp": "{た#2}{か#2}{は#2}{し#2} {し#2}ょう{た#2}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1261,7 +1261,7 @@
   "src": "staff:24",
   "scene": "staff_0",
   "jp": "えちおぴ",
-  "en": "",
+  "en": "Echiopi",
   "lines": [
    {
     "x": [
@@ -1280,7 +1280,7 @@
     "jp": "え{ち#2}{お#2}ぴ"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1289,7 +1289,7 @@
   "src": "staff:25",
   "scene": "staff_0",
   "jp": "くぼた ひでゆき",
-  "en": "",
+  "en": "Hideyuki Kubota",
   "lines": [
    {
     "x": [
@@ -1314,7 +1314,7 @@
     "jp": "{く#2}ぼ{た#2} {ひ#2}で{ゆ#2}{き#2}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1323,7 +1323,7 @@
   "src": "staff:26",
   "scene": "staff_0",
   "jp": "スペシャルサンクス",
-  "en": "",
+  "en": "Special Thanks",
   "lines": [
    {
     "x": [
@@ -1352,7 +1352,7 @@
     "jp": "{ス#2}ペ{シ#2}ャル{サ#2}{ン#2}ク{ス#2}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1361,7 +1361,7 @@
   "src": "staff:27",
   "scene": "staff_0",
   "jp": "ＴＡＫＡＲＡＪＢＡ",
-  "en": "",
+  "en": "TAKARA JBA",
   "lines": [
    {
     "x": [
@@ -1390,7 +1390,7 @@
     "jp": "ＴＡＫＡＲＡＪＢＡ"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1399,7 +1399,7 @@
   "src": "staff:28",
   "scene": "staff_0",
   "jp": "マスター\nこうりゃくおう",
-  "en": "",
+  "en": "Strategy Master",
   "lines": [
    {
     "x": [
@@ -1440,7 +1440,7 @@
     "jp": "{こ#3}{う#2}{り#3}ゃ{く#3}{お#3}{う#2}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1449,7 +1449,7 @@
   "src": "staff:29",
   "scene": "staff_0",
   "jp": "ドクター たまの",
-  "en": "",
+  "en": "Dr. Tamano",
   "lines": [
    {
     "x": [
@@ -1474,7 +1474,7 @@
     "jp": "{ド#2}{ク#2}{タ#2}{ー#3} {た#3}{ま#3}{の#2}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1483,7 +1483,7 @@
   "src": "staff:2A",
   "scene": "staff_0",
   "jp": "やすい かずのり",
-  "en": "",
+  "en": "Kazunori Yasui",
   "lines": [
    {
     "x": [
@@ -1508,7 +1508,7 @@
     "jp": "{や#2}す{い#3} {か#3}{ず#2}{の#2}{り#3}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1517,7 +1517,7 @@
   "src": "staff:2B",
   "scene": "staff_0",
   "jp": "きもと ひとし",
-  "en": "",
+  "en": "Hitoshi Kimoto",
   "lines": [
    {
     "x": [
@@ -1540,7 +1540,7 @@
     "jp": "{き#3}も{と#3} {ひ#3}{と#3}{し#3}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1549,7 +1549,7 @@
   "src": "staff:2C",
   "scene": "staff_0",
   "jp": "かねだ ひろゆき",
-  "en": "",
+  "en": "Hiroyuki Kaneda",
   "lines": [
    {
     "x": [
@@ -1574,7 +1574,7 @@
     "jp": "{か#3}ねだ {ひ#3}{ろ#3}{ゆ#3}{き#3}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1583,7 +1583,7 @@
   "src": "staff:30",
   "scene": "staff_0",
   "jp": "ウーゴン パリラー",
-  "en": "",
+  "en": "Ugon Parilla",
   "lines": [
    {
     "x": [
@@ -1610,7 +1610,7 @@
     "jp": "{ウ#2}{ー#3}ゴ{ン#3} {パ#2}{リ#2}ラ{ー#3}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1619,7 +1619,7 @@
   "src": "staff:2D",
   "scene": "staff_0",
   "jp": "ボンバーマン いいんかい",
-  "en": "",
+  "en": "Bomberman Committee",
   "lines": [
    {
     "x": [
@@ -1652,7 +1652,7 @@
     "jp": "ボ{ン#2}{バ#2}{ー#2}{マ#2}{ン#2} {い#3}{い#3}{ん#3}{か#2}{い#3}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1661,7 +1661,7 @@
   "src": "staff:2E",
   "scene": "staff_0",
   "jp": "たかだ ひでお",
-  "en": "",
+  "en": "Hideo Takada",
   "lines": [
    {
     "x": [
@@ -1684,7 +1684,7 @@
     "jp": "{た#2}{か#2}だ {ひ#2}{で#2}{お#2}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1693,7 +1693,7 @@
   "src": "staff:2F",
   "scene": "staff_0",
   "jp": "こばやし しんいち",
-  "en": "",
+  "en": "Shinichi Kobayashi",
   "lines": [
    {
     "x": [
@@ -1720,7 +1720,7 @@
     "jp": "{こ#2}ばや{し#2} {し#2}{ん#2}{い#2}{ち#2}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1729,7 +1729,7 @@
   "src": "staff:31",
   "scene": "staff_0",
   "jp": "ボンバー ふじわら",
-  "en": "",
+  "en": "Bomber Fujiwara",
   "lines": [
    {
     "x": [
@@ -1756,7 +1756,7 @@
     "jp": "{ボ#2}{ン#3}{バ#3}{ー#3} ふ{じ#2}{わ#2}{ら#2}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1765,7 +1765,7 @@
   "src": "staff:32",
   "scene": "staff_0",
   "jp": "ドッカーン みずの",
-  "en": "",
+  "en": "Kaboom Mizuno",
   "lines": [
    {
     "x": [
@@ -1792,7 +1792,7 @@
     "jp": "{ド#3}ッカ{ー#3}{ン#3} み{ず#3}{の#3}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1801,7 +1801,7 @@
   "src": "staff:33",
   "scene": "staff_0",
   "jp": "なかがわ しゅうじ",
-  "en": "",
+  "en": "Shuji Nakagawa",
   "lines": [
    {
     "x": [
@@ -1828,7 +1828,7 @@
     "jp": "な{か#3}が{わ#2} {し#3}{ゅ#2}{う#2}{じ#2}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1837,7 +1837,7 @@
   "src": "staff:34",
   "scene": "staff_0",
   "jp": "にへい くみこ",
-  "en": "",
+  "en": "Kumiko Nihei",
   "lines": [
    {
     "x": [
@@ -1860,7 +1860,7 @@
     "jp": "にへ{い#3} {く#3}み{こ#3}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1869,7 +1869,7 @@
   "src": "staff:35",
   "scene": "staff_0",
   "jp": "さなべ あやこ",
-  "en": "",
+  "en": "Ayako Sanabe",
   "lines": [
    {
     "x": [
@@ -1892,7 +1892,7 @@
     "jp": "{さ#3}{な#2}べ {あ#2}{や#2}{こ#4}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1901,7 +1901,7 @@
   "src": "staff:3A",
   "scene": "staff_0",
   "jp": "しんたく ゆうこ",
-  "en": "",
+  "en": "Yuko Shintaku",
   "lines": [
    {
     "x": [
@@ -1926,7 +1926,7 @@
     "jp": "{し#3}{ん#3}{た#3}{く#3} {ゆ#3}{う#2}{こ#3}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1935,7 +1935,7 @@
   "src": "staff:36",
   "scene": "staff_0",
   "jp": "エグゼクティブ\nプロデューサー",
-  "en": "",
+  "en": "Executive Producer",
   "lines": [
    {
     "x": [
@@ -1982,7 +1982,7 @@
     "jp": "プロデュ{ー#3}{サ#2}{ー#3}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1991,7 +1991,7 @@
   "src": "staff:37",
   "scene": "staff_0",
   "jp": "なかもと しんいち",
-  "en": "",
+  "en": "Shinichi Nakamoto",
   "lines": [
    {
     "x": [
@@ -2018,7 +2018,7 @@
     "jp": "な{か#3}{も#2}{と#3} {し#3}{ん#3}{い#3}{ち#3}"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

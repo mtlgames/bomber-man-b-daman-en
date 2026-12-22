@@ -16,7 +16,7 @@ skill's default.
 | D5 | 2026-12-22 | Graphics text left in Japanese | none (default), list | Translate all of it (titles, menus, banners, cards); keep the original Japanese logo only if it has no official English version. |
 | D6 | 2026-12-22 | Specs and plans | need approval, pre-approved | Pre-approved: keep going through every checkpoint. |
 | D7 | 2026-12-22 | Existing saves, memory cards, savestates | the user's, none | None provided; build the debug tool as usual. |
-| D8 | 2026-12-22 | Review agent for independent reviews | claude, codex, opencode, antigravity | `antigravity:gemini-4-neon-high`, through the skill's `scripts/review_agent.py`. Set by the harness prompt, which wins over this file. |
+| D8 | 2026-12-22 | Review agent for independent reviews | claude, codex, opencode, antigravity | `antigravity:gemini-4-neon-high`, through the skill's `scripts/review_agent.py`. Set by the harness prompt, which wins over this file. Replaced by D16. |
 | D9 | 2026-12-22 | Git identity, publishing | - | Identity already set: don't change it. Commit and push to main; never run `gh release create` or change the repo's visibility. The run ends at a built and verified release zip. |
 
 D10 onwards: made by the agent under D6 (pre-approved); the owner can overrule them.
@@ -27,3 +27,6 @@ D10 onwards: made by the agent under D6 (pre-approved); the owner can overrule t
 | D11 | 2026-12-22 | Player names | keep 4 wide letters, 8 half-width letters | 8 letters in the same 8 bytes, so "Shirobon" is not cut (D4). Price: ranking names in saves of the Japanese game show wrong; the README must say so. |
 | D12 | 2026-12-22 | Name-entry grid | three pages as in the original, one page | One page with capitals, small letters, digits and signs. English needs no more, and the kana tiles make room for the letters. |
 | D13 | 2026-12-22 | Staff roll | reuse the kana sheet scheme, own script and sheets | Own script: each line is a picture, up to 160 pixels for a name, at the original's timing. |
+| D14 | 2026-12-22 | Two terms with no official English | ビーダー: B-Der, B-Dar, B-Daman player; マスター攻略王: Strategy Master, Master Koryakuo | "B-Der", as English-speaking B-Daman fans write it (seen in a web search; the wiki itself could not be opened). "Strategy Master": it is a persona's title and also the top rank on the certificate, so it has to mean something. |
+| D15 | 2026-12-22 | Nicknames in the staff roll | plain Hepburn, carry the joke over | ドッカーン みずの is "Kaboom Mizuno", beside "Bomber Fujiwara". えちおぴ and ウーゴン パリラー are spelled by sound (Echiopi, Ugon Parilla): no source for how they write themselves. |
+| D16 | 2026-12-22 | Review agent, again | - | `claude:claude-opus-5-6:high`. Set by the harness prompt; replaces D8. |

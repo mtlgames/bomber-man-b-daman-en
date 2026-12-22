@@ -5,7 +5,7 @@
   "src": "set:05.0",
   "scene": "edit",
   "jp": "さゆうキーで　Ｌ・Ｒ・セレクトで\nステージせんたく　ボタンせんたく",
-  "en": "",
+  "en": "Left/Right:\nL, R, Select:\npick stage\npick button",
   "lines": [
    {
     "x": 2,
@@ -36,7 +36,7 @@
     "w": 7
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "layers 0 and 1 of the set share this map"
  },
@@ -46,7 +46,7 @@
   "src": "map:B0",
   "scene": "edit",
   "jp": "さゆうキーで\nステージせんたく",
-  "en": "",
+  "en": "Left/Right:\npick stage",
   "lines": [
    {
     "x": 0,
@@ -63,7 +63,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,7 +72,7 @@
   "src": "map:82",
   "scene": "edit_speed",
   "jp": "お そ い　ふ つ う　は や い",
-  "en": "",
+  "en": "Slow\nNormal\nFast",
   "lines": [
    {
     "x": 2,
@@ -96,7 +96,7 @@
     "w": 5
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,7 +105,7 @@
   "src": "map:89",
   "scene": "edit_speed",
   "jp": "お そ い　ふ つ う　は や い",
-  "en": "",
+  "en": "Slow\nNormal\nFast",
   "lines": [
    {
     "x": 2,
@@ -129,7 +129,7 @@
     "w": 5
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,7 +138,7 @@
   "src": "map:8A",
   "scene": "edit_speed",
   "jp": "お そ い　ふ つ う　は や い",
-  "en": "",
+  "en": "Slow\nNormal\nFast",
   "lines": [
    {
     "x": 2,
@@ -162,7 +162,7 @@
     "w": 5
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,7 +171,7 @@
   "src": "map:8B",
   "scene": "edit_speed",
   "jp": "お そ い　ふ つ う　は や い",
-  "en": "",
+  "en": "Slow\nNormal\nFast",
   "lines": [
    {
     "x": 2,
@@ -195,7 +195,7 @@
     "w": 5
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,7 +204,7 @@
   "src": "map:8C",
   "scene": "edit_speed",
   "jp": "お そ い　ふ つ う　は や い",
-  "en": "",
+  "en": "Slow\nNormal\nFast",
   "lines": [
    {
     "x": 2,
@@ -228,7 +228,7 @@
     "w": 5
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,7 +237,7 @@
   "src": "map:8D",
   "scene": "edit_speed",
   "jp": "お そ い　ふ つ う　は や い",
-  "en": "",
+  "en": "Slow\nNormal\nFast",
   "lines": [
    {
     "x": 2,
@@ -261,7 +261,7 @@
     "w": 5
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,7 +270,7 @@
   "src": "map:91",
   "scene": "edit_speed",
   "jp": "お そ い　ふ つ う　は や い",
-  "en": "",
+  "en": "Slow\nNormal\nFast",
   "lines": [
    {
     "x": 2,
@@ -294,7 +294,7 @@
     "w": 5
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,7 +303,7 @@
   "src": "map:92",
   "scene": "edit_speed",
   "jp": "お そ い　ふ つ う　は や い",
-  "en": "",
+  "en": "Slow\nNormal\nFast",
   "lines": [
    {
     "x": 2,
@@ -327,7 +327,7 @@
     "w": 5
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,7 +336,7 @@
   "src": "map:93",
   "scene": "edit_speed",
   "jp": "お そ い　ふ つ う　は や い",
-  "en": "",
+  "en": "Slow\nNormal\nFast",
   "lines": [
    {
     "x": 2,
@@ -360,7 +360,7 @@
     "w": 5
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,7 +369,7 @@
   "src": "map:94",
   "scene": "edit_speed",
   "jp": "お そ い　ふ つ う　は や い",
-  "en": "",
+  "en": "Slow\nNormal\nFast",
   "lines": [
    {
     "x": 2,
@@ -393,7 +393,7 @@
     "w": 5
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,7 +402,7 @@
   "src": "map:95",
   "scene": "edit_speed",
   "jp": "お そ い　ふ つ う　は や い",
-  "en": "",
+  "en": "Slow\nNormal\nFast",
   "lines": [
    {
     "x": 2,
@@ -426,7 +426,7 @@
     "w": 5
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -435,7 +435,7 @@
   "src": "map:96",
   "scene": "edit_speed",
   "jp": "お そ い　ふ つ う　は や い",
-  "en": "",
+  "en": "Slow\nNormal\nFast",
   "lines": [
    {
     "x": 2,
@@ -459,7 +459,7 @@
     "w": 5
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,7 +468,7 @@
   "src": "map:97",
   "scene": "edit_speed",
   "jp": "お そ い　ふ つ う　は や い",
-  "en": "",
+  "en": "Slow\nNormal\nFast",
   "lines": [
    {
     "x": 2,
@@ -492,7 +492,7 @@
     "w": 5
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -501,7 +501,7 @@
   "src": "map:98",
   "scene": "edit_speed",
   "jp": "お そ い　ふ つ う　は や い",
-  "en": "",
+  "en": "Slow\nNormal\nFast",
   "lines": [
    {
     "x": 2,
@@ -525,7 +525,7 @@
     "w": 5
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -534,7 +534,7 @@
   "src": "map:99",
   "scene": "edit_speed",
   "jp": "お そ い　ふ つ う　は や い",
-  "en": "",
+  "en": "Slow\nNormal\nFast",
   "lines": [
    {
     "x": 2,
@@ -558,7 +558,7 @@
     "w": 5
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,7 +567,7 @@
   "src": "map:83",
   "scene": "edit_save",
   "jp": "セーブする　セーブしない",
-  "en": "",
+  "en": "Save\nDon't Save",
   "lines": [
    {
     "x": 4,
@@ -584,7 +584,7 @@
     "w": 9
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,7 +593,7 @@
   "src": "map:8E",
   "scene": "edit_save",
   "jp": "セーブする　セーブしない",
-  "en": "",
+  "en": "Save\nDon't Save",
   "lines": [
    {
     "x": 4,
@@ -610,7 +610,7 @@
     "w": 9
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,7 +619,7 @@
   "src": "map:8F",
   "scene": "edit_save",
   "jp": "セーブする　セーブしない",
-  "en": "",
+  "en": "Save\nDon't Save",
   "lines": [
    {
     "x": 4,
@@ -636,7 +636,7 @@
     "w": 9
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,7 +645,7 @@
   "src": "map:90",
   "scene": "edit_save",
   "jp": "セーブする　セーブしない",
-  "en": "",
+  "en": "Save\nDon't Save",
   "lines": [
    {
     "x": 4,
@@ -662,7 +662,7 @@
     "w": 9
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

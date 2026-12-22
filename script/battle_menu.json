@@ -5,7 +5,7 @@
   "src": "set:0A.0",
   "scene": "rules",
   "jp": "ルールを\nきめてね\nカスタムパーツ\nルーレット",
-  "en": "",
+  "en": "Set the\nrules!\nCustom Parts\nRoulette",
   "lines": [
    {
     "x": 11,
@@ -36,7 +36,7 @@
     "w": 10
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,7 +45,7 @@
   "src": "set:0B.0",
   "scene": "players",
   "jp": "なんにんで\nあそぶの？",
-  "en": "",
+  "en": "How many\nplayers?",
   "lines": [
    {
     "x": 10,
@@ -62,7 +62,7 @@
     "w": 10
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,7 +71,7 @@
   "src": "set:1B.0",
   "scene": "com_level",
   "jp": "ＣＯＭの\nつよさは？",
-  "en": "",
+  "en": "How tough\nis the COM?",
   "lines": [
    {
     "x": 11,
@@ -88,7 +88,7 @@
     "w": 10
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

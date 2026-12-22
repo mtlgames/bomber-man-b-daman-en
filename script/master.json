@@ -5,7 +5,7 @@
   "src": "map:40",
   "scene": "duel_lose",
   "jp": "２",
-  "en": "",
+  "en": "2",
   "lines": [
    {
     "x": 0,
@@ -15,7 +15,7 @@
     "w": 2
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -24,7 +24,7 @@
   "src": "set:20.0",
   "scene": "duel_win",
   "jp": "マスター　攻略王\n対　で\n１Ｐの勝ちっ！\nがんばったね！",
-  "en": "",
+  "en": "Strategy\nMaster\nto\n\n1\nP wins!\nWell played!",
   "lines": [
    {
     "x": 7,
@@ -76,7 +76,7 @@
     "w": 14
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,7 +85,7 @@
   "src": "map:41",
   "scene": "duel_draw",
   "jp": "ひきわけだ",
-  "en": "",
+  "en": "It's a draw!",
   "lines": [
    {
     "x": 0,
@@ -102,7 +102,7 @@
     "w": 2
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,7 +111,7 @@
   "src": "map:42",
   "scene": "duel_draw",
   "jp": "おしいっ！",
-  "en": "",
+  "en": "So close!",
   "lines": [
    {
     "x": 2,
@@ -121,7 +121,7 @@
     "w": 10
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,7 +130,7 @@
   "src": "set:26.0",
   "scene": "master_parts",
   "jp": "マスター　攻略王\n今回の君のスコアは、\n００００点だ！\nさぁ、パーツチェンジだ！",
-  "en": "",
+  "en": "Strategy\nMaster\nYour score this time is\npoints!\nTime to change parts!",
   "lines": [
    {
     "x": 7,
@@ -175,7 +175,7 @@
     "w": 24
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,7 +184,7 @@
   "src": "set:27.0",
   "scene": "master_cheer",
   "jp": "マスター　攻略王",
-  "en": "",
+  "en": "Strategy\nMaster",
   "lines": [
    {
     "x": 7,
@@ -201,7 +201,7 @@
     "w": 6
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,7 +210,7 @@
   "src": "set:27.1",
   "scene": "master_cheer",
   "jp": "がんばれっ！\nボクもおうえん\nしているぞ！",
-  "en": "",
+  "en": "Go for it!\nI'm cheering\nfor you, too!",
   "lines": [
    {
     "x": 6,
@@ -234,7 +234,7 @@
     "w": 12
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -243,7 +243,7 @@
   "src": "set:28.0",
   "scene": "master_save",
   "jp": "マスター　攻略王",
-  "en": "",
+  "en": "Strategy\nMaster",
   "lines": [
    {
     "x": 7,
@@ -260,7 +260,7 @@
     "w": 6
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,7 +269,7 @@
   "src": "set:28.1",
   "scene": "master_save",
   "jp": "今回の君のスコアは、\n点だ！",
-  "en": "",
+  "en": "Your score this time is\npoints!",
   "lines": [
    {
     "x": 3,
@@ -286,7 +286,7 @@
     "w": 6
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "the score is drawn before 点"
  }

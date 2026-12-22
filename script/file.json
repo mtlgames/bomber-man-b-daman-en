@@ -5,7 +5,7 @@
   "src": "set:08.0",
   "scene": "file_empty",
   "jp": "どの\nファイルに\nするの？",
-  "en": "",
+  "en": "Which file\nwill you\nuse?",
   "lines": [
    {
     "x": 11,
@@ -29,7 +29,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -38,7 +38,7 @@
   "src": "map:BA",
   "scene": "file_clear",
   "jp": "どの\nファイルに\nするの？",
-  "en": "",
+  "en": "Which file\nwill you\nuse?",
   "lines": [
    {
     "x": 2,
@@ -62,7 +62,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "drawn when DATA CLEAR is left again"
  },
@@ -72,7 +72,7 @@
   "src": "map:BB",
   "scene": "file_clear",
   "jp": "どの\nファイルを\n消すの？",
-  "en": "",
+  "en": "Which file\nwill you\nerase?",
   "lines": [
    {
     "x": 2,
@@ -96,7 +96,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,7 +105,7 @@
   "src": "map:BE",
   "scene": "file_empty",
   "jp": "ＤＡＴＡなし",
-  "en": "",
+  "en": "NO DATA",
   "lines": [
    {
     "x": 0,
@@ -115,7 +115,7 @@
     "w": 10
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "drawn once for each empty slot"
  },
@@ -125,7 +125,7 @@
   "src": "words:01CD6D,4x2,bg",
   "scene": "file_used",
   "jp": "てん",
-  "en": "",
+  "en": "points",
   "lines": [
    {
     "x": 0,
@@ -135,7 +135,7 @@
     "w": 4
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "follows the score"
  },
@@ -145,7 +145,7 @@
   "src": "map:BF",
   "scene": "file_restart",
   "jp": "最初からプレイしますか？\nはい　いいえ",
-  "en": "",
+  "en": "Start from the beginning?\nYes\nNo",
   "lines": [
    {
     "x": 2,
@@ -169,7 +169,7 @@
     "w": 6
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -178,7 +178,7 @@
   "src": "map:C0",
   "scene": "file_restart",
   "jp": "はい　いいえ",
-  "en": "",
+  "en": "Yes\nNo",
   "lines": [
    {
     "x": 2,
@@ -195,7 +195,7 @@
     "w": 6
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,7 +204,7 @@
   "src": "map:C1",
   "scene": "file_restart",
   "jp": "はい　いいえ",
-  "en": "",
+  "en": "Yes\nNo",
   "lines": [
    {
     "x": 2,
@@ -221,7 +221,7 @@
     "w": 6
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -230,7 +230,7 @@
   "src": "map:C2",
   "scene": "file_restart",
   "jp": "はい　いいえ",
-  "en": "",
+  "en": "Yes\nNo",
   "lines": [
    {
     "x": 2,
@@ -247,7 +247,7 @@
     "w": 6
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -256,7 +256,7 @@
   "src": "map:C3",
   "scene": "file_clear_ask",
   "jp": "消していいですか？\nはい　いいえ",
-  "en": "",
+  "en": "Erase this file?\nYes\nNo",
   "lines": [
    {
     "x": 2,
@@ -280,7 +280,7 @@
     "w": 6
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,7 +289,7 @@
   "src": "map:C4",
   "scene": "file_clear_ask",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "lines": [
    {
     "x": 2,
@@ -299,7 +299,7 @@
     "w": 4
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "src": "map:C5",
   "scene": "file_clear_ask",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "lines": [
    {
     "x": 2,
@@ -318,7 +318,7 @@
     "w": 4
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -327,7 +327,7 @@
   "src": "map:C6",
   "scene": "file_clear_ask",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "lines": [
    {
     "x": 2,
@@ -337,7 +337,7 @@
     "w": 4
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -8,6 +8,8 @@ in the emulator's shots.
 `tools/layout.py` has a box (place, width, style) for each line of each label. `tools/english.py` renders the English with a
 font, cuts it into tiles and writes the label's map or sprite frame. No text engine runs in the game.
 
+- **One pixel closer:** a style's `tight` moves what follows "St" (ribbon) or a space (certificate) one pixel to the left.
+  "Strategy" and "Buy Burst Shot Magazines!" fill their boxes to the last pixel that way.
 - **Room for tiles:** `tbl/free.tsv` lists the tile blocks that only Japanese lettering uses (`tools/usage.py` makes it from the
   dumps of the original). A label takes tiles that are free on every screen that shows it.
 - **More room:** screens whose sheets had too few get a sheet of their own. The sheet table `CD:0BB9` (47 entries) is copied to

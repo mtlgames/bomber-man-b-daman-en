@@ -5,7 +5,7 @@
   "src": "map:22",
   "scene": "level_normal",
   "jp": "点\n点\n点\n点\n点\n点\n点\n点\n点\n点",
-  "en": "",
+  "en": "pts\npts\npts\npts\npts\npts\npts\npts\npts\npts",
   "lines": [
    {
     "x": 7,
@@ -78,7 +78,7 @@
     "w": 2
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,7 +87,7 @@
   "src": "map:23",
   "scene": "level_normal",
   "jp": "点\n点\n点\n点\n点\n点\n点\n点\n点\n点",
-  "en": "",
+  "en": "pts\npts\npts\npts\npts\npts\npts\npts\npts\npts",
   "lines": [
    {
     "x": 7,
@@ -160,7 +160,7 @@
     "w": 2
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,7 +169,7 @@
   "src": "map:24",
   "scene": "level_normal",
   "jp": "点\n点\n点\n点\n点\n点\n点\n点\n点\n点",
-  "en": "",
+  "en": "pts\npts\npts\npts\npts\npts\npts\npts\npts\npts",
   "lines": [
    {
     "x": 7,
@@ -242,7 +242,7 @@
     "w": 2
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -251,7 +251,7 @@
   "src": "map:25",
   "scene": "level_normal",
   "jp": "点\n点\n点\n点\n点\n点\n点\n点\n点\n点",
-  "en": "",
+  "en": "pts\npts\npts\npts\npts\npts\npts\npts\npts\npts",
   "lines": [
    {
     "x": 7,
@@ -324,7 +324,7 @@
     "w": 2
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,7 +333,7 @@
   "src": "map:26",
   "scene": "level_normal",
   "jp": "点\n点\n点\n点\n点\n点\n点\n点\n点\n点",
-  "en": "",
+  "en": "pts\npts\npts\npts\npts\npts\npts\npts\npts\npts",
   "lines": [
    {
     "x": 7,
@@ -406,7 +406,7 @@
     "w": 2
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -415,7 +415,7 @@
   "src": "map:27",
   "scene": "level_normal",
   "jp": "点\n点\n点\n点\n点\n点\n点\n点\n点\n点",
-  "en": "",
+  "en": "pts\npts\npts\npts\npts\npts\npts\npts\npts\npts",
   "lines": [
    {
     "x": 7,
@@ -488,7 +488,7 @@
     "w": 2
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,7 +497,7 @@
   "src": "map:28",
   "scene": "level_normal",
   "jp": "点\n点\n点\n点\n点\n点\n点\n点\n点\n点",
-  "en": "",
+  "en": "pts\npts\npts\npts\npts\npts\npts\npts\npts\npts",
   "lines": [
    {
     "x": 7,
@@ -570,7 +570,7 @@
     "w": 2
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -579,7 +579,7 @@
   "src": "map:29",
   "scene": "level_normal",
   "jp": "点\n点\n点\n点\n点\n点\n点\n点\n点\n点",
-  "en": "",
+  "en": "pts\npts\npts\npts\npts\npts\npts\npts\npts\npts",
   "lines": [
    {
     "x": 7,
@@ -652,7 +652,7 @@
     "w": 2
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -661,7 +661,7 @@
   "src": "map:2A",
   "scene": "level_normal",
   "jp": "点\n点\n点\n点\n点\n点\n点\n点\n点\n点",
-  "en": "",
+  "en": "pts\npts\npts\npts\npts\npts\npts\npts\npts\npts",
   "lines": [
    {
     "x": 7,
@@ -734,7 +734,7 @@
     "w": 2
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -743,7 +743,7 @@
   "src": "map:2B",
   "scene": "level_normal",
   "jp": "点\n点\n点\n点\n点\n点\n点\n点\n点\n点",
-  "en": "",
+  "en": "pts\npts\npts\npts\npts\npts\npts\npts\npts\npts",
   "lines": [
    {
     "x": 7,
@@ -816,7 +816,7 @@
     "w": 2
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -825,7 +825,7 @@
   "src": "map:6D",
   "scene": "level_normal",
   "jp": "得　点\n点\n合　計\n点",
-  "en": "",
+  "en": "Score\npts\nTotal\npts",
   "lines": [
    {
     "x": 1,
@@ -856,7 +856,7 @@
     "w": 2
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -865,7 +865,7 @@
   "src": "map:6E",
   "scene": "level_normal",
   "jp": "得　点\n点\n合　計\n点",
-  "en": "",
+  "en": "Score\npts\nTotal\npts",
   "lines": [
    {
     "x": 1,
@@ -896,7 +896,7 @@
     "w": 2
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,7 +905,7 @@
   "src": "map:43",
   "scene": "level_normal",
   "jp": "どのレベル\nで 遊ぶ？",
-  "en": "",
+  "en": "Which level\nwill you play?",
   "lines": [
    {
     "x": 2,
@@ -922,7 +922,7 @@
     "w": 9
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,7 +931,7 @@
   "src": "map:45",
   "scene": "level_normal",
   "jp": "どのレベルで遊ぶ？\nな セい",
-  "en": "",
+  "en": "Which level will you play?\n",
   "lines": [
    {
     "x": 4,
@@ -948,7 +948,7 @@
     "w": 7
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "no caller found; the second line is unrelated glyphs"
  },
@@ -958,7 +958,7 @@
   "src": "map:B2",
   "scene": "level_save",
   "jp": "セーブ\nする\nしない",
-  "en": "",
+  "en": "Save?\nYes\nNo",
   "lines": [
    {
     "x": 3,
@@ -982,7 +982,7 @@
     "w": 6
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

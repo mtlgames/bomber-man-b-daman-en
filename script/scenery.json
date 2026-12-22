@@ -5,7 +5,7 @@
   "src": "set:13.0",
   "scene": "victory_2p",
   "jp": "がんばれ！",
-  "en": "",
+  "en": "GO! GO!",
   "lines": [
    {
     "x": 24,
@@ -15,7 +15,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "stadium banner"
  },
@@ -25,7 +25,7 @@
   "src": "spr:2F/08+100",
   "scene": "ending",
   "jp": "お",
-  "en": "",
+  "en": "E",
   "lines": [
    {
     "x": [
@@ -38,7 +38,7 @@
     "jp": "お"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "one letter on a bomb"
  },
@@ -48,7 +48,7 @@
   "src": "spr:2F/09+100",
   "scene": "ending",
   "jp": "し",
-  "en": "",
+  "en": "N",
   "lines": [
    {
     "x": [
@@ -61,7 +61,7 @@
     "jp": "し"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "one letter on a bomb"
  },
@@ -71,7 +71,7 @@
   "src": "spr:2F/0A+100",
   "scene": "ending",
   "jp": "ま",
-  "en": "",
+  "en": "D",
   "lines": [
    {
     "x": [
@@ -84,7 +84,7 @@
     "jp": "ま"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "one letter on a bomb"
  },
@@ -94,7 +94,7 @@
   "src": "spr:2F/0B+100",
   "scene": "ending",
   "jp": "い",
-  "en": "",
+  "en": "!",
   "lines": [
    {
     "x": [
@@ -107,7 +107,7 @@
     "jp": "い"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "one letter on a bomb"
  }

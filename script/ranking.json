@@ -5,7 +5,7 @@
   "src": "set:1D.0",
   "scene": "ranking",
   "jp": "ビーダー　トップ５！",
-  "en": "",
+  "en": "B-Der\nTop 5!",
   "lines": [
    {
     "x": 6,
@@ -22,7 +22,7 @@
     "w": 10
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31,7 +31,7 @@
   "src": "names:008845,5",
   "scene": "ranking",
   "jp": "しろボン\nくろボン\nJBA_\nハニー_\nコテツ_",
-  "en": "",
+  "en": "Shirobon\nKurobon\nJBA\nHoney\nKotetsu",
   "lines": [
    {
     "offset": "008845",
@@ -54,7 +54,7 @@
     "jp": "コテツ_"
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "default names of the ranking; the player's own are entered on screen 1A"
  },
@@ -64,7 +64,7 @@
   "src": "map:7D",
   "scene": "ranking_ladder",
   "jp": "ビーダー　ランキング！",
-  "en": "",
+  "en": "B-Der Ranks!",
   "lines": [
    {
     "x": 0,
@@ -74,7 +74,7 @@
     "w": 22
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,7 +83,7 @@
   "src": "set:23.0",
   "scene": "ranking_ladder",
   "jp": "マスター攻略王\nドクター多摩野\nグレートビーダー\nハイパービーダー\nスーパービーダー\nチャンピオンビーダー\nチャレンジャービーダー",
-  "en": "",
+  "en": "Strategy Master\nDr. Tamano\nGreat\nB-Der\nHyper\nB-Der\nSuper\nB-Der\nChampion\nB-Der\nChallenger\nB-Der",
   "lines": [
    {
     "x": 10,
@@ -173,7 +173,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,7 +182,7 @@
   "src": "set:23.1",
   "scene": "ranking_ladder",
   "jp": "ひとなみビーダー\nみならいビーダー\nひよっこビーダー",
-  "en": "",
+  "en": "Average\nB-Der\nApprentice\nB-Der\nRookie\nB-Der",
   "lines": [
    {
     "x": 10,
@@ -227,7 +227,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -10,11 +10,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PY = [sys.executable, "-X", "utf8"]
+# A slow file runs in parts: one for each -k expression, and one for every test that none of them names
+PARTS = {"test_english.py": ["marker or staff_lines", "share_a_map or too_wide"]}
 
 
 def steps():
     for path in sorted((ROOT / "tests").glob("test_*.py")):
-        yield PY + ["-m", "pytest", "-q", f"tests/{path.name}"]
+        named = PARTS.get(path.name, [])
+        for part in named + ["not (" + " or ".join(named) + ")"] if named else [""]:
+            yield PY + ["-m", "pytest", "-q", f"tests/{path.name}"] + (["-k", part] if part else [])
     if (ROOT / "tools" / "batches.py").is_file():
         yield PY + ["tools/batches.py", "lint"]
 

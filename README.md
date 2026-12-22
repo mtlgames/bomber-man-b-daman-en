@@ -13,10 +13,10 @@ helps most.
 
 | Part | Status |
 |---|---|
-| Dialogue and tutorials | Not started |
-| Menus and system messages | Not started |
-| Graphics with text | Not started |
-| Credits | Not started |
+| Dialogue and tutorials | Translated and reviewed; testing next |
+| Menus and system messages | Translated and reviewed; testing next |
+| Graphics with text | Translated and reviewed; testing next |
+| Credits | Translated and reviewed; testing next |
 
 In development: no release yet. Known issues: see [Issues](../../issues).
 

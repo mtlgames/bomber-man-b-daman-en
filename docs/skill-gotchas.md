@@ -48,3 +48,11 @@
 - SKILL.md ground rules: `python -` with an empty heredoc opens an interactive session and hangs the call.
 - pipeline.md §Extract: the coverage test for tile text is to decode the VRAM and OAM of every debug-tool scene with the same
   alphabet and demand that each piece found is a listed label at a place that label is drawn to.
+- translation.md §Batch design: `assets/batches.py` breaks on JSON whose `jp`/`en` hold real line breaks (a batch row becomes two TSV
+  lines). Turn them into `\n` in `docs()` and back in `write_doc()`.
+- translation.md §Batch design: `needs_english` takes full-width Latin ("２", "ＴＡＫＡＲＡ") for finished text; add ０-９Ａ-Ｚ when the
+  English is drawn in another font.
+- graphics.md §Edit and re-import: turning a letter's colours into paper leaves its soft edges as specks and eats art in the same
+  colours. Zoom to 4 or more on the first redraw of each style; at full size it looks clean.
+- translation.md §Review: `review_agent.py` with claude can't run `batches.py fit`, so reviewers guess widths. Measure each
+  suggestion before taking it.

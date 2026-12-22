@@ -5,7 +5,7 @@
   "src": "map:0C",
   "scene": "cert_0",
   "jp": "ひよっこビーダー",
-  "en": "",
+  "en": "Rookie\nB-Der",
   "lines": [
    {
     "x": 0,
@@ -22,7 +22,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there"
  },
@@ -32,7 +32,7 @@
   "src": "map:0D",
   "scene": "cert_1",
   "jp": "みならいビーダー",
-  "en": "",
+  "en": "Apprentice\nB-Der",
   "lines": [
    {
     "x": 0,
@@ -49,7 +49,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there"
  },
@@ -59,7 +59,7 @@
   "src": "map:0E",
   "scene": "cert_2",
   "jp": "ひとなみビーダー",
-  "en": "",
+  "en": "Average\nB-Der",
   "lines": [
    {
     "x": 0,
@@ -76,7 +76,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there"
  },
@@ -86,7 +86,7 @@
   "src": "map:0F",
   "scene": "cert_3",
   "jp": "チャレンジャービーダー",
-  "en": "",
+  "en": "Challenger\nB-Der",
   "lines": [
    {
     "x": 0,
@@ -103,7 +103,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there"
  },
@@ -113,7 +113,7 @@
   "src": "map:10",
   "scene": "cert_4",
   "jp": "チャンピオンビーダー",
-  "en": "",
+  "en": "Champion\nB-Der",
   "lines": [
    {
     "x": 0,
@@ -130,7 +130,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there"
  },
@@ -140,7 +140,7 @@
   "src": "map:11",
   "scene": "cert_5",
   "jp": "スーパービーダー",
-  "en": "",
+  "en": "Super\nB-Der",
   "lines": [
    {
     "x": 0,
@@ -157,7 +157,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there"
  },
@@ -167,7 +167,7 @@
   "src": "map:12",
   "scene": "cert_6",
   "jp": "ハイパービーダー",
-  "en": "",
+  "en": "Hyper\nB-Der",
   "lines": [
    {
     "x": 0,
@@ -184,7 +184,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there"
  },
@@ -194,7 +194,7 @@
   "src": "map:13",
   "scene": "cert_7",
   "jp": "グレートビーダー",
-  "en": "",
+  "en": "Great\nB-Der",
   "lines": [
    {
     "x": 0,
@@ -211,7 +211,7 @@
     "w": 8
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there"
  },
@@ -221,7 +221,7 @@
   "src": "map:14",
   "scene": "cert_8",
   "jp": "ドクター多摩野",
-  "en": "",
+  "en": "Dr. Tamano",
   "lines": [
    {
     "x": 0,
@@ -231,7 +231,7 @@
     "w": 14
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there"
  },
@@ -241,7 +241,7 @@
   "src": "map:15",
   "scene": "cert_9",
   "jp": "マスター攻略王",
-  "en": "",
+  "en": "Strategy Master",
   "lines": [
    {
     "x": 0,
@@ -251,7 +251,7 @@
     "w": 14
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there"
  },
@@ -261,7 +261,7 @@
   "src": "set:1C.0",
   "scene": "cert_0",
   "jp": "認　定　証\nなまえ\nランク\nとくてん　てん\nビーダーでんせつをつくるのはキミだ！\nマスター攻略王",
-  "en": "",
+  "en": "CERTIFICATE\nName\nRank\nScore\npoints\nYou'll be a B-Der legend!\nStrategy Master",
   "lines": [
    {
     "x": 12,
@@ -313,7 +313,7 @@
     "w": 14
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -322,7 +322,7 @@
   "src": "map:72",
   "scene": "cert_0",
   "jp": "ビーダーでんせつをつくるのはキミだ",
-  "en": "",
+  "en": "You'll be a B-Der legend!",
   "lines": [
    {
     "x": 0,
@@ -332,7 +332,7 @@
     "w": 17
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "a ! drawn by set_1C follows it"
  },
@@ -342,7 +342,7 @@
   "src": "map:73",
   "scene": "cert_1",
   "jp": "キミがめざすのは、こうりゃくおうだ",
-  "en": "",
+  "en": "Aim for Strategy Master!",
   "lines": [
    {
     "x": 0,
@@ -352,7 +352,7 @@
     "w": 17
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "a ! drawn by set_1C follows it"
  },
@@ -362,7 +362,7 @@
   "src": "map:74",
   "scene": "cert_2",
   "jp": "まだまだ！しゅぎょうはこれからだぞ",
-  "en": "",
+  "en": "Not yet! Keep training!",
   "lines": [
    {
     "x": 0,
@@ -372,7 +372,7 @@
     "w": 17
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "a ! drawn by set_1C follows it"
  },
@@ -382,7 +382,7 @@
   "src": "map:75",
   "scene": "cert_3",
   "jp": "ビーダーへのみちはとおくてきびしい",
-  "en": "",
+  "en": "It's a long, hard road!",
   "lines": [
    {
     "x": 0,
@@ -392,7 +392,7 @@
     "w": 17
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "a ! drawn by set_1C follows it"
  },
@@ -402,7 +402,7 @@
   "src": "map:76",
   "scene": "cert_4",
   "jp": "シメうちテクはしょうりへのちかみち",
-  "en": "",
+  "en": "Squeeze shots win faster!",
   "lines": [
    {
     "x": 0,
@@ -412,7 +412,7 @@
     "w": 17
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "a ! drawn by set_1C follows it"
  },
@@ -422,7 +422,7 @@
   "src": "map:77",
   "scene": "cert_5",
   "jp": "バトルモードだっておもしろいんだぞ",
-  "en": "",
+  "en": "Battle Mode is fun, too!",
   "lines": [
    {
     "x": 0,
@@ -432,7 +432,7 @@
     "w": 17
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "a ! drawn by set_1C follows it"
  },
@@ -442,7 +442,7 @@
   "src": "map:78",
   "scene": "cert_6",
   "jp": "クラスのともだちにじまんしちゃおう",
-  "en": "",
+  "en": "Brag to your classmates!",
   "lines": [
    {
     "x": 0,
@@ -452,7 +452,7 @@
     "w": 17
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "a ! drawn by set_1C follows it"
  },
@@ -462,7 +462,7 @@
   "src": "map:79",
   "scene": "cert_7",
   "jp": "バーストショットマガジンをかってね",
-  "en": "",
+  "en": "Buy Burst Shot Magazines!",
   "lines": [
    {
     "x": 0,
@@ -472,7 +472,7 @@
     "w": 17
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "a ! drawn by set_1C follows it"
  },
@@ -482,7 +482,7 @@
   "src": "map:7A",
   "scene": "cert_8",
   "jp": "ドクターたまのにもアツいおうえんを",
-  "en": "",
+  "en": "Cheer on Dr. Tamano, too!",
   "lines": [
    {
     "x": 0,
@@ -492,7 +492,7 @@
     "w": 17
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "a ! drawn by set_1C follows it"
  },
@@ -502,7 +502,7 @@
   "src": "map:7B",
   "scene": "cert_9",
   "jp": "キミは、せかいいちのビーダーである",
-  "en": "",
+  "en": "You're the world's No. 1!",
   "lines": [
    {
     "x": 0,
@@ -512,7 +512,7 @@
     "w": 17
    }
   ],
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "context": "a ! drawn by set_1C follows it"
  }
