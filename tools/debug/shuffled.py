@@ -21,8 +21,12 @@ DEBUG = ROOT / "tools" / "debug"
 QA = ROOT / "work" / "qa"
 
 
+ENGLISH = ("name_typed", "name_fixed", "name_done")  # scenes of the English build's name entry; both ROMs here are Japanese
+LIST = ROOT / "work" / "scenes_japanese.tsv"
+
+
 def scenes(rom, out):
-    return [*PY, str(Path(SKILL) / "scripts" / "scene_states.py"), "regen", str(DEBUG / "scenes.tsv"), "--rom", str(rom),
+    return [*PY, str(Path(SKILL) / "scripts" / "scene_states.py"), "regen", str(LIST), "--rom", str(rom),
             "--warp", str(DEBUG / "warp.lua"), "--out", str(out), "--jobs", "10"]
 
 
@@ -35,7 +39,9 @@ def main():
     base, moved, rom = QA / "original", QA / "shuffled", ROOT / "work" / "shuffled.sfc"
     if any(together([*PY, str(ROOT / "tools" / "image.py"), "shuffled", str(rom)])):
         sys.exit(1)
-    key = hashlib.sha1(b"".join((DEBUG / n).read_bytes() for n in ("scenes.tsv", "scenes.lua", "warp.lua"))).hexdigest()
+    rows = (DEBUG / "scenes.tsv").read_text(encoding="utf-8").splitlines()
+    LIST.write_text("\n".join(r for r in rows if r.split("\t")[0] not in ENGLISH) + "\n", encoding="utf-8")
+    key =hashlib.sha1(b"".join((DEBUG / n).read_bytes() for n in ("scenes.tsv", "scenes.lua", "warp.lua"))).hexdigest()
     stamp = base / "scenes.sha1"
     cmds = [scenes(rom, moved), [*PY, str(DEBUG / "viewer.py"), str(QA / "shuffled_viewer"), "--rom", str(rom)]]
     fresh = not stamp.is_file() or stamp.read_text(encoding="utf-8") != key

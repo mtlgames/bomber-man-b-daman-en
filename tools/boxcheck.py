@@ -5,11 +5,9 @@
     python -X utf8 tools/boxcheck.py --keep     # measure the shots that are there
 
 The marker ROM has each box filled up to its last tile. For every box this looks for exactly those letter pixels in the
-shots of the scenes that show the label. A group (tools/layout.py) counts as measured when at least one box of each of its
-widths was found whole. docs/boxes.tsv names the shot; the skill's boxes.py then checks the table against the script, and
-the build's own pixel check the English.
-
-Boxes that no scene shows whole are listed: other states of a menu, or text with a window or a sprite in front of it.
+shots of the scenes that show the label, or of the record viewer. Every box must be found whole; COVERED has the exceptions.
+docs/boxes.tsv names a shot for each group (tools/layout.py); the skill's boxes.py then checks the table against the script,
+and the build's own pixel check the English.
 """
 import argparse
 import subprocess
@@ -31,15 +29,23 @@ from skill import SKILL  # noqa: E402
 
 PY = [sys.executable, "-X", "utf8"]
 SHOTS, TABLE, TEXT = ROOT / "work" / "marker", ROOT / "docs" / "boxes.tsv", ROOT / "work" / "boxes" / "text.tsv"
+VIEWS = ROOT / "work" / "marker_viewer"
 NAMES = "player name"
+COVERED = {("set_1C", 5): "records 72-7B, one for each rank, are drawn over it",  # (label, line from 0)
+           ("set_0F", 4): "the rank's own record is drawn over it"}
 ENOUGH = 0.985  # share of a box's letter pixels that must be right
+
+
+def file_of(scene):
+    """A shot of the tour, or of the record viewer: <run>/view_<record>"""
+    return (VIEWS if "/" in scene else SHOTS) / f"{scene}.png"
 
 
 def shot(scene, cache={}):  # noqa: B006
     import numpy
     from PIL import Image
     if scene not in cache:
-        px = numpy.asarray(Image.open(SHOTS / f"{scene}.png").convert("RGB")).astype("int32")
+        px = numpy.asarray(Image.open(file_of(scene)).convert("RGB")).astype("int32")
         cache[scene] = px[:, :, 0] << 16 | px[:, :, 1] << 8 | px[:, :, 2]
     return cache[scene]
 
@@ -90,10 +96,11 @@ def scenes_of(ins, id_):
         return sorted(s for s in shots if s.startswith("staff_"))
     fam = [s for s in ins.families[id_] if s in shots]
     home = ins.elements[id_]["scene"]
-    extra = sorted(s for s in shots if s.startswith(f"view_{id_[4:]}_"))  # the record viewer
-    if id_ == "map_B0":
-        extra = ["edit_back"]
-    return extra + sorted(fam, key=lambda s: s != home)
+    # scenes without a dump of the original in tbl/vram.tsv
+    first = {"map_B0": ["edit_back"], "set_23_0": ["ranking_top"],
+             **{f"map_{0x21 + n:02X}": [f"level_{n}"] for n in range(2, 11, 2)}}.get(id_, [])
+    last = [p.relative_to(VIEWS).with_suffix("").as_posix() for p in sorted(VIEWS.glob(f"*/view_{id_[4:]}.png"))]
+    return [s for s in first if s in shots] + sorted(fam, key=lambda s: s != home) + (last if id_.startswith("map_") else [])
 
 
 def rows():
@@ -112,10 +119,11 @@ def rows():
 
 
 def tour():
-    """Start the tour of the marker ROM"""
-    rom = build.build(marker=True)
-    return subprocess.Popen([*PY, "tools/debug/regen.py", "--rom", str(rom), "--out", str(SHOTS)], cwd=ROOT,
-                            stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, encoding="utf-8")
+    """Start the tour of the marker ROM and the record viewer on it, side by side"""
+    rom = str(build.build(marker=True))
+    return [subprocess.Popen([*PY, *cmd, "--rom", rom], cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                             text=True, encoding="utf-8")
+            for cmd in (["tools/debug/regen.py", "--out", str(SHOTS)], ["tools/debug/viewer.py", str(VIEWS)])]
 
 
 def drawn(marked):
@@ -127,14 +135,18 @@ def main():
     ap.add_argument("--write", action="store_true")
     ap.add_argument("--keep", action="store_true")
     a = ap.parse_args()
-    run = None if a.keep else tour()
+    runs = [] if a.keep else tour()
     ins, real = drawn(True), drawn(False)
-    if run:
+    for run in runs:
         out, _ = run.communicate()
         print("\n".join(ln for ln in out.splitlines() if not ln.startswith("[")))
         if run.returncode:
             sys.exit("the tour of the marker build failed")
-    jobs = [((id_, n), pic, scenes_of(ins, id_)) for (id_, n), pic in ins.pictures.items() if pic]
+    drawn_last = {(id_, n) for id_, n, _ in ins.owners.values()}
+    lost = [k for k in ins.pictures if ins.elements[k[0]]["src"].startswith(("map:", "set:"))
+            and k[0] not in layout.SIZE and k not in drawn_last]
+    print(f"{len(lost)} boxes are the same map as another label's: " + ", ".join(sorted({k[0] for k in lost})))
+    jobs = [((id_, n), pic, scenes_of(ins, id_)) for (id_, n), pic in ins.pictures.items() if pic and (id_, n) not in lost]
     with Pool(8) as pool:
         found = dict(pool.imap_unordered(measure, jobs, chunksize=4))
     seen, hidden = defaultdict(list), defaultdict(list)
@@ -146,25 +158,28 @@ def main():
     unseen = [s for s in sizes if s not in seen]
     print(f"{sum(map(len, seen.values()))} of {len(jobs)} boxes seen whole; {len(sizes)} groups and widths, "
           f"{len(unseen)} of them never")
+    lacking = 0
     for s in sizes:
-        for id_, n, scene, x, y, share in sorted(hidden.get(s, ())):
-            print(f"  not whole: {id_}#{n + 1} ({s[0]}, {s[1]} px): {share:.0%} at best, {scene}")
+        for id_, n, scene, x, y, share in sorted(hidden.get(s, ()), key=lambda t: t[:2]):
+            why = COVERED.get((id_, n))
+            lacking += not why
+            print(f"  {'covered' if why else 'NOT SEEN'}: {id_}#{n + 1} ({s[0]}, {s[1]} px): {why or f'{share:.0%} at best, {scene}'}")
     table = ["# Text boxes (tools/layout.py), measured in the marker build by tools/boxcheck.py --write. The pixel check of",
              "# tools/english.py owns the widths; line_max is in pixels.", "# group\twrap\tline_max\tshot\tnote"]
     groups = defaultdict(list)
     for (group, room), hits in sorted(seen.items()):
-        groups[group].append((room, min(hits, key=lambda t: (-t[5], t[0], t[1]))))
+        groups[group].append((room, min(hits, key=lambda t: ("/" in t[2], -t[5], t[0], t[1]))))
     for group, spots in groups.items():
         room, (id_, n, scene, x, y, _) = min(spots)
         others = "".join(f"; {r} px: {h[0]}#{h[1] + 1} in {h[2]}" for r, h in sorted(spots)[1:])
-        table.append(f"{group}\tpx\t{room}\twork/marker/{scene}.png\t{id_}#{n + 1} at {x},{y}{others}")
+        table.append(f"{group}\tpx\t{room}\t{file_of(scene).relative_to(ROOT).as_posix()}\t{id_}#{n + 1} at {x},{y}{others}")
     table.append(f"{NAMES}\tnone\t{names.LENGTH}\twork/marker/name_typed.png\t8 letters of 8 px; ABCDEabc typed")
     text = "\n".join(table) + "\n"
     if a.write:
         TABLE.write_text(text, encoding="utf-8", newline="\n")
     TEXT.parent.mkdir(parents=True, exist_ok=True)
     TEXT.write_text("".join("\t".join(r) + "\n" for r in rows()), encoding="utf-8", newline="\n")
-    bad = bool(unseen)
+    bad = bool(unseen or lacking)
     if TABLE.read_text(encoding="utf-8") != text:
         print("docs/boxes.tsv is not what the marker build shows now: run with --write and look at the difference")
         bad = True

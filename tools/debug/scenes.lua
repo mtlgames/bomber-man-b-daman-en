@@ -37,6 +37,9 @@ end
 
 -- Level select and score tables
 S.level_normal = { id = 0x07, maps = { 0x43, 0x22 } }
+for n = 2, 10, 2 do  -- even levels are on the map's other half
+  S["level_" .. n] = { id = 0x07, keys = "300 -;" .. ("6 right;80 -;"):rep(n - 1), maps = { 0x21 + n } }
+end
 S.level_duel = { id = 0x05, maps = { 0x43, 0x22 } }
 S.level_result = { id = 0x06, maps = { 0x22, 0x6D } }
 S.level_score = { id = 0xA1, maps = { 0x22, 0x6D } }
@@ -63,6 +66,7 @@ end
 S.ranking = { id = 0x08 }
 S.ranking_check = { id = 0x03 }
 S.ranking_ladder = { id = 0x99, last = 0x7D }
+S.ranking_top = { id = 0x99, last = 0x7D, at = { { 0x82BD51, 0x7E0DB1, 9 } } }  -- ranks 1 to 5
 
 -- Options: the last of six rows is ALL CLEAR
 S.options = { id = 0x04 }

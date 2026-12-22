@@ -15,6 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.append(str(ROOT / "tools"))
+import names  # noqa: E402
 from skill import SKILL  # noqa: E402
 
 SAVES = ROOT / "work" / "saves"
@@ -33,7 +34,7 @@ FIELDS = {
 }
 for i in range(5):  # rankings, best first
     FIELDS[f"score{i}"] = (0x48 + 2 * i, 1, 2)
-    FIELDS[f"name{i}"] = (0x52 + 8 * i, 4, 2)
+    FIELDS[f"name{i}"] = (0x52 + 8 * i, 8, 1)
     FIELDS[f"rank{i}"] = (0x7A + i, 1, 1)
 for i in range(3):  # file slots
     FIELDS[f"used{i}"] = (0x98 + i, 1, 1)       # times played; 0 = empty
@@ -43,13 +44,10 @@ for i in range(3):  # file slots
     FIELDS[f"stages{i}"] = (0xBA + SLOT * i, 100, 1)  # 0-100 points
     FIELDS[f"slot_rank{i}"] = (0x348 + i, 1, 1)
 
-# Player names: page << 8 | row << 4 | column of the name-entry grid (docs/re/text.md)
-LATIN = ["ABCDE01234", "FGHIJ56789", "KLMNO", "PQRST", "UVWXY", "Z."]
-CODES = {c: 0x200 | r << 4 | i for r, row in enumerate(LATIN) for i, c in enumerate(row)} | {" ": 0x186}
-
 
 def name(text):
-    return [CODES[c] for c in text.ljust(4)]
+    """The English build's names: 8 letters, a byte each"""
+    return list(names.code(text))
 
 
 def put(sav, field, values):
@@ -91,7 +89,7 @@ def stress():
     full = bytearray(start)
     for i in range(3):
         fill_slot(full, i, [100] * 100, plays=255, level=9, rank=9)
-    for i, n in enumerate(("WWWW", "MMMM", "QQQQ", "OOOO", "GGGG")):
+    for i, n in enumerate(("WWWWWWWW", "MMMMMMMM", "wwwwwwww", "Shirobon", "QQQQQQQQ")):
         put(full, f"name{i}", name(n))
         put(full, f"score{i}", [10000])
         put(full, f"rank{i}", [9])
@@ -123,7 +121,7 @@ def main():
     elif a.cmd == "show":
         sav = Path(a.args[0]).read_bytes()
         for f in FIELDS:
-            print(f"{f:12}", " ".join(f"{v:04X}" if f.startswith("name") else str(v) for v in get(sav, f)))
+            print(f"{f:12}", " ".join(f"{v:02X}" if f.startswith("name") else str(v) for v in get(sav, f)))
     else:
         src, dst, *sets = a.args
         sav = bytearray(Path(src).read_bytes())

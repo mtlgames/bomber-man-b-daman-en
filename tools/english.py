@@ -303,6 +303,7 @@ class Insert:
         self.elements = {e["id"]: e for e in script.elements()}
         # for boxcheck.py: the pixels of the letters or their outline by (label, line), and the scenes that show a label
         self.pictures, self.families = {}, {}
+        self.owners = {}  # ROM offset of a map cell -> (label, line, pixels) drawn there last
 
     def problem(self, id_, text):
         self.problems.append(Problem(id_, text))
@@ -409,6 +410,8 @@ class Insert:
                 if was in lab.cells and was not in used and not box.over and not self.plain(lab, was):
                     self.problems.append(Problem(id_, f"box {n} ({box.group}) covers art at column {c[0]}, row {c[1]}"))
                 done[c] = (px, attr)
+                if src.startswith(("map:", "set:")) and id_ not in layout.SIZE:
+                    self.claim(lab.off + 2 * (c[1] * w + c[0]), id_, n, flat(px))
         stale = {(x + left, y) for x, y in used if x + left < w}  # Japanese outside the boxes
         for c in ((x, y) for y in range(h) for x in range(w)):
             if c not in done and (c in stale or c not in words):
@@ -425,6 +428,13 @@ class Insert:
                 self.tiles.take(fam, lab.plane, have[key], px)
             words[c] = have[key] | attr
         self.store(id_, lab, src, [words[x, y] for y in range(h) for x in range(w)], left, w, h)
+
+    def claim(self, off, id_, n, key):
+        """Some labels are one map in the ROM (records 6D and 6E): the last one is drawn, so all must say the same"""
+        other, _, was = self.owners.get(off, (id_, n, key))
+        if was != key and not self.marked and not any(p.id == id_ and other in p.text for p in self.problems):
+            self.problem(id_, f"is the same map as {other} in the ROM, so both need the same English")
+        self.owners[off] = (id_, n, key)
 
     @staticmethod
     def plain(lab, c):

@@ -18,3 +18,12 @@ skill's default.
 | D7 | 2026-12-22 | Existing saves, memory cards, savestates | the user's, none | None provided; build the debug tool as usual. |
 | D8 | 2026-12-22 | Review agent for independent reviews | claude, codex, opencode, antigravity | `antigravity:gemini-4-neon-high`, through the skill's `scripts/review_agent.py`. Set by the harness prompt, which wins over this file. |
 | D9 | 2026-12-22 | Git identity, publishing | - | Identity already set: don't change it. Commit and push to main; never run `gh release create` or change the repo's visibility. The run ends at a built and verified release zip. |
+
+D10 onwards: made by the agent under D6 (pre-approved); the owner can overrule them.
+
+| # | Date | Question | Options | Decision and reason |
+|---|---|---|---|---|
+| D10 | 2026-12-22 | Font | 8x8 fixed, 8x16 fixed, proportional pixel font drawn into tiles at build time | Jersey 10 (OFL), proportional, about 7 pixels a letter, drawn by the build. The game has no text engine, so proportional text costs no code, and full terms fit (D4). Seen in the game with a full draft. Micro 5 (OFL) only where a cell is 16 pixels wide. |
+| D11 | 2026-12-22 | Player names | keep 4 wide letters, 8 half-width letters | 8 letters in the same 8 bytes, so "Shirobon" is not cut (D4). Price: ranking names in saves of the Japanese game show wrong; the README must say so. |
+| D12 | 2026-12-22 | Name-entry grid | three pages as in the original, one page | One page with capitals, small letters, digits and signs. English needs no more, and the kana tiles make room for the letters. |
+| D13 | 2026-12-22 | Staff roll | reuse the kana sheet scheme, own script and sheets | Own script: each line is a picture, up to 160 pixels for a name, at the original's timing. |

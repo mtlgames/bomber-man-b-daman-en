@@ -10,7 +10,7 @@ certificate field	px	48	work/marker/cert_0.png	set_1C#2 at 88,98
 certificate points	px	48	work/marker/cert_0.png	set_1C#5 at 184,146
 certificate signature	px	112	work/marker/cert_0.png	set_1C#7 at 80,186
 certificate title	px	112	work/marker/cert_0.png	set_1C#1 at 80,66
-clear answer	px	48	work/marker/options_clear.png	map_A0#2 at 48,114
+clear answer	px	48	work/marker/options_clear.png	map_A3#1 at 72,138
 clear question	px	160	work/marker/options_clear.png	map_A0#1 at 48,114
 duel comment	px	112	work/marker/duel_draw.png	map_42#1 at 112,186
 duel draw	px	128	work/marker/duel_draw.png	map_41#1 at 80,169

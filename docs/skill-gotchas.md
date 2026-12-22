@@ -34,5 +34,17 @@
   found over ten errors in the survey.
 - pipeline.md §Extract: one frame or record can be drawn in two contexts with other tiles (PERFECT! / パーツルーレット). List shared
   sources before redrawing.
+- pipeline.md §Marker: for text that is drawn at build time, fill each box to its last pixel and search the shots for exactly
+  those pixels. That measures every box without anyone reading sheets (`tools/boxcheck.py`: 458 boxes in 20 s). For outlined
+  letters match the outline: the fill can have the background's colour.
+- pipeline.md §Marker: marker text hides layout faults (leftover halves, wiped art, text under a seal). Also build a full draft
+  with plausible English and look at every screen: it showed eight faults that the marker build had not.
+- pipeline.md §Marker: list labels that point at the same data in the ROM, and fail the build when their English differs. The
+  last one written wins without a word.
+- pipeline.md §Width gate: a label that grows needs its "erase" record to grow too, and the caller may pass the address itself.
+  Tour the way back out of each menu, not only the way in.
+- platform-snes.md §Engine patching: tiles sent through a queue that is emptied at vertical blank need one buffer per tile drawn
+  in the same frame. Reusing a buffer gives letters that are right alone and wrong in a row.
+- SKILL.md ground rules: `python -` with an empty heredoc opens an interactive session and hangs the call.
 - pipeline.md §Extract: the coverage test for tile text is to decode the VRAM and OAM of every debug-tool scene with the same
   alphabet and demand that each piece found is a listed label at a place that label is drawn to.

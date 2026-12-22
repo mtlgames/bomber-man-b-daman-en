@@ -4,10 +4,11 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 
 ## Commands (run from repo root)
 - Setup:    `git config core.hooksPath tools/hooks` (once per clone; the pre-commit hook runs the check). Emulator and tools: `python -X utf8 "$(python tools/skill.py)/scripts/fetch_emu.py" mesen --version qa-3` (also `asar --version v1.91`, `flips --version v198`), then copy `tools/emu-config/mesen-settings.json` to `tools/mesen/settings.json`
-- Build:    `python -X utf8 build.py`        -> build/bdaman_en.sfc (checks the dump against `rom.sha1` first)
+- Build:    `python -X utf8 build.py`        -> build/bdaman_en.sfc (checks the dump against `rom.sha1` first); `--marker` -> build/bdaman_marker.sfc, every box filled to its width with its label's id
+- Boxes:    `python -X utf8 tools/boxcheck.py [--write|--keep]` (width gate: tours the marker build, finds every box in the shots, checks `docs/boxes.tsv` and the English; ~90 s). Box places, widths, styles: `tools/layout.py`; drawing: `tools/english.py`, `names.py`, `staff.py`, `asm/main.asm`; how it works: `docs/re/english.md`
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/bdaman_en.sfc --out work/qa/smoke --route tools/routes/boot.txt --smoke`
-- Scenes:   `python -X utf8 tools/debug/regen.py [--only PREFIX]` (every scene of `tools/debug/scenes.tsv` from a cold boot, stress saves, record viewer; ~70 s). One scene: `emu.py ... --script tools/debug/warp.lua --var "SCENE='options'"`. Any label record: `tools/debug/viewer.py OUT 52`. Edited saves: `tools/debug/save.py`. Never ask the user to play to a scene: add it to `scenes.lua` + `scenes.tsv`
+- Scenes:   `python -X utf8 tools/debug/regen.py [--only PREFIX]` (every scene of `tools/debug/scenes.tsv` from a cold boot, stress saves, record viewer; ~70 s, longer when other emulators share the machine; `--rom ROM --out DIR` tours another build). One scene: `emu.py ... --script tools/debug/warp.lua --var "SCENE='options'"`. Any label record: `tools/debug/viewer.py OUT 52`. Edited saves: `tools/debug/save.py`. Never ask the user to play to a scene: add it to `scenes.lua` + `scenes.tsv`
 - Script:   `python -X utf8 tools/script.py dump|check|show ID|render OUT.png ID` (`dump` never touches an existing entry). Japanese on screen but not in the script: `tools/debug/vram.py` (dumps, ~60 s), then `tools/debug/onscreen.py`
 - Moved parts: `python -X utf8 tools/debug/shuffled.py` (~90 s; after any change to `tools/image.py`, the module that takes the ROM apart, moves parts and rewrites pointers)
 - Doctor:   `python -X utf8 tools/doctor_check.py` (phase-0 check: repo wiring, guard, build + smoke)

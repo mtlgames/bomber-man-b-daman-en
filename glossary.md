@@ -16,6 +16,11 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Characters
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| しろボン | Shirobon | 8 | default ranking name; the build has these five in `tools/names.py` | White Bomber |
+| くろボン | Kurobon | 8 | default ranking name | Black Bomber |
+| JBA | JBA | 8 | All Japan B-Daman Association, on its logo in English | |
+| ハニー | Honey | 8 | default ranking name | |
+| コテツ | Kotetsu | 8 | default ranking name | |
 
 ## Places
 | JP | EN | max | notes | Avoid |

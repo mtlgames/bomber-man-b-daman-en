@@ -37,7 +37,7 @@ sprite per letter. Phase 1 missed them because a frame's tile numbers are relati
 | type 0E, 06 | five letters and "!", probably STOP! (**guess**) | |
 | type 0D | nP WIN! | |
 | type 1B, 04-05 | ステレオ, モノラル | +0x40 |
-| type 2F, 08-0B | お し ま い on the ending's bombs | +0x100 |
+| type 2F, 08-0B | お し ま い on the ending's bombs; 04-07 and 0C-0F are the same letters in two other sizes | +0x100 |
 
 - Changing a word's length means editing its frame, which `image.py` can grow and move. No code patch is needed.
 - **Trap:** stage screens draw PERFECT! with frame 0E/05, the one that is パーツルーレット in battle. A new letter layout for one
@@ -52,7 +52,7 @@ Script at `82:C66D`, 4-byte records, read by the type `32` spawner around `82:C5
 
 | First byte | Record |
 |---|---|
-| line id | show frame `id` of type 32; delay; x; y |
+| line id | show frame `id` of type 32; delay; tile offset (08 = +0x100); 00 (object field `$46`) |
 | `FD` | wait `delay` |
 | `FE` | load glyph sheet n (last byte, 1-based) from the pointer list at `82:C826`; delay |
 | `FF` | end |

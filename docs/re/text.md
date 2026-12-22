@@ -22,7 +22,7 @@ screens traced back to a tilemap record, a background set or sprites. Two real s
 | 8 | (5 tab cells) ん | (5 tab cells) ン | |
 
 Default ranking names: 5 x 8 bytes at ROM `008845` (しろボン, くろボン, JBA, ハニー, コテツ), copied to SRAM `0052`.
-Four letters fit "JBA" and "Kuro", not "Shirobon": longer names need engine work (phase 5).
+The English build has 8 half-width letters in the same bytes: `english.md`.
 
 ## Debug strings (verified, developer-only)
 
