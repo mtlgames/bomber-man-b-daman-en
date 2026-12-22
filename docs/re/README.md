@@ -20,4 +20,5 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | `graphics-format.md` | packed tiles, which table loads how many blocks, raw fonts | verified; `tests/test_identity.py` |
 | `sprites.md` | object types, frames, battle labels, staff roll | verified |
 | `english.md` | what the English build changes: lettering, tiles, names, sprites, staff roll | verified; `tools/boxcheck.py` |
+| `tools/writes.py` (docstring), `tbl/writes.tsv` | where the English build may write, and the code its hooks skip | verified; `tests/test_writes.py` |
 | `tools/script.py` (docstring) | the script format: labels as text, their sources, the alphabet `tbl/jp.tsv` | verified; `tests/test_script.py` |

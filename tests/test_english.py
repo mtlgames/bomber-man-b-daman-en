@@ -63,6 +63,15 @@ def test_marker_line_in_every_box(marked):
         assert 0 < wide <= room, (id_, n, group)
 
 
+def test_every_label_is_in_english_and_drawn(rom):
+    job = english.insert(image.unpack(rom))
+    labels = {x["id"] for es in script.files().values() for x in es}
+    without = {i for i in labels if not job.texts.get(i)}
+    # STAFF and THANK YOU FOR PLAYING are English in the original
+    assert without == set(layout.EMPTY) | set(layout.UNSEEN) | {f"staff_{staff.HEADING:02X}"} & labels
+    assert not job.problems and labels - without - {"names"} <= {i for i, _ in job.widths}
+
+
 def test_a_line_that_is_too_wide_is_reported(rom):
     job = english.insert(image.unpack(rom), False, {"map_B8": WIDE})
     assert [p.id for p in job.problems] == ["map_B8"]

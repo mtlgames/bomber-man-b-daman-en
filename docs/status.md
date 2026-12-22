@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check (not started; 6 passed 2026-12-22). `build/bdaman_en.sfc` has every label in English.
+- **Phase:** 8. QA in the emulator (not started; 7 passed 2026-12-22). `build/bdaman_en.sfc` has every label in English.
 - **Done:**
   - Phase 0, setup (2026-12-22): repo wired, MesenCE qa-3, asar 1.91 and Flips 198 in `tools/`, guard and input proven.
   - Phase 1, recon (2026-12-22): notes in `docs/re/` (index: `docs/re/README.md`), checked by `tests/test_recon.py`.
@@ -27,11 +27,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
       `tools/debug/beside.py` finds such places; its sheets show no other on the backgrounds. Sprites are not covered by it.
     - The host's ribbon and the stadium banner lost the specks the old letters left; the art around them stays whole (`front` and
       `soft` in `tools/layout.py`).
-- **Next:** phase 7. The text is in the build already. Missing: `romdiff.py` from the skill with the allowed ranges (nothing written
-  outside the parts `tools/image.py` moves, blank ROM and the pokes of `asm/main.asm`), as a step of `tools/check.py`; then set
-  the phase's `check` to `python -X utf8 tools/check.py`.
-  - Then phase 8: the visual-QA verdicts on contact sheets of the English tour. Seen so far by the translating agent only, at
-    full size: most scenes of each kind, all tutorial bubbles, all certificates, the staff roll. No independent visual QA yet.
+  - Phase 7, insert and check (2026-12-22): `tools/check.py` passes, now with `tools/writes.py`: the build writes only where a
+    label is, and what every pointer leads to is otherwise the same as in the original. It found nothing to fix, so the ROM is
+    the one of phase 6. Not covered: whether `tbl/free.tsv` is right (it comes from dumps of the toured scenes), the maps of
+    records that became wider, and how anything looks. New places the build pokes go into `tbl/writes.tsv`.
+- **Next:** phase 8: the visual-QA verdicts on contact sheets of the English tour. Seen so far by the translating agent only, at
+  full size: most scenes of each kind, all tutorial bubbles, all certificates, the staff roll. No independent visual QA yet.
   - Shots of the original to compare with: `python -X utf8 tools/debug/regen.py --rom "rom/Bomber Man B-Daman (Japan).sfc" --out
     work/jp_shots`. The label record 0A looks garbled in the viewer scene `view_0A_19` ("Way to gohg!"): the viewer draws it over a
     longer line, and the game never calls it.

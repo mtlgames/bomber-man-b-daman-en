@@ -1,0 +1,9 @@
+# Places outside packed art, maps and frames that the English build may write (tools/writes.py). Add a row only after
+# looking at what the original has there.
+# first byte	last byte (ROM offsets, hex)	what the build writes there
+008845	00886C	the five default names of the ranking (tools/names.py)
+01B2AB	01B2B2	four tile words: the word between the scores of a duel (english.after_place)
+01C68C	01C68D	level select font: LDX #size (english.after_place)
+01C691	01C692	level select font: LDX #address
+01C696	01C696	level select font: LDA #bank
+0D0018	0D001A	directory: pointer to the table of background sheets, which has moved (Tiles.sheets)

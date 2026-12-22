@@ -56,6 +56,11 @@
   colours. Zoom to 4 or more on the first redraw of each style; at full size it looks clean.
 - graphics.md §Survey: a drawing laid over the end of a line holds a piece of the last letter in its own tiles (the 王 under the
   JBA stamp). No list of labels shows it: look at every unchanged tile next to a changed one, original beside English, zoomed.
+- pipeline.md §Checks: when packed parts grow and move, a byte range check allows nearly everything (15 % of this ROM changed).
+  Also follow every original pointer in both ROMs and compare what it leads to, tile by tile, with the list of label tiles
+  (`tools/writes.py`).
+- pipeline.md §Checks: the branch-into-a-hook scan must cover the code the hook skips, not only the bytes it overwrites. On the
+  65816 a scan of every byte finds operands too (7 here): keep them in a list with the instruction each belongs to.
 - emulator-qa.md §Debug tool: a scene added for the English build only can break the tools that read dumps of the original ROM.
   Re-run them after adding scenes.
 - translation.md §Review: `review_agent.py` with claude can't run `batches.py fit`, so reviewers guess widths. Measure each
