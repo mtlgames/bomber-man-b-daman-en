@@ -19,5 +19,11 @@
 - emulator-qa.md §Debug tool: `scene_states.py --sav-flag` runs the warp script with no SCENE, so its SCENE_OK check must
   not require that a warp happened (the template sets `warped` for this; a rewritten script can lose it).
 - emulator-qa.md §State library: `scene_states.py` starts scenes in file order; list the longest runs first.
+- pipeline.md §Identity: a byte-identical rebuild doesn't prove the pointer list is complete (a missed pointer still
+  points at the right place). Build a second ROM with every movable part somewhere else, play all scenes, and compare
+  shots **and** the loaded addresses with the original: shots alone missed a load that ran over a part boundary.
+- pipeline.md §Identity: RLE packers can have a window quirk (here a run is seen only if its first 3 bytes fit in the
+  63-byte literal). Diff the op lists of the few blocks that don't match before settling for decompress-equal.
+- `dis65816.py`: the default map is LoROM. A HiROM game needs `--map hirom`, or it prints plausible garbage.
 - SKILL.md ground rules: context-mode also trims Bash output above ~4 KB, not only whole-file Reads. Write to a file and
   Read parts of it.

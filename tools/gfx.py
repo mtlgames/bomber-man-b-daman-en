@@ -64,23 +64,20 @@ def unpack(rom, off, planes=4):
 
 
 def pack_plane(p):
-    """As the original packer does: runs of 3 or more are coded (a run past 63 goes on in the next op), the rest is
-    literal."""
-    out, lit, i = bytearray(), bytearray(), 0
+    """Byte for byte what the original packer gives: runs of 3 or more are coded (a run past 63 goes on in the next op),
+    the rest is literal. A literal ends at a run only when the run's first 3 bytes lie inside the literal's 63-byte
+    window, so a run that starts at its 62nd or 63rd byte loses its head to the literal."""
+    out, i = bytearray(), 0
 
-    def flush():
-        while lit:
-            part = lit[:63]
-            out.append(len(part))
-            out.extend(part)
-            del lit[:63]
+    def run(at):
+        n = 1
+        while at + n < len(p) and p[at + n] == p[at]:
+            n += 1
+        return n
 
     while i < len(p):
-        n = 1
-        while i + n < len(p) and p[i + n] == p[i]:
-            n += 1
+        n = run(i)
         if n >= 3:
-            flush()
             while n:
                 k = min(n, 63)
                 if p[i] == 0:
@@ -92,9 +89,13 @@ def pack_plane(p):
                 i += k
                 n -= k
         else:
-            lit += p[i:i + n]
-            i += n
-    flush()
+            stop = min(i + 63, len(p))
+            j = i + 1
+            while j < stop and not (j + 2 < stop and p[j] == p[j + 1] == p[j + 2]):
+                j += 1
+            out.append(j - i)
+            out += p[i:j]
+            i = j
     out.append(0)
     return bytes(out)
 

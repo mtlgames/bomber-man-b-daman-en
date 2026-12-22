@@ -17,5 +17,5 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | `memory.md` | ROM layout, free space, text ranges, save RAM | verified; edited stages not mapped |
 | `screens.md` | screen ids, debug tool, what picks each variant, headers, background sets | verified |
 | `tilemaps.md` | the 218 label and window records | verified |
-| `graphics-format.md` | packed tiles, raw fonts | verified |
+| `graphics-format.md` | packed tiles, which table loads how many blocks, raw fonts | verified; `tests/test_identity.py` |
 | `sprites.md` | object types, frames, staff roll | verified; battle label placement not traced |
