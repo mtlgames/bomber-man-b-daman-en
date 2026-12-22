@@ -8,6 +8,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/bdaman_en.sfc --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Scenes:   `python -X utf8 tools/debug/regen.py [--only PREFIX]` (every scene of `tools/debug/scenes.tsv` from a cold boot, stress saves, record viewer; ~70 s). One scene: `emu.py ... --script tools/debug/warp.lua --var "SCENE='options'"`. Any label record: `tools/debug/viewer.py OUT 52`. Edited saves: `tools/debug/save.py`. Never ask the user to play to a scene: add it to `scenes.lua` + `scenes.tsv`
+- Script:   `python -X utf8 tools/script.py dump|check|show ID|render OUT.png ID` (`dump` never touches an existing entry). Japanese on screen but not in the script: `tools/debug/vram.py` (dumps, ~60 s), then `tools/debug/onscreen.py`
 - Moved parts: `python -X utf8 tools/debug/shuffled.py` (~90 s; after any change to `tools/image.py`, the module that takes the ROM apart, moves parts and rewrites pointers)
 - Doctor:   `python -X utf8 tools/doctor_check.py` (phase-0 check: repo wiring, guard, build + smoke)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (added in phase 9: patch + verify; never publish without the user)
@@ -16,7 +17,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 ## Paths
 - Original ROM: `rom/Bomber Man B-Daman (Japan).sfc` (HiROM + FastROM, 1 MiB, battery SRAM, no copier header; gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`).
 - Emulator: this repo's own copy in `tools/mesen/` (MesenCE QA fork, release `qa-3`, https://github.com/mtlgames/MesenCE/releases/download/qa-3/Mesen_qa-3_Windows.zip; gitignored; settings in `tools/emu-config/`). GUI keys: arrows, D = Start, E = Select, A = B, S = A. Also `tools/asar/`, `tools/flips/`; versions in each `SOURCE.txt`. Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
-- Text: `script/` (format set in phase 4). Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
+- Text: `script/*.json` (224 labels: `jp`, empty `en`, tile positions; format in the `tools/script.py` docstring). Tables: `tbl/elements.tsv` (label list), `tbl/jp.tsv` (alphabet by ROM tile), `tbl/vram.tsv` (tiles each scene loads). Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.

@@ -24,8 +24,8 @@ object type / frame (`sprites.md`), `tiles` = first packed blocks holding the gl
 | 6 | 1B, 01 | はい / いいえ | map 08; tiles 0860DB |
 | 7 | 01 18 (duel, battle) | まだ続けるの？ | map 0B; tiles 0864AA |
 | 8 | 02 09 90 certificate, rank line | ひよっこビーダー, みならいビーダー, ひとなみビーダー, チャレンジャービーダー, チャンピオンビーダー, スーパービーダー, ハイパービーダー, グレートビーダー, ドクター多摩野, マスター攻略王 | map 0C-15; tiles 0695E1 |
-| 9 | 02 09 90 certificate, fixed text | 認定証; なまえ; ランク; とくてん; てん; マスター攻略王 (signature); placeholder name しろボン and comment | set 1C; tiles 0684D6 |
-| 10 | certificate comment by rank | ビーダーでんせつをつくるのはキミだ！ | map 72; tiles 0684D6 |
+| 9 | 02 09 90 certificate, fixed text | 認定証; なまえ; ランク; とくてん; てん; マスター攻略王 (signature); the comment of row 10. The name, rank and score are drawn at run time | set 1C; tiles 0684D6 |
+| 10 | certificate comment by rank (17 letters; the ！ after them is part of row 9's background) | ビーダーでんせつをつくるのはキミだ！ | map 72; tiles 0684D6 |
 | 11 | " | キミがめざすのは、こうりゃくおうだ！ | map 73 |
 | 12 | " | まだまだ！しゅぎょうはこれからだぞ！ | map 74 |
 | 13 | " | ビーダーへのみちはとおくてきびしい！ | map 75 |
@@ -50,52 +50,52 @@ object type / frame (`sprites.md`), `tiles` = first packed blocks holding the gl
 | 32 | 9F encouragement | がんばれっ！/ボクもおうえん/しているぞ！; banner | set 27 |
 | 33 | A2 score message | 今回の君のスコアは、/点だ！; banner | set 28 |
 | 34 | 92-98 tutorial demo, bubbles | JBA研究所の所長/ドクター多摩野だ | map 52; tiles 07BA4B |
-| 35 | " | 1個のビー玉で/全ての爆弾をこわせ！ | map 53 |
-| 36 | " | 十字キーでビーダマンを/左右に動かし | map 54 |
-| 37 | " | ボタンを押して/ビー玉を発射するのだ | map 55 |
-| 38 | " | A,B,X,Yどのボタンを/おしてもOKだ | map 56 |
+| 35 | " | １個のビー玉で全て/の爆弾をこわせ！ | map 53 |
+| 36 | " | 十字キーでビーダマ/ンを左右に動かし | map 54 |
+| 37 | " | ボタンを押してビー/玉を発射するのだ | map 55 |
+| 38 | " | Ａ、Ｂ、Ｘ、Ｙどのボタン/を押してもＯＫだ | map 56 |
 | 39 | " | LやRボタンを使い/しめ打ちができる | map 57 |
 | 40 | " | LとRを一緒に/押し続けながら | map 58 |
 | 41 | " | ボタンを押すと/スピードアップだ | map 59 |
 | 42 | " | Lだけを押し続けて/ボタンを押すと | map 5A |
-| 43 | " | ビー玉は左に/カーブしていくんだ | map 5B |
+| 43 | " | ビー玉は左にカーブ/していくんだ | map 5B |
 | 44 | " | Rだけを押し続けて/ボタンを押すと | map 5C |
-| 45 | " | ビー玉は右に/カーブしていくんだ | map 5D |
+| 45 | " | ビー玉は右にカーブ/していくんだ | map 5D |
 | 46 | " | LとRを押し続けて/いる時間により | map 5E |
 | 47 | " | カーブやスピードの/調整ができるんだ | map 5F |
 | 48 | " | 爆弾が爆発する時の/爆風を利用して | map 60 |
-| 49 | " | 他の爆弾を/誘爆させるんだ！ | map 61 |
-| 50 | " | ビー玉1発で/全てこわせるかな？ | map 62 |
+| 49 | " | 他の爆弾を誘爆/させるんだ！ | map 61 |
+| 50 | " | ビー玉１発で全て/こわせるかな？ | map 62 |
 | 51 | 03 08 ranking | ビーダー　トップ5！; default names しろボン, くろボン, JBA, ハニー, コテツ | set 1D; names: `text.md` |
 | 52 | 99 B-Der ranking, title | ビーダー ランキング！ | map 7D; font C2:107D |
 | 53 | 99, ladder | 1 マスター攻略王, 2 ドクター多摩野, 3-10 the eight ビーダー ranks | set 23 |
 | 54 | 04 options | プレビュー, トライ, サウンド | set 1F; tiles 074456 |
-| 55 | 04 option values | ステレオ, モノラル | spr 1B; tiles 09B5BE |
+| 55 | 04 option values | ステレオ, モノラル | spr 1B/04-05, tile offset +0x40; tiles 09B5BE |
 | 56 | 04 ALL CLEAR confirm | 消していいですか？/はい いいえ, with its cursor states | map A0-A3; font C1:538E |
 | 57 | 0B edit menu, help | さゆうキーで/ステージせんたく; L・R・セレクトで/ボタンせんたく | set 05; tiles 0D425C |
 | 58 | 0B, left help redrawn alone | さゆうキーで/ステージせんたく | map B0 |
 | 59 | 0B speed setting | おそい, ふつう, はやい (one map per state, with OK!) | map 82, 89-8D, 91-99; tiles 0D47A9 |
 | 60 | 0B save question | セーブする, セーブしない (one map per state) | map 83, 8E-90; tiles 0D47A9 |
 | 61 | 20-83 pause | つづける / リトライ (two layouts, two cursor states) | map AB-AE; font C2:107D |
-| 62 | 05 07 A3 save question | セーブ/する しない | map B2; font C1:538E |
+| 62 | 05 07 A3 save question | セーブ/する/しない | map B2; font C1:538E |
 | 63 | 20-83 stage start in endless mode | 最高記録 | map B8; font C2:107D |
-| 64 | 20-83 stage score, under STAGE nn, PERFECT! and MISS! | (n)てん | code-built BG3 words (`81:B60E`, てん from `81:B688`); font C2:107D |
+| 64 | 20-83 stage score, under STAGE nn, PERFECT! and MISS! | (n)てん | code-built BG3 words (`81:B60E`; てん = 4x2 words at `01B688`); font C2:107D |
 | 65 | 12 file select, bubble | どの/ファイルに/するの？ | set 08, map BA; tiles 0D8F95 |
 | 66 | 12 DATA CLEAR chosen | どの/ファイルを/消すの？ | map BB; tiles 0D8F95 |
 | 67 | 12 empty slot | DATAなし | map BE; tiles 0D88A3 |
-| 68 | 12 used slot | (n)てん | spr 06 family (guess: type 24), seen on screen; tiles 0D88A3 on |
+| 68 | 12 used slot | (n)てん | 4x2 words at `01CD6D` (BG1); tiles 0D88A3 on |
 | 69 | 12 new game on a used slot | 最初からプレイしますか？/はい いいえ, with its cursor states | map BF-C2; font 83:A99B |
-| 70 | 12 clear a slot | 消していいですか？/はい いいえ, with its cursor states | map C3-C6; font 83:A99B |
+| 70 | 12 clear a slot | 消していいですか？/はい いいえ, with its cursor states (C4-C6 redraw only はい and the cursors) | map C3-C6; font 83:A99B |
 | 71 | 14 rules, bubble and rows | ルールを/きめてね; カスタムパーツ; (skull)ルーレット | set 0A; tiles 0D94A1, 074456 |
 | 72 | 15 players, bubble | なんにんで/あそぶの？ | set 0B; tiles 0D9758 |
 | 73 | 0F COM level, bubble | COMの/つよさは？ | set 1B; tiles 0D9E88 |
 | 74 | 1A name entry | キミの名前は？; hiragana and katakana grids; tabs あ ア A; 終 | set 10; tiles 082EC6, 065537 |
 | 75 | 1F custom parts, title | どんなパーツをつけるの？ | set 1A; tiles 08EE43 |
-| 76 | 1F part names | ノーマルヘッド, スコープヘッド, ノーマルボディ, パワーウイング, バーストショットマガジン, ノーマルフット, ビーダーブレード, ノーマルビー玉, ジャイアントボム | spr 18/08-10; tiles 099B53 |
-| 77 | 13 17 88 battle labels | パーツルーレット; そこまで(！); ひきわけ | one sprite per letter, placed by code; tiles 094C29-096716 |
+| 76 | 1F part names | ノーマルヘッド, スコープヘッド, ノーマルボディ, パワーウィング, バーストショットマガジン, ノーマルフット, ビーダーブレード, ノーマルビー玉, ジャイアントボム | spr 18/08-10; tiles 099B53 |
+| 77 | 13 17 88 battle labels | そこまで！; ひきわけー; パーツルーレット | spr 0E/03-05, tile offset +0x80; tiles 094C29-096716 |
 | 78 | 0A 0D 0E 1C victory | がんばれ！ (stadium banner, right side) | set 13 |
-| 79 | 9A playable ending | お し ま い, one letter on each bomb | sprites; tiles 0C7A55, 0C7B5D |
-| 80 | 9B staff roll | the credits below | spr 32; `sprites.md` |
+| 79 | 9A playable ending | お し ま い, one letter on each bomb | spr 2F/08-0B, tile offset +0x100; tiles 0C7A55, 0C7B5D |
+| 80 | 9B staff roll | the credits below | spr 32, one frame a line; `sprites.md` |
 
 ## Staff roll
 
@@ -134,4 +134,19 @@ Background sets: set 01-03, 06, 07, 09, 0C, 0E, 11, 12, 16, 17, 19, 1E, 21, 22, 
 Sprites already in English: BATTLE, START!, HURRY UP!, STAGE nn, GO!, PERFECT!, MISS, WIN, ON/OFF/MAN/COM, STAFF, THANK
 YOU FOR PLAYING.
 
-Not player-visible: the debug menu's strings (`text.md`).
+Not player-visible: the debug menu's strings (`text.md`), and spare lettering no record uses: つづける, リトライ and PAUSE in the
+options font (`01598E`), PREVIEW and digits in the pause font (`02107D`).
+
+## How complete it is (phase 4)
+
+`tbl/elements.tsv` lists the 224 labels behind these rows and `tools/script.py` decodes them; `tests/test_script.py` compares
+the text with this table. Three more checks, **verified** 2026-12-22:
+
+- `tools/debug/onscreen.py`: all 681 pieces of Japanese in the 123 dumped scenes (backgrounds and sprites) are in the list. It
+  only knows drawings in `tbl/jp.tsv`, and one scene (battle, mode 4) is checked for sprites only.
+- `tools/script.py render --rest`: what the decoder leaves of each label was looked at, and holds no Japanese.
+- The tiles no label uses in the packed blocks and fonts that hold letters were looked at: digits, Latin letters, art and the
+  spare lettering above. Map 4B-4E stay unknown.
+
+Some records are drawn at a second place: 0C-13 also in the ranking (screens 03, 08) at column 16, where 16 tiles reach the
+screen edge; BE once for each empty slot.

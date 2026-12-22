@@ -1,0 +1,225 @@
+# id	file in script/	survey row	source	scene whose tiles it uses	note or -
+map_00	select	1	map:00	char_battle	-
+map_01	select	2	map:01	my_body	-
+map_02	select	3	map:02	my_limbs	-
+map_03	select	4	map:03	my_face	-
+map_04	select	5	map:04	my_sure	-
+map_08	select	6	map:08	char_again	-
+map_0B	select	7	map:0B	char_again	-
+map_0C	certificate	8	map:0C	cert_0	the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there
+map_0D	certificate	8	map:0D	cert_1	the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there
+map_0E	certificate	8	map:0E	cert_2	the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there
+map_0F	certificate	8	map:0F	cert_3	the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there
+map_10	certificate	8	map:10	cert_4	the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there
+map_11	certificate	8	map:11	cert_5	the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there
+map_12	certificate	8	map:12	cert_6	the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there
+map_13	certificate	8	map:13	cert_7	the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there
+map_14	certificate	8	map:14	cert_8	the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there
+map_15	certificate	8	map:15	cert_9	the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there
+set_1C	certificate	9	set:1C.0	cert_0	-
+map_72	certificate	10	map:72	cert_0	a ! drawn by set_1C follows it
+map_73	certificate	11	map:73	cert_1	a ! drawn by set_1C follows it
+map_74	certificate	12	map:74	cert_2	a ! drawn by set_1C follows it
+map_75	certificate	13	map:75	cert_3	a ! drawn by set_1C follows it
+map_76	certificate	14	map:76	cert_4	a ! drawn by set_1C follows it
+map_77	certificate	15	map:77	cert_5	a ! drawn by set_1C follows it
+map_78	certificate	16	map:78	cert_6	a ! drawn by set_1C follows it
+map_79	certificate	17	map:79	cert_7	a ! drawn by set_1C follows it
+map_7A	certificate	18	map:7A	cert_8	a ! drawn by set_1C follows it
+map_7B	certificate	19	map:7B	cert_9	a ! drawn by set_1C follows it
+map_22	level	20	map:22	level_normal	-
+map_23	level	20	map:23	level_normal	-
+map_24	level	20	map:24	level_normal	-
+map_25	level	20	map:25	level_normal	-
+map_26	level	20	map:26	level_normal	-
+map_27	level	20	map:27	level_normal	-
+map_28	level	20	map:28	level_normal	-
+map_29	level	20	map:29	level_normal	-
+map_2A	level	20	map:2A	level_normal	-
+map_2B	level	20	map:2B	level_normal	-
+map_6D	level	21	map:6D	level_normal	-
+map_6E	level	21	map:6E	level_normal	-
+map_43	level	22	map:43	level_normal	-
+map_45	level	23	map:45	level_normal	no caller found; the second line is unrelated glyphs
+map_B2	level	62	map:B2	level_save	-
+set_0F	level_cert	24	set:0F.0	level_cert_0	-
+map_2D	level_cert	25	map:2D	level_cert_0	-
+map_2E	level_cert	25	map:2E	level_cert_0	-
+map_2F	level_cert	25	map:2F	level_cert_1	-
+map_30	level_cert	25	map:30	level_cert_2	-
+map_31	level_cert	25	map:31	level_cert_3	-
+map_32	level_cert	25	map:32	level_cert_3	-
+map_33	level_cert	25	map:33	level_cert_4	-
+map_34	level_cert	25	map:34	level_cert_4	-
+map_35	level_cert	25	map:35	level_cert_5	-
+map_36	level_cert	25	map:36	level_cert_6	-
+map_37	level_cert	25	map:37	level_cert_7	-
+map_38	level_cert	25	map:38	level_cert_8	-
+map_39	level_cert	25	map:39	level_cert_9	-
+map_3A	level_cert	25	map:3A	level_cert_8	-
+map_3B	level_cert	25	map:3B	level_cert_9	-
+map_3C	level_cert	26	map:3C	level_cert_0	-
+map_3D	level_cert	26	map:3D	level_cert_4	-
+map_3E	level_cert	26	map:3E	level_cert_7	-
+map_3F	level_cert	26	map:3F	level_cert_9	-
+map_09	level_cert	27	map:09	view_09_19	no caller found
+map_0A	level_cert	27	map:0A	view_0A_19	no caller found
+map_40	master	28	map:40	duel_lose	-
+set_20	master	29	set:20.0	duel_win	-
+map_41	master	30	map:41	duel_draw	-
+map_42	master	30	map:42	duel_draw	-
+set_26	master	31	set:26.0	master_parts	-
+set_27_0	master	32	set:27.0	master_cheer	-
+set_27_1	master	32	set:27.1	master_cheer	-
+set_28_0	master	33	set:28.0	master_save	-
+set_28_1	master	33	set:28.1	master_save	the score is drawn before 点
+map_52	tutorial	34	map:52	demo_52	-
+map_53	tutorial	35	map:53	demo_53	-
+map_54	tutorial	36	map:54	demo_54	-
+map_55	tutorial	37	map:55	demo_55	-
+map_56	tutorial	38	map:56	demo_56	-
+map_57	tutorial	39	map:57	demo_57	-
+map_58	tutorial	40	map:58	demo_58	-
+map_59	tutorial	41	map:59	demo_59	-
+map_5A	tutorial	42	map:5A	demo_5a	-
+map_5B	tutorial	43	map:5B	demo_5b	-
+map_5C	tutorial	44	map:5C	demo_5c	-
+map_5D	tutorial	45	map:5D	demo_5d	-
+map_5E	tutorial	46	map:5E	demo_5e	-
+map_5F	tutorial	47	map:5F	demo_5f	-
+map_60	tutorial	48	map:60	demo_60	-
+map_61	tutorial	49	map:61	demo_61	-
+map_62	tutorial	50	map:62	demo_62	-
+set_1D	ranking	51	set:1D.0	ranking	-
+names	ranking	51	names:008845,5	ranking	default names of the ranking; the player's own are entered on screen 1A
+map_7D	ranking	52	map:7D	ranking_ladder	-
+set_23_0	ranking	53	set:23.0	ranking_ladder	-
+set_23_1	ranking	53	set:23.1	ranking_ladder	-
+set_1F	options	54	set:1F.0	options	-
+spr_1B_04	options	55	spr:1B/04+40	options	-
+spr_1B_05	options	55	spr:1B/05+40	options_mono	-
+map_A0	options	56	map:A0	options_clear	-
+map_A1	options	56	map:A1	options_clear	-
+map_A2	options	56	map:A2	options_clear	-
+map_A3	options	56	map:A3	options_clear	-
+set_05	edit	57	set:05.0	edit	layers 0 and 1 of the set share this map
+map_B0	edit	58	map:B0	edit	-
+map_82	edit	59	map:82	edit_speed	-
+map_89	edit	59	map:89	edit_speed	-
+map_8A	edit	59	map:8A	edit_speed	-
+map_8B	edit	59	map:8B	edit_speed	-
+map_8C	edit	59	map:8C	edit_speed	-
+map_8D	edit	59	map:8D	edit_speed	-
+map_91	edit	59	map:91	edit_speed	-
+map_92	edit	59	map:92	edit_speed	-
+map_93	edit	59	map:93	edit_speed	-
+map_94	edit	59	map:94	edit_speed	-
+map_95	edit	59	map:95	edit_speed	-
+map_96	edit	59	map:96	edit_speed	-
+map_97	edit	59	map:97	edit_speed	-
+map_98	edit	59	map:98	edit_speed	-
+map_99	edit	59	map:99	edit_speed	-
+map_83	edit	60	map:83	edit_save	-
+map_8E	edit	60	map:8E	edit_save	-
+map_8F	edit	60	map:8F	edit_save	-
+map_90	edit	60	map:90	edit_save	-
+map_AB	stage	61	map:AB	stage_pause	-
+map_AC	stage	61	map:AC	stage_pause	-
+map_AD	stage	61	map:AD	stage_pause	-
+map_AE	stage	61	map:AE	stage_pause	-
+map_B8	stage	63	map:B8	stage_best	-
+words_ten_stage	stage	64	words:01B688,4x2,bg3	stage_perfect	follows the score
+set_08	file	65	set:08.0	file_empty	-
+map_BA	file	65	map:BA	file_clear	drawn when DATA CLEAR is left again
+map_BB	file	66	map:BB	file_clear	-
+map_BE	file	67	map:BE	file_empty	drawn once for each empty slot
+words_ten_file	file	68	words:01CD6D,4x2,bg	file_used	follows the score
+map_BF	file	69	map:BF	file_restart	-
+map_C0	file	69	map:C0	file_restart	-
+map_C1	file	69	map:C1	file_restart	-
+map_C2	file	69	map:C2	file_restart	-
+map_C3	file	70	map:C3	file_clear_ask	-
+map_C4	file	70	map:C4	file_clear_ask	-
+map_C5	file	70	map:C5	file_clear_ask	-
+map_C6	file	70	map:C6	file_clear_ask	-
+set_0A	battle_menu	71	set:0A.0	rules	-
+set_0B	battle_menu	72	set:0B.0	players	-
+set_1B	battle_menu	73	set:1B.0	com_level	-
+set_10_0	name_entry	74	set:10.0	name_hiragana	-
+set_10_1	name_entry	74	set:10.1	name_katakana	-
+set_10_2	name_entry	74	set:10.2	name_latin	-
+set_1A	parts	75	set:1A.0	part_1_1	-
+spr_18_08	parts	76	spr:18/08	part_1_1	-
+spr_18_09	parts	76	spr:18/09	part_1_2	-
+spr_18_0A	parts	76	spr:18/0A	part_2_1	-
+spr_18_0B	parts	76	spr:18/0B	part_2_2	-
+spr_18_0C	parts	76	spr:18/0C	part_2_3	-
+spr_18_0D	parts	76	spr:18/0D	part_3_1	-
+spr_18_0E	parts	76	spr:18/0E	part_3_2	-
+spr_18_0F	parts	76	spr:18/0F	part_4_1	-
+spr_18_10	parts	76	spr:18/10	part_4_2	-
+spr_0E_03	battle	77	spr:0E/03+80	battle_won	-
+spr_0E_04	battle	77	spr:0E/04+80	battle_draw	-
+spr_0E_05	battle	77	spr:0E/05+80	battle_parts	stage screens draw PERFECT! with this frame too
+set_13	scenery	78	set:13.0	victory_2p	stadium banner
+spr_2F_08	scenery	79	spr:2F/08+100	ending	one letter on a bomb
+spr_2F_09	scenery	79	spr:2F/09+100	ending	one letter on a bomb
+spr_2F_0A	scenery	79	spr:2F/0A+100	ending	one letter on a bomb
+spr_2F_0B	scenery	79	spr:2F/0B+100	ending	one letter on a bomb
+staff_00	staff	80	staff:00	staff_0	-
+staff_01	staff	80	staff:01	staff_0	-
+staff_02	staff	80	staff:02	staff_0	-
+staff_03	staff	80	staff:03	staff_0	-
+staff_04	staff	80	staff:04	staff_0	-
+staff_05	staff	80	staff:05	staff_0	-
+staff_06	staff	80	staff:06	staff_0	-
+staff_07	staff	80	staff:07	staff_0	-
+staff_08	staff	80	staff:08	staff_0	-
+staff_09	staff	80	staff:09	staff_0	-
+staff_0B	staff	80	staff:0B	staff_0	-
+staff_0C	staff	80	staff:0C	staff_0	-
+staff_0D	staff	80	staff:0D	staff_0	-
+staff_0E	staff	80	staff:0E	staff_0	-
+staff_0F	staff	80	staff:0F	staff_0	-
+staff_10	staff	80	staff:10	staff_0	-
+staff_11	staff	80	staff:11	staff_0	-
+staff_12	staff	80	staff:12	staff_0	-
+staff_13	staff	80	staff:13	staff_0	-
+staff_14	staff	80	staff:14	staff_0	-
+staff_1C	staff	80	staff:1C	staff_0	-
+staff_15	staff	80	staff:15	staff_0	-
+staff_16	staff	80	staff:16	staff_0	-
+staff_17	staff	80	staff:17	staff_0	-
+staff_18	staff	80	staff:18	staff_0	-
+staff_19	staff	80	staff:19	staff_0	-
+staff_1A	staff	80	staff:1A	staff_0	-
+staff_1B	staff	80	staff:1B	staff_0	-
+staff_1D	staff	80	staff:1D	staff_0	-
+staff_1E	staff	80	staff:1E	staff_0	-
+staff_1F	staff	80	staff:1F	staff_0	-
+staff_20	staff	80	staff:20	staff_0	-
+staff_21	staff	80	staff:21	staff_0	-
+staff_22	staff	80	staff:22	staff_0	-
+staff_23	staff	80	staff:23	staff_0	-
+staff_39	staff	80	staff:39	staff_0	-
+staff_24	staff	80	staff:24	staff_0	-
+staff_25	staff	80	staff:25	staff_0	-
+staff_26	staff	80	staff:26	staff_0	-
+staff_27	staff	80	staff:27	staff_0	-
+staff_28	staff	80	staff:28	staff_0	-
+staff_29	staff	80	staff:29	staff_0	-
+staff_2A	staff	80	staff:2A	staff_0	-
+staff_2B	staff	80	staff:2B	staff_0	-
+staff_2C	staff	80	staff:2C	staff_0	-
+staff_30	staff	80	staff:30	staff_0	-
+staff_2D	staff	80	staff:2D	staff_0	-
+staff_2E	staff	80	staff:2E	staff_0	-
+staff_2F	staff	80	staff:2F	staff_0	-
+staff_31	staff	80	staff:31	staff_0	-
+staff_32	staff	80	staff:32	staff_0	-
+staff_33	staff	80	staff:33	staff_0	-
+staff_34	staff	80	staff:34	staff_0	-
+staff_35	staff	80	staff:35	staff_0	-
+staff_3A	staff	80	staff:3A	staff_0	-
+staff_36	staff	80	staff:36	staff_0	-
+staff_37	staff	80	staff:37	staff_0	-

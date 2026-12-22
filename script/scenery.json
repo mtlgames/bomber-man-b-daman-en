@@ -1,0 +1,114 @@
+[
+ {
+  "id": "set_13",
+  "row": 78,
+  "src": "set:13.0",
+  "scene": "victory_2p",
+  "jp": "がんばれ！",
+  "en": "",
+  "lines": [
+   {
+    "x": 24,
+    "y": 6,
+    "attr": "0400",
+    "jp": "{がんばれ！}",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "stadium banner"
+ },
+ {
+  "id": "spr_2F_08",
+  "row": 79,
+  "src": "spr:2F/08+100",
+  "scene": "ending",
+  "jp": "お",
+  "en": "",
+  "lines": [
+   {
+    "x": [
+     -11
+    ],
+    "y": [
+     -4
+    ],
+    "attr": "0000",
+    "jp": "お"
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "one letter on a bomb"
+ },
+ {
+  "id": "spr_2F_09",
+  "row": 79,
+  "src": "spr:2F/09+100",
+  "scene": "ending",
+  "jp": "し",
+  "en": "",
+  "lines": [
+   {
+    "x": [
+     -11
+    ],
+    "y": [
+     -4
+    ],
+    "attr": "0000",
+    "jp": "し"
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "one letter on a bomb"
+ },
+ {
+  "id": "spr_2F_0A",
+  "row": 79,
+  "src": "spr:2F/0A+100",
+  "scene": "ending",
+  "jp": "ま",
+  "en": "",
+  "lines": [
+   {
+    "x": [
+     -11
+    ],
+    "y": [
+     -4
+    ],
+    "attr": "0000",
+    "jp": "ま"
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "one letter on a bomb"
+ },
+ {
+  "id": "spr_2F_0B",
+  "row": 79,
+  "src": "spr:2F/0B+100",
+  "scene": "ending",
+  "jp": "い",
+  "en": "",
+  "lines": [
+   {
+    "x": [
+     -11
+    ],
+    "y": [
+     -4
+    ],
+    "attr": "0000",
+    "jp": "い"
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "one letter on a bomb"
+ }
+]

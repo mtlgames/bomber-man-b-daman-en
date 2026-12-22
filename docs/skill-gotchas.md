@@ -27,3 +27,12 @@
 - `dis65816.py`: the default map is LoROM. A HiROM game needs `--map hirom`, or it prints plausible garbage.
 - SKILL.md ground rules: context-mode also trims Bash output above ~4 KB, not only whole-file Reads. Write to a file and
   Read parts of it.
+- graphics.md §Survey: a sprite frame's tile numbers can be relative to a per-object offset. Try the offsets seen in OAM before
+  ruling that no frame spells a word (here phase 1 blamed code that didn't exist).
+- pipeline.md §Extract: a game without strings can still get a real roundtrip test. Name each tile by its ROM place, transcribe
+  each drawing once into an alphabet, and decode tilemaps and frames with it. Comparing the result with the hand-typed survey
+  found over ten errors in the survey.
+- pipeline.md §Extract: one frame or record can be drawn in two contexts with other tiles (PERFECT! / パーツルーレット). List shared
+  sources before redrawing.
+- pipeline.md §Extract: the coverage test for tile text is to decode the VRAM and OAM of every debug-tool scene with the same
+  alphabet and demand that each piece found is a listed label at a place that label is drawn to.

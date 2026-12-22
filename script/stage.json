@@ -1,0 +1,145 @@
+[
+ {
+  "id": "map_AB",
+  "row": 61,
+  "src": "map:AB",
+  "scene": "stage_pause",
+  "jp": "つづける　リトライ",
+  "en": "",
+  "lines": [
+   {
+    "x": 2,
+    "y": 0,
+    "attr": "2800",
+    "jp": "つづける",
+    "w": 8
+   },
+   {
+    "x": 14,
+    "y": 0,
+    "attr": "2800",
+    "jp": "リト{ラ#2}イ",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_AC",
+  "row": 61,
+  "src": "map:AC",
+  "scene": "stage_pause",
+  "jp": "つづける　リトライ",
+  "en": "",
+  "lines": [
+   {
+    "x": 2,
+    "y": 0,
+    "attr": "2800",
+    "jp": "つづける",
+    "w": 8
+   },
+   {
+    "x": 14,
+    "y": 0,
+    "attr": "2800",
+    "jp": "リト{ラ#2}イ",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_AD",
+  "row": 61,
+  "src": "map:AD",
+  "scene": "stage_pause",
+  "jp": "つづける　リトライ",
+  "en": "",
+  "lines": [
+   {
+    "x": 2,
+    "y": 0,
+    "attr": "2800",
+    "jp": "つづける",
+    "w": 8
+   },
+   {
+    "x": 14,
+    "y": 0,
+    "attr": "2800",
+    "jp": "リト{ラ#2}イ",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_AE",
+  "row": 61,
+  "src": "map:AE",
+  "scene": "stage_pause",
+  "jp": "つづける　リトライ",
+  "en": "",
+  "lines": [
+   {
+    "x": 2,
+    "y": 0,
+    "attr": "2800",
+    "jp": "つづける",
+    "w": 8
+   },
+   {
+    "x": 14,
+    "y": 0,
+    "attr": "2800",
+    "jp": "リト{ラ#2}イ",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_B8",
+  "row": 63,
+  "src": "map:B8",
+  "scene": "stage_best",
+  "jp": "最高記録",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "2000",
+    "jp": "最高記録",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "words_ten_stage",
+  "row": 64,
+  "src": "words:01B688,4x2,bg3",
+  "scene": "stage_perfect",
+  "jp": "てん",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "2400",
+    "jp": "てん",
+    "w": 4
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "follows the score"
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "id": "map_00",
+  "row": 1,
+  "src": "map:00",
+  "scene": "char_battle",
+  "jp": "ビーダマンをえらんでね！",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "1000",
+    "jp": "ビーダマンをえらんでね！",
+    "w": 24
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_01",
+  "row": 2,
+  "src": "map:01",
+  "scene": "my_body",
+  "jp": "ボディはどの色にする？",
+  "en": "",
+  "lines": [
+   {
+    "x": 2,
+    "y": 0,
+    "attr": "1000",
+    "jp": "ボディはどの色にする？",
+    "w": 22
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_02",
+  "row": 3,
+  "src": "map:02",
+  "scene": "my_limbs",
+  "jp": "手と足はどの色にする？",
+  "en": "",
+  "lines": [
+   {
+    "x": 2,
+    "y": 0,
+    "attr": "1000",
+    "jp": "手と足はどの色にする？",
+    "w": 22
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_03",
+  "row": 4,
+  "src": "map:03",
+  "scene": "my_face",
+  "jp": "好きな顔はどれかな？",
+  "en": "",
+  "lines": [
+   {
+    "x": 2,
+    "y": 0,
+    "attr": "1000",
+    "jp": "好きな顔はどれかな？",
+    "w": 20
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_04",
+  "row": 5,
+  "src": "map:04",
+  "scene": "my_sure",
+  "jp": "これでいいですか？",
+  "en": "",
+  "lines": [
+   {
+    "x": 3,
+    "y": 0,
+    "attr": "1000",
+    "jp": "これでいいですか？",
+    "w": 18
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_08",
+  "row": 6,
+  "src": "map:08",
+  "scene": "char_again",
+  "jp": "はい　いいえ",
+  "en": "",
+  "lines": [
+   {
+    "x": 8,
+    "y": 2,
+    "attr": "1000",
+    "jp": "はい",
+    "w": 4
+   },
+   {
+    "x": 18,
+    "y": 2,
+    "attr": "1000",
+    "jp": "いいえ",
+    "w": 6
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_0B",
+  "row": 7,
+  "src": "map:0B",
+  "scene": "char_again",
+  "jp": "まだ続けるの？",
+  "en": "",
+  "lines": [
+   {
+    "x": 5,
+    "y": 0,
+    "attr": "1000",
+    "jp": "まだ続けるの？",
+    "w": 14
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ }
+]

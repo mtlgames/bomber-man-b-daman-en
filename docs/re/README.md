@@ -18,4 +18,5 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | `screens.md` | screen ids, debug tool, what picks each variant, headers, background sets | verified |
 | `tilemaps.md` | the 218 label and window records | verified |
 | `graphics-format.md` | packed tiles, which table loads how many blocks, raw fonts | verified; `tests/test_identity.py` |
-| `sprites.md` | object types, frames, staff roll | verified; battle label placement not traced |
+| `sprites.md` | object types, frames, battle labels, staff roll | verified |
+| `tools/script.py` (docstring) | the script format: labels as text, their sources, the alphabet `tbl/jp.tsv` | verified; `tests/test_script.py` |

@@ -1,0 +1,343 @@
+[
+ {
+  "id": "set_08",
+  "row": 65,
+  "src": "set:08.0",
+  "scene": "file_empty",
+  "jp": "どの\nファイルに\nするの？",
+  "en": "",
+  "lines": [
+   {
+    "x": 11,
+    "y": 2,
+    "attr": "1400",
+    "jp": "どの",
+    "w": 4
+   },
+   {
+    "x": 11,
+    "y": 4,
+    "attr": "1400",
+    "jp": "ファイルに",
+    "w": 10
+   },
+   {
+    "x": 11,
+    "y": 6,
+    "attr": "1400",
+    "jp": "するの？",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_BA",
+  "row": 65,
+  "src": "map:BA",
+  "scene": "file_clear",
+  "jp": "どの\nファイルに\nするの？",
+  "en": "",
+  "lines": [
+   {
+    "x": 2,
+    "y": 1,
+    "attr": "1400",
+    "jp": "どの",
+    "w": 4
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "attr": "1400",
+    "jp": "ファイルに",
+    "w": 10
+   },
+   {
+    "x": 2,
+    "y": 5,
+    "attr": "1400",
+    "jp": "するの？",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "drawn when DATA CLEAR is left again"
+ },
+ {
+  "id": "map_BB",
+  "row": 66,
+  "src": "map:BB",
+  "scene": "file_clear",
+  "jp": "どの\nファイルを\n消すの？",
+  "en": "",
+  "lines": [
+   {
+    "x": 2,
+    "y": 1,
+    "attr": "1400",
+    "jp": "どの",
+    "w": 4
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "attr": "1400",
+    "jp": "ファイルを",
+    "w": 10
+   },
+   {
+    "x": 2,
+    "y": 5,
+    "attr": "1400",
+    "jp": "消すの？",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_BE",
+  "row": 67,
+  "src": "map:BE",
+  "scene": "file_empty",
+  "jp": "ＤＡＴＡなし",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "1400",
+    "jp": "{ＤＡＴＡ}なし",
+    "w": 10
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "drawn once for each empty slot"
+ },
+ {
+  "id": "words_ten_file",
+  "row": 68,
+  "src": "words:01CD6D,4x2,bg",
+  "scene": "file_used",
+  "jp": "てん",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "3400",
+    "jp": "てん",
+    "w": 4
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "follows the score"
+ },
+ {
+  "id": "map_BF",
+  "row": 69,
+  "src": "map:BF",
+  "scene": "file_restart",
+  "jp": "最初からプレイしますか？\nはい　いいえ",
+  "en": "",
+  "lines": [
+   {
+    "x": 2,
+    "y": 2,
+    "attr": "2000",
+    "jp": "最初からプレ{イ#2}{し#2}ま{す#2}か{？#2}",
+    "w": 24
+   },
+   {
+    "x": 8,
+    "y": 5,
+    "attr": "2000",
+    "jp": "はい",
+    "w": 4
+   },
+   {
+    "x": 16,
+    "y": 5,
+    "attr": "2000",
+    "jp": "いいえ",
+    "w": 6
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_C0",
+  "row": 69,
+  "src": "map:C0",
+  "scene": "file_restart",
+  "jp": "はい　いいえ",
+  "en": "",
+  "lines": [
+   {
+    "x": 2,
+    "y": 0,
+    "attr": "2000",
+    "jp": "はい",
+    "w": 4
+   },
+   {
+    "x": 10,
+    "y": 0,
+    "attr": "2000",
+    "jp": "いいえ",
+    "w": 6
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_C1",
+  "row": 69,
+  "src": "map:C1",
+  "scene": "file_restart",
+  "jp": "はい　いいえ",
+  "en": "",
+  "lines": [
+   {
+    "x": 2,
+    "y": 0,
+    "attr": "2000",
+    "jp": "はい",
+    "w": 4
+   },
+   {
+    "x": 10,
+    "y": 0,
+    "attr": "2000",
+    "jp": "いいえ",
+    "w": 6
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_C2",
+  "row": 69,
+  "src": "map:C2",
+  "scene": "file_restart",
+  "jp": "はい　いいえ",
+  "en": "",
+  "lines": [
+   {
+    "x": 2,
+    "y": 0,
+    "attr": "2000",
+    "jp": "はい",
+    "w": 4
+   },
+   {
+    "x": 10,
+    "y": 0,
+    "attr": "2000",
+    "jp": "いいえ",
+    "w": 6
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_C3",
+  "row": 70,
+  "src": "map:C3",
+  "scene": "file_clear_ask",
+  "jp": "消していいですか？\nはい　いいえ",
+  "en": "",
+  "lines": [
+   {
+    "x": 2,
+    "y": 2,
+    "attr": "2000",
+    "jp": "{消#2}{し#2}{て#2}いいで{す#2}か{？#2}",
+    "w": 18
+   },
+   {
+    "x": 4,
+    "y": 5,
+    "attr": "2000",
+    "jp": "はい",
+    "w": 4
+   },
+   {
+    "x": 12,
+    "y": 5,
+    "attr": "2000",
+    "jp": "いいえ",
+    "w": 6
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_C4",
+  "row": 70,
+  "src": "map:C4",
+  "scene": "file_clear_ask",
+  "jp": "はい",
+  "en": "",
+  "lines": [
+   {
+    "x": 2,
+    "y": 0,
+    "attr": "2000",
+    "jp": "はい",
+    "w": 4
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_C5",
+  "row": 70,
+  "src": "map:C5",
+  "scene": "file_clear_ask",
+  "jp": "はい",
+  "en": "",
+  "lines": [
+   {
+    "x": 2,
+    "y": 0,
+    "attr": "2000",
+    "jp": "はい",
+    "w": 4
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_C6",
+  "row": 70,
+  "src": "map:C6",
+  "scene": "file_clear_ask",
+  "jp": "はい",
+  "en": "",
+  "lines": [
+   {
+    "x": 2,
+    "y": 0,
+    "attr": "2000",
+    "jp": "はい",
+    "w": 4
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ }
+]

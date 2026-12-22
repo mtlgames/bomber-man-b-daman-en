@@ -1,0 +1,475 @@
+[
+ {
+  "id": "set_0F",
+  "row": 24,
+  "src": "set:0F.0",
+  "scene": "level_cert_0",
+  "jp": "マスター　攻略王\n今回の君のレベルは\nひよっこビーダーだ！\nもっとがんばれ！",
+  "en": "",
+  "lines": [
+   {
+    "x": 7,
+    "y": 3,
+    "attr": "0800",
+    "jp": "マスター",
+    "w": 7
+   },
+   {
+    "x": 19,
+    "y": 3,
+    "attr": "0800",
+    "jp": "攻略王",
+    "w": 6
+   },
+   {
+    "x": 3,
+    "y": 18,
+    "attr": "0800",
+    "jp": "今回の君のレベルは",
+    "w": 18
+   },
+   {
+    "x": 9,
+    "y": 20,
+    "attr": "0C00",
+    "jp": "ひよっこ",
+    "w": 8
+   },
+   {
+    "x": 17,
+    "y": 20,
+    "attr": "1400",
+    "jp": "ビ{ー#2}ダ{ー#2}",
+    "w": 8
+   },
+   {
+    "x": 25,
+    "y": 20,
+    "attr": "0800",
+    "jp": "だ！",
+    "w": 4
+   },
+   {
+    "x": 13,
+    "y": 22,
+    "attr": "0800",
+    "jp": "も{っ#2}とがんばれ！",
+    "w": 16
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_2D",
+  "row": 25,
+  "src": "map:2D",
+  "scene": "level_cert_0",
+  "jp": "ひよっこ",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "0C00",
+    "jp": "ひよっこ",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_2E",
+  "row": 25,
+  "src": "map:2E",
+  "scene": "level_cert_0",
+  "jp": "ビーダー",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "1400",
+    "jp": "ビ{ー#2}ダ{ー#2}",
+    "w": 8,
+    "attr_at": {
+     "3,1": "0C00",
+     "7,1": "0C00"
+    }
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_2F",
+  "row": 25,
+  "src": "map:2F",
+  "scene": "level_cert_1",
+  "jp": "みならい",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "1000",
+    "jp": "みならい",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_30",
+  "row": 25,
+  "src": "map:30",
+  "scene": "level_cert_2",
+  "jp": "ひとなみ",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "1000",
+    "jp": "{ひ#2}{と#2}{な#2}{み#2}",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_31",
+  "row": 25,
+  "src": "map:31",
+  "scene": "level_cert_3",
+  "jp": "チャレ",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "1000",
+    "jp": "チャ{レ#2}",
+    "w": 6
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_32",
+  "row": 25,
+  "src": "map:32",
+  "scene": "level_cert_3",
+  "jp": "ンジャー",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "1000",
+    "jp": "ンジャ{ー#3}",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_33",
+  "row": 25,
+  "src": "map:33",
+  "scene": "level_cert_4",
+  "jp": "チャ",
+  "en": "",
+  "lines": [
+   {
+    "x": 2,
+    "y": 0,
+    "attr": "0C00",
+    "jp": "チャ",
+    "w": 4
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_34",
+  "row": 25,
+  "src": "map:34",
+  "scene": "level_cert_4",
+  "jp": "ンピオン",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "0C00",
+    "jp": "ンピオン",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_35",
+  "row": 25,
+  "src": "map:35",
+  "scene": "level_cert_5",
+  "jp": "スーパー",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "0C00",
+    "jp": "{ス#2}{ー#4}パ{ー#4}",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_36",
+  "row": 25,
+  "src": "map:36",
+  "scene": "level_cert_6",
+  "jp": "ハイパー",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "1000",
+    "jp": "ハイパ{ー#4}",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_37",
+  "row": 25,
+  "src": "map:37",
+  "scene": "level_cert_7",
+  "jp": "グレート",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "1000",
+    "jp": "グ{レ#3}{ー#2}ト",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_38",
+  "row": 25,
+  "src": "map:38",
+  "scene": "level_cert_8",
+  "jp": "ドクタ",
+  "en": "",
+  "lines": [
+   {
+    "x": 2,
+    "y": 0,
+    "attr": "1400",
+    "jp": "ドク{タ#2}",
+    "w": 6
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_39",
+  "row": 25,
+  "src": "map:39",
+  "scene": "level_cert_9",
+  "jp": "マスタ",
+  "en": "",
+  "lines": [
+   {
+    "x": 2,
+    "y": 0,
+    "attr": "0C00",
+    "jp": "{マ#2}{ス#3}{タ#2}",
+    "w": 6
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_3A",
+  "row": 25,
+  "src": "map:3A",
+  "scene": "level_cert_8",
+  "jp": "ー多摩野",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "1400",
+    "jp": "{ー#2}多摩野",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_3B",
+  "row": 25,
+  "src": "map:3B",
+  "scene": "level_cert_9",
+  "jp": "ー攻略王",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "0C00",
+    "jp": "{ー#2}{攻#2}{略#2}{王#2}",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_3C",
+  "row": 26,
+  "src": "map:3C",
+  "scene": "level_cert_0",
+  "jp": "もっとがんばれ",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "0800",
+    "jp": "も{っ#2}とがんばれ",
+    "w": 14
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_3D",
+  "row": 26,
+  "src": "map:3D",
+  "scene": "level_cert_4",
+  "jp": "やったね",
+  "en": "",
+  "lines": [
+   {
+    "x": 6,
+    "y": 0,
+    "attr": "0800",
+    "jp": "や{っ#2}たね",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_3E",
+  "row": 26,
+  "src": "map:3E",
+  "scene": "level_cert_7",
+  "jp": "すごいぞっ",
+  "en": "",
+  "lines": [
+   {
+    "x": 4,
+    "y": 0,
+    "attr": "0800",
+    "jp": "すご{い#2}ぞ{っ#2}",
+    "w": 10
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_3F",
+  "row": 26,
+  "src": "map:3F",
+  "scene": "level_cert_9",
+  "jp": "やるじゃーん",
+  "en": "",
+  "lines": [
+   {
+    "x": 2,
+    "y": 0,
+    "attr": "0800",
+    "jp": "やるじゃ{ー#5}ん",
+    "w": 12
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_09",
+  "row": 27,
+  "src": "map:09",
+  "scene": "view_09_19",
+  "jp": "スーパービーダー",
+  "en": "",
+  "lines": [
+   {
+    "x": 6,
+    "y": 0,
+    "attr": "0C00",
+    "jp": "{ス#2}{ー#4}パ{ー#4}",
+    "w": 8
+   },
+   {
+    "x": 14,
+    "y": 0,
+    "attr": "1400",
+    "jp": "ビ{ー#2}ダ{ー#2}",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "no caller found"
+ },
+ {
+  "id": "map_0A",
+  "row": 27,
+  "src": "map:0A",
+  "scene": "view_0A_19",
+  "jp": "やったね",
+  "en": "",
+  "lines": [
+   {
+    "x": 6,
+    "y": 0,
+    "attr": "0800",
+    "jp": "や{っ#2}たね",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "no caller found"
+ }
+]

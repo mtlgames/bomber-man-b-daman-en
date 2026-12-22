@@ -1,0 +1,519 @@
+[
+ {
+  "id": "map_0C",
+  "row": 8,
+  "src": "map:0C",
+  "scene": "cert_0",
+  "jp": "ひよっこビーダー",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "0800",
+    "jp": "ひよっこ",
+    "w": 8
+   },
+   {
+    "x": 8,
+    "y": 0,
+    "attr": "0400",
+    "jp": "ビーダー",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there"
+ },
+ {
+  "id": "map_0D",
+  "row": 8,
+  "src": "map:0D",
+  "scene": "cert_1",
+  "jp": "みならいビーダー",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "0C00",
+    "jp": "みならい",
+    "w": 8
+   },
+   {
+    "x": 8,
+    "y": 0,
+    "attr": "0400",
+    "jp": "ビーダー",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there"
+ },
+ {
+  "id": "map_0E",
+  "row": 8,
+  "src": "map:0E",
+  "scene": "cert_2",
+  "jp": "ひとなみビーダー",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "0C00",
+    "jp": "{ひ#2}と{な#2}{み#2}",
+    "w": 8
+   },
+   {
+    "x": 8,
+    "y": 0,
+    "attr": "0400",
+    "jp": "ビーダー",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there"
+ },
+ {
+  "id": "map_0F",
+  "row": 8,
+  "src": "map:0F",
+  "scene": "cert_3",
+  "jp": "チャレンジャービーダー",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "0C00",
+    "jp": "{チャレンジャー}",
+    "w": 8
+   },
+   {
+    "x": 8,
+    "y": 0,
+    "attr": "0400",
+    "jp": "ビーダー",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there"
+ },
+ {
+  "id": "map_10",
+  "row": 8,
+  "src": "map:10",
+  "scene": "cert_4",
+  "jp": "チャンピオンビーダー",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "0800",
+    "jp": "{チャンピオン}",
+    "w": 8
+   },
+   {
+    "x": 8,
+    "y": 0,
+    "attr": "0400",
+    "jp": "ビーダー",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there"
+ },
+ {
+  "id": "map_11",
+  "row": 8,
+  "src": "map:11",
+  "scene": "cert_5",
+  "jp": "スーパービーダー",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "0800",
+    "jp": "ス{ー#2}パ{ー#2}",
+    "w": 8
+   },
+   {
+    "x": 8,
+    "y": 0,
+    "attr": "0400",
+    "jp": "ビーダー",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there"
+ },
+ {
+  "id": "map_12",
+  "row": 8,
+  "src": "map:12",
+  "scene": "cert_6",
+  "jp": "ハイパービーダー",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "0C00",
+    "jp": "ハイパ{ー#2}",
+    "w": 8
+   },
+   {
+    "x": 8,
+    "y": 0,
+    "attr": "0400",
+    "jp": "ビーダー",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there"
+ },
+ {
+  "id": "map_13",
+  "row": 8,
+  "src": "map:13",
+  "scene": "cert_7",
+  "jp": "グレートビーダー",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "0C00",
+    "jp": "グレート",
+    "w": 8
+   },
+   {
+    "x": 8,
+    "y": 0,
+    "attr": "0400",
+    "jp": "ビーダー",
+    "w": 8
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there"
+ },
+ {
+  "id": "map_14",
+  "row": 8,
+  "src": "map:14",
+  "scene": "cert_8",
+  "jp": "ドクター多摩野",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "0400",
+    "jp": "ドクター多摩野",
+    "w": 14
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there"
+ },
+ {
+  "id": "map_15",
+  "row": 8,
+  "src": "map:15",
+  "scene": "cert_9",
+  "jp": "マスター攻略王",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "0800",
+    "jp": "マ{ス#2}ター攻略王",
+    "w": 14
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "the ranking screens (03, 08) draw it too, at column 16: its 16 tiles reach the screen edge there"
+ },
+ {
+  "id": "set_1C",
+  "row": 9,
+  "src": "set:1C.0",
+  "scene": "cert_0",
+  "jp": "認　定　証\nなまえ\nランク\nとくてん　てん\nビーダーでんせつをつくるのはキミだ！\nマスター攻略王",
+  "en": "",
+  "lines": [
+   {
+    "x": 12,
+    "y": 7,
+    "attr": "1000",
+    "jp": "認　定　証",
+    "w": 10
+   },
+   {
+    "x": 14,
+    "y": 11,
+    "attr": "1000",
+    "jp": "{な#3}まえ",
+    "w": 3
+   },
+   {
+    "x": 6,
+    "y": 14,
+    "attr": "1000",
+    "jp": "ラン{ク#2}",
+    "w": 3
+   },
+   {
+    "x": 6,
+    "y": 17,
+    "attr": "1000",
+    "jp": "{と#2}くてん",
+    "w": 4
+   },
+   {
+    "x": 23,
+    "y": 17,
+    "attr": "1000",
+    "jp": "てん",
+    "w": 2
+   },
+   {
+    "x": 4,
+    "y": 20,
+    "attr": "1000",
+    "jp": "{ビ#2}{ー#3}{ダ#2}{ー#3}でんせつをつくるのはキミだ！",
+    "w": 18
+   },
+   {
+    "x": 12,
+    "y": 22,
+    "attr": "1000",
+    "jp": "{マ#2}{ス#3}{タ#2}{ー#4}{攻#2}{略#2}{王#2}",
+    "w": 14
+   }
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_72",
+  "row": 10,
+  "src": "map:72",
+  "scene": "cert_0",
+  "jp": "ビーダーでんせつをつくるのはキミだ",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "1000",
+    "jp": "{ビ#2}{ー#3}{ダ#2}{ー#3}でんせつをつくるのはキミだ",
+    "w": 17
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "a ! drawn by set_1C follows it"
+ },
+ {
+  "id": "map_73",
+  "row": 11,
+  "src": "map:73",
+  "scene": "cert_1",
+  "jp": "キミがめざすのは、こうりゃくおうだ",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "1000",
+    "jp": "キミがめざすのは、{こ#2}うりゃくおうだ",
+    "w": 17
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "a ! drawn by set_1C follows it"
+ },
+ {
+  "id": "map_74",
+  "row": 12,
+  "src": "map:74",
+  "scene": "cert_2",
+  "jp": "まだまだ！しゅぎょうはこれからだぞ",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "1000",
+    "jp": "まだまだ！しゅぎょうは{こ#2}れか{ら#2}だぞ",
+    "w": 17
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "a ! drawn by set_1C follows it"
+ },
+ {
+  "id": "map_75",
+  "row": 13,
+  "src": "map:75",
+  "scene": "cert_3",
+  "jp": "ビーダーへのみちはとおくてきびしい",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "1000",
+    "jp": "{ビ#2}{ー#3}{ダ#2}{ー#3}への{み#3}ちは{と#2}おくてきびし{い#2}",
+    "w": 17
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "a ! drawn by set_1C follows it"
+ },
+ {
+  "id": "map_76",
+  "row": 14,
+  "src": "map:76",
+  "scene": "cert_4",
+  "jp": "シメうちテクはしょうりへのちかみち",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "1000",
+    "jp": "シメうちテ{ク#2}はしょうりへのちか{み#3}ち",
+    "w": 17
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "a ! drawn by set_1C follows it"
+ },
+ {
+  "id": "map_77",
+  "row": 15,
+  "src": "map:77",
+  "scene": "cert_5",
+  "jp": "バトルモードだっておもしろいんだぞ",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "1000",
+    "jp": "バ{ト#2}ルモ{ー#3}{ド#2}だ{っ#2}ておもしろ{い#2}んだぞ",
+    "w": 17
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "a ! drawn by set_1C follows it"
+ },
+ {
+  "id": "map_78",
+  "row": 16,
+  "src": "map:78",
+  "scene": "cert_6",
+  "jp": "クラスのともだちにじまんしちゃおう",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "1000",
+    "jp": "{ク#2}ラ{ス#4}の{と#2}もだちにじまんしちゃおう",
+    "w": 17
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "a ! drawn by set_1C follows it"
+ },
+ {
+  "id": "map_79",
+  "row": 17,
+  "src": "map:79",
+  "scene": "cert_7",
+  "jp": "バーストショットマガジンをかってね",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "1000",
+    "jp": "バ{ー#3}{ス#4}{ト#2}ショッ{ト#2}{マ#3}ガジンをか{っ#2}てね",
+    "w": 17
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "a ! drawn by set_1C follows it"
+ },
+ {
+  "id": "map_7A",
+  "row": 18,
+  "src": "map:7A",
+  "scene": "cert_8",
+  "jp": "ドクターたまのにもアツいおうえんを",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "1000",
+    "jp": "{ド#2}{ク#2}{タ#3}{ー#3}たまのにもアツ{い#2}おうえんを",
+    "w": 17
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "a ! drawn by set_1C follows it"
+ },
+ {
+  "id": "map_7B",
+  "row": 19,
+  "src": "map:7B",
+  "scene": "cert_9",
+  "jp": "キミは、せかいいちのビーダーである",
+  "en": "",
+  "lines": [
+   {
+    "x": 0,
+    "y": 0,
+    "attr": "1000",
+    "jp": "キミは、せか{い#2}{い#2}ちの{ビ#2}{ー#3}{ダ#2}{ー#3}である",
+    "w": 17
+   }
+  ],
+  "status": "todo",
+  "notes": "",
+  "context": "a ! drawn by set_1C follows it"
+ }
+]

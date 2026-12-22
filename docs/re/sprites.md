@@ -28,13 +28,23 @@ Per-screen sprite sheets are listed from `CB:000F`; sheet directory at `CB:0000`
 
 ## Battle and stage labels
 
-BATTLE, START!, パーツルーレット, HURRY UP!, そこまで, ひきわけ, STAGE nn, PERFECT!: one 16x16 sprite per letter. A
-search of all frames found none that spells one of these words (PERFECT! not searched), so the code places the letters (**not traced yet**; the letters and their order are verified from
-OAM for START!). Find that code before changing word lengths (phase 5).
+**Verified** (phase 4: the frames decode to the words with the tiles of the battle scenes). They are ordinary frames, one 16x16
+sprite per letter. Phase 1 missed them because a frame's tile numbers are relative: each object adds its own tile offset.
 
-Where to start looking (**verified** as the calls that make the labels appear; the letter code itself is not read yet):
-spawn id `16` is そこまで！ (`80:B166`), `1C` HURRY UP!, `17` ひきわけ and `18-1B` nP WIN! (`81:D986`), `1E`
-パーツルーレット (`81:D782`).
+| Frames | Words | Tile offset |
+|---|---|---|
+| type 0E, 00-05 | BATTLE, START!, HURRY UP!, そこまで！, ひきわけー, パーツルーレット | +0x80 in battle, +0x40 on stage screens |
+| type 0E, 06 | five letters and "!", probably STOP! (**guess**) | |
+| type 0D | nP WIN! | |
+| type 1B, 04-05 | ステレオ, モノラル | +0x40 |
+| type 2F, 08-0B | お し ま い on the ending's bombs | +0x100 |
+
+- Changing a word's length means editing its frame, which `image.py` can grow and move. No code patch is needed.
+- **Trap:** stage screens draw PERFECT! with frame 0E/05, the one that is パーツルーレット in battle. A new letter layout for one
+  changes the other.
+
+Spawn table at `81:8D23`, 8 bytes per spawn id: type first, frame variant last. `16` = 0E/1, `17` = 0E/2, `18-1B` = 0D/0-3,
+`1C` = 0E/3, `1E` = 0E/4. (The variant is an animation number, not the frame number.) Callers: `80:B166`, `81:D986`, `81:D782`.
 
 ## Staff roll (verified: the whole roll was recorded, and the script parses to its end byte)
 
@@ -46,6 +56,10 @@ Script at `82:C66D`, 4-byte records, read by the type `32` spawner around `82:C5
 | `FD` | wait `delay` |
 | `FE` | load glyph sheet n (last byte, 1-based) from the pointer list at `82:C826`; delay |
 | `FF` | end |
+
+A line id is an animation of type 32 (3 bytes: frame, delay, FF), not a frame number. Frames with bit 0x10 set use tile offset
++0x100. Loader `82:C5F1` puts sheet k in slot k % 16, VRAM word 2000 + slot * 200 (2 packed blocks); the first sheets come from
+the screen's own load. `tools/script.py` rebuilds this (`staff_layout`), and all 58 lines read as in the survey.
 
 Line ids run 00-3A; `38` is never shown. Each sheet replaces a slot of sprite tiles, so a line's frame only reads right while its own sheets are loaded. The roll
 lasts about 13700 frames, then the game resets to the Hudson logo.

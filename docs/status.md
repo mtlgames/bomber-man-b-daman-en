@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract (not started). Last build: byte-identical to the ROM, taken apart and repacked (2026-12-22).
+- **Phase:** 5. Engine spike and marker build (not started). Last build: byte-identical to the ROM, taken apart and repacked (2026-12-22).
 - **Done:**
   - Phase 0, setup (2026-12-22): repo wired, MesenCE qa-3, asar 1.91 and Flips 198 in `tools/`, guard and input proven.
   - Phase 1, recon (2026-12-22): notes in `docs/re/` (index: `docs/re/README.md`), checked by `tests/test_recon.py`.
@@ -23,14 +23,21 @@ Updated at the end of every session. Keep it to what the next session needs; his
       and unsafe moves are refused (`tests/test_identity.py`).
     - `tools/debug/shuffled.py`: with 2119 parts moved, all 123 scenes give the same shots and tile loads. It covers what
       the scenes load; the other stages use the same tables.
-- **Next:** phase 4: choose the script format and extract to it, with a roundtrip test and a coverage test. It has to hold
-  tile labels, not strings: a list of elements (the survey's rows) with their source; the English side is redrawn tiles
-  plus new tilemaps. Insert through `image.unpack()`, edit parts, `pack()`.
+  - Phase 4, extract (2026-12-22): `script/*.json` holds all 224 labels as text (17 files, `en` empty), made by
+    `tools/script.py`; format in its docstring. `tests/test_script.py` passes.
+    - Every label encodes back to its original bytes, and every survey row, record, set and staff line has its labels.
+    - `tools/debug/onscreen.py`: all 681 pieces of Japanese in the 123 scenes are in the script (last run 2026-12-22; not part
+      of the check, it needs the 60 s dumps). What it can't see: `docs/re/graphics.md`, "How complete it is".
+    - Survey corrected from the decoded text: tutorial line breaks, ひきわけー, パワーウィング, sources of てん and the sprites.
+- **Next:** phase 5: decide the font (what the English tiles look like, 8x16 or 16x16, one per screen style), then build
+  every label with marker text through `image.unpack()`, edited parts and `pack()`, and measure each box for `boxes.py`.
+  `script.py` has `Grid.encode`/`Frame.encode` to write labels; they need an English alphabet beside `tbl/jp.tsv`.
 - **For later phases:**
   - Fixed in code, so `image.py` keeps them in place: the raw 2bpp fonts, the staff-roll script, object animations, the
     ranking names. Moving one of these means finding and patching the code that points at it.
-  - Phase 5: battle and stage labels are placed letter by letter in code not read yet (spawn ids that make them appear:
-    `docs/re/sprites.md`); names hold only 4 letters.
+  - Battle labels are plain sprite frames, so no code patch is needed to change their length. **Trap:** PERFECT! on stage
+    screens uses the same frame as パーツルーレット (`docs/re/sprites.md`).
+  - Names hold only 4 letters. The てん after scores are tile words next to code (`01B688`, `01CD6D`): 4x2, can't grow in place.
   - Demo bubbles are timed by the demo, so a scene's frame budget holds after the redraw. If a scene misses after a code
     change, check its shots first, then its budget in `scenes.tsv`.
 - **Research:** no earlier English patch turned up, but romhacking.net could not be read (403), so that is unconfirmed.
