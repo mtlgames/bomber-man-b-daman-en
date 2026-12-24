@@ -2,7 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release (passed 2026-12-23). Version 1.0 is built and verified, not published.
+- **Phase:** 9. Release (passed 2026-12-23). Version 1.0 was published on 2026-12-24, after a human QA session
+  (`humanqa.py`, build `44558a4e`) that ended with no reports.
 - **Done:**
   - Phase 0, setup (2026-12-22): repo wired, MesenCE qa-3, asar 1.91 and Flips 198 in `tools/`, guard and input proven.
   - Phase 1, recon (2026-12-22): notes in `docs/re/` (index: `docs/re/README.md`), checked by `tests/test_recon.py`.
@@ -46,7 +47,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
       survey had missed (rows 81-83: the parts messages, the roulette's blank, the sign in a dud egg), all English now. No scene
       had loaded them; `tools/debug/unseen.py` draws what no scene shows, and all of it was looked at.
     - New rulings: D19 (DUD), D20 (Retry stays), D21 (rank).
-- **Next:** nothing in the plan. Publishing (`gh release create`, repo visibility) is the user's step.
+- **Next:** nothing in the plan. Player reports come in as GitHub issues (`gh issue list --label bug`).
+  - Human QA sessions: leave `--strings` off. `build/strings.tsv` holds made-up numbers, not ROM addresses, so the strings a report
+    would name, and the tab's count of strings seen, are wrong.
   - The verdicts of the story pass and of the visual QA are in `work/` (not in git). A clone without them needs new passes
     (`tools/translated.py --review`; `tools/qa.py tour`, then `review`) before the checks can succeed.
 - **Rules for the English that the build enforces** (`docs/re/english.md`):

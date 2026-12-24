@@ -17,7 +17,7 @@ skill's default.
 | D6 | 2026-12-22 | Specs and plans | need approval, pre-approved | Pre-approved: keep going through every checkpoint. |
 | D7 | 2026-12-22 | Existing saves, memory cards, savestates | the user's, none | None provided; build the debug tool as usual. |
 | D8 | 2026-12-22 | Review agent for independent reviews | claude, codex, opencode, antigravity | `antigravity:gemini-4-neon-high`, through the skill's `scripts/review_agent.py`. Set by the harness prompt, which wins over this file. Replaced by D16. |
-| D9 | 2026-12-22 | Git identity, publishing | - | Identity already set: don't change it. Commit and push to main; never run `gh release create` or change the repo's visibility. The run ends at a built and verified release zip. |
+| D9 | 2026-12-22 | Git identity, publishing | - | Identity already set: don't change it. Commit and push to main; never run `gh release create` or change the repo's visibility. The run ends at a built and verified release zip. On 2026-12-24, after playing the build, the user asked to publish v1.0; later releases need their word again. |
 
 D10 onwards: made by the agent under D6 (pre-approved); the owner can overrule them.
 
