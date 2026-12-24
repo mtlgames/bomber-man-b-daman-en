@@ -3,7 +3,7 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 9. Release (passed 2026-12-23). Version 1.0 was published on 2026-12-24, after a human QA session
-  (`humanqa.py`, build `44558a4e`) that ended with no reports.
+  (`humanqa.py`, build `44558a4e`) that ended with no reports. The page's 4 screenshots, taken from that build, are in `docs/screenshots/`.
 - **Done:**
   - Phase 0, setup (2026-12-22): repo wired, MesenCE qa-3, asar 1.91 and Flips 198 in `tools/`, guard and input proven.
   - Phase 1, recon (2026-12-22): notes in `docs/re/` (index: `docs/re/README.md`), checked by `tests/test_recon.py`.
