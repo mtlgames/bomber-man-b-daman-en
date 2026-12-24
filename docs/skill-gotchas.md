@@ -81,3 +81,8 @@
 - pipeline.md §Checks: a leftover-Japanese scan by pixels has to skip layer pages that are scrolled off the screen.
 - emulator-qa.md §Contact sheets: put "original art, same in the Japanese build" items into the visual-QA brief after the first
   round. A reviewer without the paired original (saves only the patched build can load) reports them again.
+- human-qa.md §The Orca tab: right after `serve --orca` starts, the page can hang for some seconds; it answered later by itself.
+- pipeline.md §Publish: `gh release create` straight after `gh repo edit --visibility public` got a 404; the same command worked
+  a little later.
+- `clean.py`: "saves are never touched" holds only for files it meets one by one. A folder it deletes whole takes the saves in it
+  along (`work/qa/human/_run/`, `tools/mesen/Saves/`): copy the player's own to `work/saves/` first.
